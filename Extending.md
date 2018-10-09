@@ -1,1 +1,24 @@
-*
+
+
+The main purpose of this library is to extend it with domain-specific studies, tasks, measures, probes, and datums (i.e., data).
+This is done by implementing classes that inherits from the (abstract) classes in the library.
+
+There are a couple of ways to extend the library according to the following scenarios.
+
+#### Scenario #1 - Adding New Sensing Capabilities
+
+If you want to add new sensing capabilities you would basically create new classes of 
+
+* `Measure` - specifies what to collect and how.
+* `Datum` - specifies the data model of the data collected
+* `Probe` - specifies how data is collected
+
+See e.g. the `task_executor.probes.location` folder for an example of how these three classes are created for sampling location data.
+
+#### Scenario #2 - Adding a New Data and/or Study Manager
+
+By implementing the interfaces (which actually are abstract classes in Dart) of `StudyManager` and `DataManager` you can create new ways 
+to get a study protocol and to store data. 
+
+The library also provide a `AuthenticationManager` interface. 
+This can be used to implement authentication on a (remote) data and/or study manager. 

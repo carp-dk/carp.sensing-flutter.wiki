@@ -4,4 +4,4 @@ This is the wiki pages for the CARP Sensing software. Below are the wiki pages r
 
 * Domain model
 * Built-in Probes
-* Extending `carp_mobile_sensing'
+* Extending `carp_mobile_sensing`

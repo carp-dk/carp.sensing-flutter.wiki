@@ -1,1 +1,29 @@
-*
+
+## Ontology
+
+The library makes use of a set of core concepts.
+
+Data collection is configures as a `Study`. A `Study` holds a set of `Task`s which again hold a set of `Measure`s.
+
+    Study---*Task---*Meassure
+    
+A `Study` can be fetched via a `StudyManager`.
+ 
+The `TaskExecutor` collects data for a `Task` as specified in the task's `Measure`s.
+The TaskExecutor used a `Probe` for each `Measure`, and each probe collects a piece of data called a `Datum`.
+Data (i.e., `Datum`s) are handed over to the task executor's `DataManager`.
+ 
+There are four main types of probes:
+ 
+ * `DatumProbe` -   a probe that collects one piece of data and then returns. 
+                    Used to collect a single piece of information, which may take a while to collect. 
+                    For example, network dependent sensors. 
+ * `ListeningProbe` -   are triggered by a change in state within the underlying device or sensor. 
+                        For example, the `AccelerometerProbe` register itself as a listener on the accelerometer and collects movement data via a callback method.
+ * `PollingProbe` - are triggered at regular intervals, specified by its `interval` property in 
+                    the `Measure`.
+ * `SurveyProbe` -  can issue a survey for the user to fill out.
+                    Is not implemented (yet).
+
+
+  

@@ -17,6 +17,7 @@ connectivity | ok | test | [`Battery`]() | [`Battery`]() | Collects battery stat
 text messages | ok | N/A | [`Battery`]() | [`Battery`]() | Collects battery status.
 apps | ok | test | [`Battery`]() | [`Battery`]() | Collects battery status.
 screen | ok | N/A | [`Battery`]() | [`Battery`]() | Collects battery status.
+ |  | |  |  | 
 phone log | - | N/A | [`Battery`]() | [`Battery`]() | Collects battery status.
 telephony | - | N/A | [`Battery`]() | [`Battery`]() | Collects battery status.
 sound (ambient) | - | - | [`Battery`]() | [`Battery`]() | Collects battery status.

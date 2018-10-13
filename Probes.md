@@ -10,29 +10,25 @@ accelerometer | ok | test | [`Sensor`](https://pub.dartlang.org/documentation/ca
 gyroscope | ok | test | [`Sensor`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_sensor_measure/SensorMeasure-class.html) | [`Gyroscope`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime_probes_movement_gyroscope_probe/GyroscopeProbe-class.html) | Collects gyroscope data.
 pedometer | ok | ok | [`Pedometer`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_pedometer_measure/PedometerMeasure-class.html) | [`Pedometer`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime_probes_movement_pedometer_probe/runtime_probes_movement_pedometer_probe-library.html) | Collects pedometer (step count) data from the local on-board sensor.
 battery | ok | test | [`Battery`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_hardware_measures/BatteryMeasure-class.html) | [`Battery`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime_probes_hardware_battery_probe/runtime_probes_hardware_battery_probe-library.html) | Collects battery status.
+bluetooth | ok | test | [`Battery`]() | [`Battery`]() | Collects battery status.
+light | ok | N/A | [`Battery`]() | [`Battery`]() | Collects battery status.
+location | ok | test | [`Battery`]() | [`Battery`]() | Collects battery status.
+connectivity | ok | test | [`Battery`]() | [`Battery`]() | Collects battery status.
+text messages | ok | N/A | [`Battery`]() | [`Battery`]() | Collects battery status.
+apps | ok | test | [`Battery`]() | [`Battery`]() | Collects battery status.
+screen | ok | N/A | [`Battery`]() | [`Battery`]() | Collects battery status.
+phone log | - | N/A | [`Battery`]() | [`Battery`]() | Collects battery status.
+telephony | - | N/A | [`Battery`]() | [`Battery`]() | Collects battery status.
+sound (ambient) | - | - | [`Battery`]() | [`Battery`]() | Collects battery status.
+activity recognition | - | - | [`Battery`]() | [`Battery`]() | Collects battery status.
 
 
-
-
-bluetooth     | ok | test | bardram | https://pub.dartlang.org/packages/flutter_blue
-location      | ok | test | bardram | https://pub.dartlang.org/packages/location
-battery       | ok | test | bardram | https://pub.dartlang.org/packages/battery
-light         | ok | N/A | thomas | https://pub.dartlang.org/packages/light
-phone log     | - | N/A | bardram | https://pub.dartlang.org/packages/phone_log
-telephony     | - | N/A | bardram | https://pub.dartlang.org/packages/phone_state_i
-connectivity  | ok | test | bardram | https://pub.dartlang.org/packages/connectivity
-text messages | ok | N/A |  thomas | https://pub.dartlang.org/packages/sms
-apps          | ok | N/A | thomas | https://pub.dartlang.org/packages/device_apps
-screen        | ok | N/A | thomas | https://pub.dartlang.org/packages/screen_state
-sound (ambient) | - | - | 
-sound (recording) | - | - | 
-activity recognition | - | - | bardram | https://pub.dartlang.org/packages/activity_recognition
-
-
+```
       ok : implemented and tested
     test : implemented but not tested
        - : not implemented yet
      N/A : unavailable in OS
+```
 
 ## Application Probes
 

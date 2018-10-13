@@ -8,9 +8,9 @@ Probe         | Android | iOS | Measure | Probe | Description
 --------------|:-------:|:---:|:-------:|:-----:|:------------
 accelerometer | ok | test | [`Sensor`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_sensor_measure/SensorMeasure-class.html) | [`Accelerometer`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime_probes_movement_accelerometer_probe/AccelerometerProbe-class.html) | Collects accelerometer data.
 gyroscope | ok | test | [`Sensor`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_sensor_measure/SensorMeasure-class.html) | [`Gyroscope`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime_probes_movement_gyroscope_probe/GyroscopeProbe-class.html) | Collects gyroscope data.
+pedometer | ok | ok | [`Pedometer`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_pedometer_measure/PedometerMeasure-class.html) | [`Pedometer`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime_probes_movement_pedometer_probe/runtime_probes_movement_pedometer_probe-library.html) | Collects pedometer (step count) data from the local on-board sensor.
 
 
-gyroscope     | ok | test | bardram | https://pub.dartlang.org/packages/sensors
 pedometer     | ok | ok | thomas | https://pub.dartlang.org/packages/pedometer
 bluetooth     | ok | test | bardram | https://pub.dartlang.org/packages/flutter_blue
 location      | ok | test | bardram | https://pub.dartlang.org/packages/location

@@ -10,12 +10,12 @@ accelerometer | ok | test | [`Sensor`](https://pub.dartlang.org/documentation/ca
 gyroscope | ok | test | [`Sensor`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_sensor_measure/SensorMeasure-class.html) | [`Gyroscope`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime_probes_movement_gyroscope_probe/GyroscopeProbe-class.html) | Collects gyroscope data.
 pedometer | ok | ok | [`Pedometer`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_pedometer_measure/PedometerMeasure-class.html) | [`Pedometer`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime_probes_movement_pedometer_probe/runtime_probes_movement_pedometer_probe-library.html) | Collects pedometer (step count) data from the local on-board sensor.
 battery | ok | test | [`Battery`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_hardware_measures/BatteryMeasure-class.html) | [`Battery`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime_probes_hardware_battery_probe/runtime_probes_hardware_battery_probe-library.html) | Collects battery status.
-bluetooth | ok | test | [`Bluetooth`]() | [`Bluetooth `]() | Bluetooth info on nearby devices.
+bluetooth | ok | test | [`Bluetooth`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_connectivity_measures/BluetoothMeasure-class.html) | [`Bluetooth `](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime_probes_connectivity_bluetooth_probe/BluetoothProbe-class.html) | Bluetooth info on nearby devices.
 light | ok | N/A | [`Light`]() | [`Light`]() | Ambient light.
 location | ok | test | [`Location`]() | [`Location`]() | Location data from phone location API (e.g. GPS).
 connectivity | ok | test | [`Connectivity`]() | [`Connectivity`]() | Connectivity status.
 apps | ok | test | [`Apps`]() | [`Apps`]() | List of installed apps.
-screen | ok | N/A | [`Screen`]() | [`Screen`]() | Screen event (on/off/lock).
+screen | ok | N/A | [`Screen`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_hardware_measures/ScreenMeasure-class.html) | [`Screen`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime_probes_hardware_screen_probe/runtime_probes_hardware_screen_probe-library.html) | Screen event (on/off/lock).
  |  | |  |  | 
 telephony | - | N/A | [`Telephony`]() | [`Telephony`]() | Telephony events (in/out-going).
 sound (ambient) | - | - | [`Sound`]() | [`Sound`]() | Ambient sound.
@@ -39,6 +39,5 @@ text messages | ok | N/A | [`TextMessage`]() | [`TextMessage`]() | Collects all 
 phone log | - | N/A | [`PhoneLog`]() | [`PhoneLog`]() | All in/out phone calls.
 Apple HealthKit | - | N/A | [``]() | [``]() | Health data from Apple HealthKit.
 Google Fit | N/A | - | [``]() | [``]() | Health data from GoogleFit.
-
 
 

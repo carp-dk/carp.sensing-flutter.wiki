@@ -14,11 +14,9 @@ bluetooth | ok | test | [`Bluetooth`]() | [`Bluetooth `]() | Bluetooth info on n
 light | ok | N/A | [`Light`]() | [`Light`]() | Ambient light.
 location | ok | test | [`Location`]() | [`Location`]() | Location data from phone location API (e.g. GPS).
 connectivity | ok | test | [`Connectivity`]() | [`Connectivity`]() | Connectivity status.
-text messages | ok | N/A | [`TextMessage`]() | [`TextMessage`]() | Collects all text/sms messages.
 apps | ok | test | [`Apps`]() | [`Apps`]() | List of installed apps.
 screen | ok | N/A | [`Screen`]() | [`Screen`]() | Screen event (on/off/lock).
  |  | |  |  | 
-phone log | - | N/A | [`PhoneLog`]() | [`PhoneLog`]() | All in/out phone calls.
 telephony | - | N/A | [`Telephony`]() | [`Telephony`]() | Telephony events (in/out-going).
 sound (ambient) | - | - | [`Sound`]() | [`Sound`]() | Ambient sound.
 activity recognition | - | - | [`Activity`]() | [`Activity`]() | Activity as recognized by OS.
@@ -35,25 +33,12 @@ test : implemented but not tested
 
 Application probes collect application-specific data, such as the contact list, text messages, calendar entries, etc. Note that this is only applications running locally on the phone. Cloud-based applications -- such as Facebook, FitBit, Withings -- that has a cloud-based api is not accessed via the phone but via a server-to-server integration in the back-end (this is the software architecture design used in CARP as opposed to e.g. AWARE and the way they integrate to e.g. [FitBit](http://www.awareframework.com/plugin/?package=com.aware.plugin.fitbit)).
 
-Application   | Status | Author | Note
-:-------------|:------:|:-------|:-------------
-Apple HealthKit | ? | bardram | https://pub.dartlang.org/packages/ios_health_kit
-Google Fit | ? | thomas | 
+Probe         | Android | iOS | Measure | Probe | Description
+--------------|:-------:|:---:|:-------:|:-----:|:------------
+text messages | ok | N/A | [`TextMessage`]() | [`TextMessage`]() | Collects all text/sms messages.
+phone log | - | N/A | [`PhoneLog`]() | [`PhoneLog`]() | All in/out phone calls.
+Apple HealthKit | - | N/A | [``]() | [``]() | Health data from Apple HealthKit.
+Google Fit | N/A | - | [``]() | [``]() | Health data from GoogleFit.
 
 
-## Wearable Probes
 
-Wearable probes integrates to wearable devices (which are connected to the phone via e.g., Bluetooth) and collects data from them. These include consumer grade wearables like a smartwatch as well as medical devices like an ECG monitor.
-
-Device        | Status | Note
-:-------------|:------:|:-------------
-[Cortrium C3](https://cortrium.com)   | N/A    | part of REAFEL
-[Movisens EcgMove 4](https://www.movisens.com/en/products/ecgmove-4/)  | N/A    | 
-
-Note that in the review
-
-* Torous J, Powell AC. Current research and trends in the use of smartphone applications for mood disorders. Internet Interv. 2015;2(2). <doi:10.1016/j.invent.2015.03.002>.
-
-they state that "None of the studies collected any data on physiology, despite such being increasingly possible especially in the form of heart rate or pulse monitoring through smartphones' sensors."
-
-Hence, we should add support for this.

@@ -6,7 +6,7 @@ Probes are cross-platform Flutter components that uses Dart platform channels to
 
 Probe         | Android | iOS | Measure | Probe | Description
 --------------|:-------:|:---:|:-------:|:-----:|:------------
-accelerometer | ok | test | [SensorMeasure]()https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_sensor_measure/SensorMeasure-class.html | Collects accelerometer data.
+accelerometer | ok | test | [SensorMeasure](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_sensor_measure/SensorMeasure-class.html) | Collects accelerometer data.
 
 
 gyroscope     | ok | test | bardram | https://pub.dartlang.org/packages/sensors

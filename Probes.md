@@ -1,12 +1,14 @@
-This page contains an overview of the CARP Sensing Probes.
+This page contains an overview of the sensing probes, which are built-in to the `carp_mobile_sensing` framework. This list is constantly evolving as we release more and more support.
 
 ## Sensing Probes
 
 Probes are cross-platform Flutter components that uses Dart platform channels to access the underlying OS-specific hardware sensor APIs.
 
-Probe         | Android | iOS | author | Dart Plugin
---------------|:-------:|:---:|:------:|:-----------
-accelerometer | ok | test | bardram | https://pub.dartlang.org/packages/sensors
+Probe         | Android | iOS | Measure | Probe | Description
+--------------|:-------:|:---:|:-------:|:-----:|:------------
+accelerometer | ok | test | [SensorMeasure]()https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_sensor_measure/SensorMeasure-class.html | Collects accelerometer data.
+
+
 gyroscope     | ok | test | bardram | https://pub.dartlang.org/packages/sensors
 pedometer     | ok | ok | thomas | https://pub.dartlang.org/packages/pedometer
 bluetooth     | ok | test | bardram | https://pub.dartlang.org/packages/flutter_blue

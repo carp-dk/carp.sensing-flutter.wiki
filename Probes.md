@@ -34,7 +34,7 @@ Type          | Android | iOS | Library | Description
 `text_message_log` | ok | test | [`communication`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/communication/communication-library.html) | Log of text messages (sms) in/out.
 `text_message` | ok | test | [`communication`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/communication/communication-library.html) | Text message (sms) events when received.
 `apple_healthkit` | N/A | ~ |  [``]() | Health data from Apple HealthKit.
-`google_fit` | ~ | N/A- | [``]() | Health data from GoogleFit.
+`google_fit` | ~ | N/A | [``]() | Health data from GoogleFit.
 
 
 

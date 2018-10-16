@@ -25,11 +25,12 @@ activity | ~ | ~ | [`activity`]() |  Activity as recognized by OS.
 
 Application probes collect application-specific data, such as the contact list, text messages, calendar entries, etc. Note that this is only applications running locally on the phone. Cloud-based applications -- such as Facebook, FitBit, Withings -- that has a cloud-based API is not accessed via the phone but via a server-to-server integration in the back-end (this is the software architecture design used in CARP as opposed to e.g. AWARE and the way they integrate to e.g. [FitBit](http://www.awareframework.com/plugin/?package=com.aware.plugin.fitbit)).
 
-Probe         | Android | iOS | Library | Description
+Type          | Android | iOS | Library | Description
 --------------|:-------:|:---:|:-------:|:------------
 phone calls | ok | test | [`communication`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/communication/communication-library.html) | Log of phone calls in/out.
 telephony | ~ | N/A | [`communication`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/communication/communication-library.html) | Telephony events (in/out-going).
-text messages | ok | test | [`communication`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/communication/communication-library.html) | Log of text messages (sms) in/out.
+text_message_log | ok | test | [`communication`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/communication/communication-library.html) | Log of text messages (sms) in/out.
+`text_message` | ok | test | [`communication`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/communication/communication-library.html) | Text message (sms) events when received.
 Apple HealthKit | N/A | ~ |  [``]() | Health data from Apple HealthKit.
 Google Fit | ~ | N/A- | [``]() | Health data from GoogleFit.
 

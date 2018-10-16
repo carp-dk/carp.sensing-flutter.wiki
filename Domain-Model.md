@@ -1,7 +1,6 @@
+The `carp_mobile_sensing` library makes use of a set of core concepts which can be divided into setting up a `Study`, collecting `Datum`s via `Probe`s and handing it over to a `DataBackend`.
 
-## Ontology
-
-The library makes use of a set of core concepts.
+## `Study`
 
 Data collection is configures as a `Study`. A `Study` holds a set of `Task`s which again hold a set of `Measure`s.
 

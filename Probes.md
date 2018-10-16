@@ -15,9 +15,9 @@ Library       | Probes  | Android | iOS | Description
 
 
 
-Probe         | Android | iOS | Measure | Probe | Description
---------------|:-------:|:---:|:-------:|:-----:|:------------
-accelerometer | ok | test | [`Sensor`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_sensor_measure/SensorMeasure-class.html) | [`Accelerometer`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime_probes_movement_accelerometer_probe/AccelerometerProbe-class.html) | Collects accelerometer data.
+Probe         | Android | iOS | Library | Description
+--------------|:-------:|:---:|:-------:|:------------
+accelerometer | ok | test |  | [`Accelerometer`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime_probes_movement_accelerometer_probe/AccelerometerProbe-class.html) | Collects accelerometer data.
 gyroscope | ok | test | [`Sensor`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_sensor_measure/SensorMeasure-class.html) | [`Gyroscope`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime_probes_movement_gyroscope_probe/GyroscopeProbe-class.html) | Collects gyroscope data.
 pedometer | ok | ok | [`Pedometer`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_pedometer_measure/PedometerMeasure-class.html) | [`Pedometer`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime_probes_movement_pedometer_probe/runtime_probes_movement_pedometer_probe-library.html) | Collects pedometer (step count) data from the local on-board sensor.
 battery | ok | test | [`Battery`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_hardware_measures/BatteryMeasure-class.html) | [`Battery`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime_probes_hardware_battery_probe/runtime_probes_hardware_battery_probe-library.html) | Collects battery status.

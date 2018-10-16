@@ -7,7 +7,7 @@ Probes are cross-platform Flutter components that uses Dart platform channels to
 
 Library       | Probes  | Android | iOS | Description
 :-------------|:--------|:-------:|:---:|:------------
-`sensors` | accelerometer, gyroscope, light, pedometer | ok | test | Contain classes for collecting data from the basic device sensors
+[`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | accelerometer, gyroscope, light, pedometer | ok | test | Contain classes for collecting data from the basic device sensors
 
 
 
@@ -47,4 +47,3 @@ text messages | ok | N/A | [`TextMessage`]() | [`TextMessage`]() | Collects all 
 phone log | - | N/A | [`PhoneLog`]() | [`PhoneLog`]() | All in/out phone calls.
 Apple HealthKit | - | N/A | [``]() | [``]() | Health data from Apple HealthKit.
 Google Fit | N/A | - | [``]() | [``]() | Health data from GoogleFit.
-

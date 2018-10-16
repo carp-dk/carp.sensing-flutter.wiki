@@ -1,6 +1,6 @@
-The `carp_mobile_sensing` library makes use of a set of core concepts which can be divided into setting up a `Study`, collecting `Datum`s via `Probe`s and handing it over to a `DataBackend`.
+The [`carp_mobile_sensing`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/) library makes use of a set of core [`domain`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain/domain-library.html) concepts which can be related to setting up a `Study`, collecting `Datum`s via `Probe`s and handing it over to a `DataBackend`.
 
-## `Study`
+## Study
 
 Data collection is configures as a `Study`. A `Study` holds a set of `Task`s which again hold a set of `Measure`s.
 
@@ -11,7 +11,8 @@ A `Study` can be fetched via a `StudyManager`.
 The `TaskExecutor` collects data for a `Task` as specified in the task's `Measure`s.
 The TaskExecutor used a `Probe` for each `Measure`, and each probe collects a piece of data called a `Datum`.
 Data (i.e., `Datum`s) are handed over to the task executor's `DataManager`.
- 
+
+
 There are four main types of probes:
  
  * `DatumProbe` -   a probe that collects one piece of data and then returns. 

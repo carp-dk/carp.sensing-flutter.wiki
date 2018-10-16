@@ -46,7 +46,7 @@ Each measure has a `measureType` which is use to look up an appropriate `Probe` 
 
 Note that the `StudyExecutor` and `TaskExecutor` are themselves probes and hence work as a 'super probe'. This - amongst other things - imply that you can add `ProbeListener`s to a study manager.
 
-Probes collect data as `Datum` objects. For example, the [`LocationDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/location/LocationDatum-class.html) holds data on GPS data. When a probe has collected a datum object, it hand over this datum to the `DataManager` of the study and notifies its listeners.
+Probes collect data as `Datum` objects. For example, the [`LocationDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/location/LocationDatum-class.html) holds data on GPS data. When a probe has collected a datum object, it hand over this datum to the `DataEndPoint` of the study and notifies its listeners.
 
 ```dart
   // Create an executor that can execute this study.

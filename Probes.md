@@ -8,7 +8,7 @@ Probes are cross-platform Flutter components that uses Dart platform channels to
 Library       | Probes  | Android | iOS | Description
 :-------------|:--------|:-------:|:---:|:------------
 [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) |  | ok | test | Contain classes for collecting data from the basic device sensors
- | accelerometer | ok | test | Accelerometer
+ | | accelerometer | ok | test | Accelerometer
 
 
 

@@ -12,26 +12,30 @@ There are two types of tasks; the `SequentialTask` which takes all its measures 
 
 The `Measure` specify what to measure. The `Measure` class can be extended to specify specific measures. For example, the `PollingProbeMeasure` specify the `frequency` and `duration` of data collection by polling a [probe](Probe) on a regular basis.
 
+If you don't want to extend the `Measure` class, you can add configuration to its `configuration` as simple String key-value pairs.
+
+
 An example of creating a `Study` is shown here:
 
 ```dart
   // Instantiate a new study
   Study study = new Study("1234", "user@dtu.dk", name: "Test study #1");
 
-  // Create a task to hold measures
-  Task task = new Task("Simple Task");
+  // Create a parallel task to hold measures
+  Task task = new ParallelTask("Simple Task");
 
   // Create a battery and location measures and add them to the task
   // Both are listening on events from changes from battery and location
   task.addMeasure(new BatteryMeasure(ProbeRegistry.BATTERY_MEASURE));
   task.addMeasure(new LocationMeasure(ProbeRegistry.LOCATION_MEASURE));
 
+  // Create a measure for collecting text messages
+  // Add some specific configuration to it, which later can be used by the probe.
+  Measure measure = new Measure(ProbeRegistry.TEXT_MESSAGE_MEASURE);
+  measure.configuration["store_message_body"] = "false";
+  task.addMeasure(measure);
   
 ``` 
-
-
-
-If you don't want to extend the `Measure` class, you can add configuration to its `configuration` as simple String key-value pairs.
 
 
 

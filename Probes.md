@@ -4,7 +4,7 @@ This page contains an overview of the sensing probes, which are built-in to the 
 
 Probes are cross-platform Flutter components that uses Dart platform channels to access the underlying OS-specific hardware sensor APIs. As explained in the [domain model](Domain-Model), each `Probe` is configured via a `Meassure` and collects data items called `Datum`s.
 
-Probe         | Android | iOS | Library | Description
+Name         | Android | iOS | Library | Description
 --------------|:-------:|:---:|:-------:|:------------
 accelerometer | ok | test | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects accelerometer data.
 gyroscope | ok | test | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects gyroscope data.

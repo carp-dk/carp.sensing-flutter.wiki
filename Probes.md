@@ -4,6 +4,15 @@ This page contains an overview of the sensing probes, which are built-in to the 
 
 Probes are cross-platform Flutter components that uses Dart platform channels to access the underlying OS-specific hardware sensor APIs. As explained in the [domain model](Domain-Model), each `Probe` is configured via a `Meassure` and collects data items called `Datum`s.
 
+
+Library       | Probes  | Android | iOS | Description
+:-------------|:--------|:-------:|:---:|:-----:|:------------
+`sensors` | * accelerometer
+* gyroscope | ok | test | Contain classes for collecting data from the basic device sensors
+
+
+
+
 Probe         | Android | iOS | Measure | Probe | Description
 --------------|:-------:|:---:|:-------:|:-----:|:------------
 accelerometer | ok | test | [`Sensor`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain_measures_sensor_measure/SensorMeasure-class.html) | [`Accelerometer`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime_probes_movement_accelerometer_probe/AccelerometerProbe-class.html) | Collects accelerometer data.
@@ -39,5 +48,4 @@ text messages | ok | N/A | [`TextMessage`]() | [`TextMessage`]() | Collects all 
 phone log | - | N/A | [`PhoneLog`]() | [`PhoneLog`]() | All in/out phone calls.
 Apple HealthKit | - | N/A | [``]() | [``]() | Health data from Apple HealthKit.
 Google Fit | N/A | - | [``]() | [``]() | Health data from GoogleFit.
-
 

@@ -10,6 +10,9 @@ A `Study` can be fetched via a `StudyManager`.
 
 There are two types of tasks; the `SequentialTask` which takes all its measures in sequence, and `ParallelTask`, which starts immediately and runs all measures in parallel. Note that most measures are done either in an polling manner or as listeners to the underlying sensors. Hence, most measures run infinitely and in parallel. 
 
+The `Measure` specify what to measure. The `Measure` class can be extended to specify specific measures. For example, the `PollingProbeMeasure` specify the `frequency` and `duration` of data collection by polling a [probe](Probe) on a regular basis.
+
+
 
 
 

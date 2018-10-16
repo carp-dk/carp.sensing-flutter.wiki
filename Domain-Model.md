@@ -58,14 +58,6 @@ Probes collect data as `Datum` objects. For example, the [`LocationDatum`](https
   executor.start();
 ```
 
-
-
-
-The `TaskExecutor` collects data for a `Task` as specified in the task's `Measure`s.
-The TaskExecutor used a `Probe` for each `Measure`, and each probe collects a piece of data called a `Datum`.
-Data (i.e., `Datum`s) are handed over to the task executor's `DataManager`.
-
-
 There are four main types of probes:
  
  * `DatumProbe` -   a probe that collects one piece of data and then returns. 
@@ -76,6 +68,15 @@ There are four main types of probes:
  * `PollingProbe` - are triggered at regular intervals, specified by its `interval` property in 
                     the `Measure`.
 
+## Data Management
 
+The [`datastore`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/datastore/datastore-library.html) library contain classes for data mangement. 
+
+The `DataManager` interface specify what data managers should do, including implementing the `uploadData(Datum data)` method for uploading data to this data manager. 
+
+The framework contain the following data managers:
+
+* [`ConsoleDataManager`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/datastore/ConsoleDataManager-class.html) - prints data to the Dart console.
+* [`FileDataManager`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/datastore/FileDataManager-class.html) - a data manager that stores data to a local file as zipped json.
 
   

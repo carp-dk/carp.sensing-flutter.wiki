@@ -13,6 +13,13 @@ light | ok | test | [`sensors`](https://pub.dartlang.org/documentation/carp_mobi
 battery | ok | test | [`hardware`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/hardware/hardware-library.html) | Battery charging status and battery level.
 screen | ok | test | [`hardware`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/hardware/hardware-library.html) | Screen activity (on/off/unlock).
 memory | ok | test | [`hardware`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/hardware/hardware-library.html) | Free memory.
+location | ok | test | [`location`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/location/location-library.html) | Location API on phone.
+connectivity | ok | test | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | Connectivity status.
+bluetooth | ok | test | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | Scanning nearby bluetooth devices.
+phone calls | ok | test | [`communication`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/communication/communication-library.html) | Log of phone calls in/out.
+text messages | ok | test | [`communication`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/communication/communication-library.html) | Log of text messages (sms) in/out.
+
+
 
 
 

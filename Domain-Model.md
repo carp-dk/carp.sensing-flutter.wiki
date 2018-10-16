@@ -37,11 +37,29 @@ An example of creating a `Study` is shown here:
   
 ``` 
 
-
-
-
-
 ## Data Collection
+
+The [`runtime`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime/runtime-library.html) contains the main classes for running studies and collecting data. 
+
+The `StudyExecutor` is responsible for executing a `Study`. For each `Task`, it starts a `TaskExecutor`, which collects data as specified in its `Measure` specification. 
+Each measure has a `measureType` which is use to look up an appropriate `Probe` in the `ProbeRegistry`. The probe is initialized and started. 
+
+Note that the `StudyExecutor` and `TaskExecutor` are themselves probes and hence work as a 'super probe'. This - amongst other things - imply that you can add `ProbeListener`s to a study manager.
+
+Probes collect data as `Datum` objects. For example, the [`LocationDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/location/LocationDatum-class.html) holds data on GPS data. When a probe has collected a datum object, it hand over this datum to the data backen of the study and notifies its listeners.
+
+```dart
+  // Create an executor that can execute this study.
+  StudyExecutor executor = new StudyExecutor(study);
+  // add `this` as a [ProbeListener] so we can update the log.
+  // see the [notify()] method
+  executor.addProbeListener(this);
+  executor.initialize();
+  executor.start();
+```
+
+
+
 
 The `TaskExecutor` collects data for a `Task` as specified in the task's `Measure`s.
 The TaskExecutor used a `Probe` for each `Measure`, and each probe collects a piece of data called a `Datum`.
@@ -57,8 +75,7 @@ There are four main types of probes:
                         For example, the `AccelerometerProbe` register itself as a listener on the accelerometer and collects movement data via a callback method.
  * `PollingProbe` - are triggered at regular intervals, specified by its `interval` property in 
                     the `Measure`.
- * `SurveyProbe` -  can issue a survey for the user to fill out.
-                    Is not implemented (yet).
+
 
 
   

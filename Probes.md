@@ -4,20 +4,12 @@ This page contains an overview of the sensing probes, which are built-in to the 
 
 Probes are cross-platform Flutter components that uses Dart platform channels to access the underlying OS-specific hardware sensor APIs. As explained in the [domain model](Domain-Model), each `Probe` is configured via a `Meassure` and collects data items called `Datum`s.
 
-
-Library       | Probes  | Android | iOS | Description
-:-------------|:--------|:-------:|:---:|:------------
-[`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) |  | ok | test | Contain classes for collecting data from the basic device sensors
- | | accelerometer | ok | test | Accelerometer
-
-
-
-
-
-
 Probe         | Android | iOS | Library | Description
 --------------|:-------:|:---:|:-------:|:------------
 accelerometer | ok | test | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects accelerometer data.
+gyroscope | ok | test | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects gyroscope data.
+pedometer | ok | test | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects pedometer (step count) data from the device on-board sensor.
+light | ok | test | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects ambient light from the phone's front light sensor.
 
 
 

@@ -4,7 +4,7 @@ The CARP Mobile Sensing Flutter Plugin is a digital phenotyping research platfor
 It is born together with the [CARP](https://github.com/cph-cachet/carp.documentation/wiki) backend for handling data, studies, participants, etc. and hence follows the overall CARP ontology ([domain model](Domain-Model)). 
 But it is also designed to work stand-alone if you want to manage data on your own. Therefore, it comes with built-in support both for the CARP back-end, as well as for storing data locally in a file format, in the SQLlite DB, and remotely on Google Firestore cloud.
 
-CARP Sensing Flutter is a framework and hence can be [extended](Extending-CARP-Sensing). The API documentation explains how you can e.g. create new sensing capabilities by adding your own probes (with their configuration and data formats), as well as add new data management implementation for e.g. storing data in your own data back-end.
+CARP Sensing Flutter is a framework and hence can be [extended](Extending). The API documentation explains how you can e.g. create new sensing capabilities by adding your own probes (with their configuration and data formats), as well as add new data management implementation for e.g. storing data in your own data back-end.
 
 
 ## CARP Mobile Sensing Framework in Flutter

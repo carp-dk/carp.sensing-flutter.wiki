@@ -13,7 +13,7 @@ If you want to add new sensing capabilities you would basically create new class
 * `Datum` - specifies the data model of the data collected
 * `Probe` - specifies how data is collected
 
-See e.g. the `task_executor.probes.location` folder for an example of how these three classes are created for sampling location data.
+See e.g. the [`location`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/location/location-library.html) library for an example of how these three classes are created for sampling location data.
 
 #### Scenario #2 - Adding a New Data and/or Study Manager
 

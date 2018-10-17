@@ -2,7 +2,7 @@ This is the wiki pages for the CACHET Research Platform (CARP) Mobile Sensing so
 
 ## CARP Mobile Sensing Framework in Flutter
 
-The CARP Mobile Sensing Flutter Plugin [`carp_mobile_sensing`](https://pub.dartlang.org/packages/carp_mobile_sensing) is a digital phenotyping research platform designed to collect (via [Probes](Probes)) research-quality smartphone sensor data and attached wearable devices.It is designed to upload data to various local and remote data [Backends](Backends).
+The CARP Mobile Sensing Flutter Plugin [`carp_mobile_sensing`](https://pub.dartlang.org/packages/carp_mobile_sensing) is a digital phenotyping research platform designed to collect (via [Probes](Probes)) research-quality smartphone sensor data and attached wearable devices. It is designed to upload data to various local and remote data [Backends](Backends).
 It is born together with the [CARP](https://github.com/cph-cachet/carp.documentation/wiki) backend for handling data, studies, participants, etc. and hence follows the overall CARP ontology ([domain model](Domain-Model)). 
 But it is also designed to work stand-alone if you want to manage data on your own. Therefore, it comes with built-in support both for the CARP back-end, as well as for storing data locally in a file format, in the SQLlite DB, and remotely on Google Firestore cloud.
 

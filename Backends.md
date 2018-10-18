@@ -1,18 +1,32 @@
-
-
 The framework contain the following data managers:
 
 * [`ConsoleDataManager`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/datastore/ConsoleDataManager-class.html) - prints data to the Dart console.
 * [`FileDataManager`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/datastore/FileDataManager-class.html) - a data manager that stores data to a local file as zipped json.
 
-A file data manager with a 500 KB buffer, compression, and no encryption can be created like this:
+## Files
 
-```dart
+The `FileDataEndPoint` allow sensing data to be stored in a JSON file on the local device. A `FileDataEndPoint` endpoint can be created and added to the study protocol, like this:
+
+```
+Study myStudy = ...
+
 final FileDataEndPoint fileEndPoint = new FileDataEndPoint(DataEndPointType.FILE);
 fileEndPoint.bufferSize = 500 * 1000;
 fileEndPoint.zip = true;
 fileEndPoint.encrypt = false;
+myStudy.dataEndPoint = fileEndPoint;
 ```
+
+Files will be stored in the directory where the application may place files that are private to the application. On iOS, this is the `NSDocumentsDirectory` and on Android, this is the `AppData` directory. CARP sensing data is store in a subfolder called `carp/data/<study_id>/`. 
+Filenames are following the schema of `carp-data-yyyy-mm-dd-hh-mm-ss-ms.json`
+So a CARP JSON data file would look like.
+
+`
+carp/data/<study_id>/carp-data-yyyy-mm-dd-hh-mm-ss-ms.json
+`
+
+`.zip` is added, if the JSON file is zipped.
+
 
 
   

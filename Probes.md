@@ -20,7 +20,7 @@ Type         | Android | iOS | Library | Description
 `bluetooth` | ok | test | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | Scanning nearby bluetooth devices.
 `apps` | ok | test | [`apps`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/apps/apps-library.html) | List of installed apps.
  | | | | 
-`sound` | ~ | ~ | [`sound`]()  | Ambient sound.
+`sound` | partly | ~ | [`sound`]()  | Ambient sound.
 `activity` | ~ | ~ | [`activity`]() |  Activity as recognized by OS.
 
 ## Application Probes

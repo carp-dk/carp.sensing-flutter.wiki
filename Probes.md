@@ -19,7 +19,7 @@ Type         | Android | iOS | Library | Description
 `connectivity` | ok | test | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | Connectivity status.
 `bluetooth` | ok | test | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | Scanning nearby bluetooth devices.
 `apps` | ok | test | [`apps`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/apps/apps-library.html) | List of installed apps.
-`sound` | ok | ok | [`sound`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sound/sound-library.html)  | Ambient sound.
+`audio` | ok | ok | [`audio`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/audio/audio-library.html)  | Records audio from the device microphone.
 `activity` | ~ | ~ | [`activity`]() |  Activity as recognized by OS.
 
 ## Application Probes

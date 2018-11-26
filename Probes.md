@@ -44,6 +44,7 @@ Type          | Android | iOS | Library | Description
 Type          | Android | iOS | Library | Description
 --------------|:-------:|:---:|:-------:|:------------
 `weather`     |         |     |         |
+`movisens`    |         |     |         |
 
 ```
   ok : implemented and tested

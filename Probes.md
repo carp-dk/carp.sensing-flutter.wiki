@@ -43,7 +43,7 @@ Type          | Android | iOS | Library | Description
 
 Type          | Android | iOS | Library | Description
 --------------|:-------:|:---:|:-------:|:------------
-`weather`     |         |     |         |
+`weather`     |    yes     | yes     |    https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html     | Current weather, and weather forecasting
 `movisens`    |         |     |         |
 
 ```

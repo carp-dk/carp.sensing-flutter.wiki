@@ -23,32 +23,27 @@ The tables below outlines the setting of these schemas (except `none` which just
 
 Type            | enabled | frequency | duration | Notes
 ----------------|:-------:|:---------:|:--------:|:------------
+`accelerometer` | no      | 1000 ms   |    20 ms | The accelerometer and gyroscope
+`gyroscope `    | no      | 1000 ms   |    20 ms | are not enables in this default schema
+`pedometer ` | yes     | 234       |       234| 
+`light ` | yes     | 234       |       234| 
+`battery ` | yes     | 234       |       234| 
+`screen ` | yes     | 234       |       234| 
+`memory ` | yes     | 234       |       234| 
+`location ` | yes     | 234       |       234| 
+`connectivity ` | yes     | 234       |       234| 
+`bluetooth ` | yes     | 234       |       234| 
+`apps ` | yes     | 234       |       234| 
+`app_usage ` | yes     | 234       |       234| 
+`audio ` | yes     | 234       |       234| 
+`noise ` | yes     | 234       |       234| 
+`activity ` | yes     | 234       |       234| 
+`phone_log ` | yes     | 234       |       234| 
+`telephony ` | yes     | 234       |       234| 
+`text_message_log ` | yes     | 234       |       234| 
+`text_message ` | yes     | 234       |       234| 
+`weather ` | yes     | 234       |       234| 
 `accelerometer` | yes     | 234       |       234| 
-
-
-
-`gyroscope` | ok | test | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects gyroscope data.
-`pedometer` | ok | ok | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects pedometer (step count) data from the device on-board sensor.
-`light` | ok | test | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects ambient light from the phone's front light sensor.
-`battery` | ok | test | [`hardware`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/hardware/hardware-library.html) | Battery charging status and battery level.
-`screen` | ok | ok | [`hardware`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/hardware/hardware-library.html) | Screen event (on/off/unlock).
-`memory` | ok | test | [`hardware`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/hardware/hardware-library.html) | Free memory.
-`location` | ok | test | [`location`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/location/location-library.html) | Location API on phone.
-`connectivity` | ok | test | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | Connectivity status.
-`bluetooth` | ok | test | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | Scanning nearby bluetooth devices.
-`apps` | ok | test | [`apps`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/apps/apps-library.html) | List of installed apps.
-`app_usage` | ok | test | [`app_usage`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/apps/apps-library.html) | List of installed apps.
-`audio` | ok | ok | [`audio`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/audio/audio-library.html)  | Records audio from the device microphone.
-`noise` | ok | ~ | [`audio`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/audio/audio-library.html)  | Detects ambient noise from the device microphone.
-`activity` | ok | ok | [`activity`]() |  Activity as recognized by OS.
-`phone_log` | ok | test | [`communication`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/communication/communication-library.html) | Log of phone calls in/out.
-`telephony` | ~ | N/A | [`communication`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/communication/communication-library.html) | Telephony events (in/out-going).
-`text_message_log` | ok | test | [`communication`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/communication/communication-library.html) | Log of text messages (sms) in/out.
-`text_message` | ok | test | [`communication`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/communication/communication-library.html) | Text message (sms) events when received.
-`apple_healthkit` | N/A | ~ |  [``]() | Health data from Apple HealthKit.
-`google_fit` | ~ | N/A | [``]() | Health data from GoogleFit.
-`weather`     |    yes     | yes     |    [`weather`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html )    | Current weather, and weather forecasting
-`movisens`    |         |     |         |
 
 
 

@@ -43,7 +43,6 @@ Type            | enabled | frequency | duration | Notes
 `text_message_log ` | yes     | 234       |       234| 
 `text_message ` | yes     | 234       |       234| 
 `weather ` | yes     | 234       |       234| 
-`accelerometer` | yes     | 234       |       234| 
 
 
 

@@ -16,6 +16,16 @@ A [`SamplingSchema`]() is an easy way to configure sampling. CARP Mobile Sensing
 
 The table below outlines the setting of these schemas (except `none` which just disables all measures).
 
+````
+             | common  |           |          | minimum
+Type         | enabled | frequency | duration | enabled
+-------------|:-------:|:---------:|:--------:|:------------
+accelerometer| + | 324 | 34 | 34 | +
+
+
+````
+
+
              | common  |           |          | minimum
 Type         | enabled | frequency | duration | enabled
 -------------|:-------:|:---------:|:--------:|:------------

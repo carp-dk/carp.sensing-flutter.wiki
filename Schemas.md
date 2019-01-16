@@ -23,7 +23,7 @@ The tables below outlines the setting of these schemas (except `none` which just
 
 Type            | enabled | frequency | duration | Notes
 ----------------|:-------:|:---------:|:--------:|:---------------------------
-`accelerometer` | no      | 1,000 ms  |    20 ms | Not enabled pr. default
+`accelerometer` | no      | 1,000 ms  |    20 ms | Not enabled pr. default. Sample every sec for 20 ms.
 `gyroscope `    | no      | 1,000 ms  |    20 ms | Not enabled pr. default
 `pedometer `    | yes     | 3,600 s   |          | Once pr. hour
 `light `        | no      | 60 s      |     1 s  | Once pr. minute for 1 second
@@ -31,9 +31,9 @@ Type            | enabled | frequency | duration | Notes
 `screen `       | yes     |           |          | On every screen event
 `memory `       | no      | 10 s      |          | Not enabled pr. default
 `location `     | yes     |           |          | On every location event 
-`connectivity ` | yes     | 234       |       234| 
-`bluetooth ` | yes     | 234       |       234| 
-`apps ` | yes     | 234       |       234| 
+`connectivity ` | yes     |           |          | On every connectivity change event
+`bluetooth `    | no      | 3,600 s   |      2 s | Not enables pr. default. Scans for 2 secs. every hour 
+`apps `         | yes     | 24 h      |          | Once a day
 `app_usage ` | yes     | 234       |       234| 
 `audio ` | yes     | 234       |       234| 
 `noise ` | yes     | 234       |       234| 

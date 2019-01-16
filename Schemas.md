@@ -25,12 +25,12 @@ Type            | enabled | frequency | duration | Notes
 ----------------|:-------:|:---------:|:--------:|:---------------------------
 `accelerometer` | no      | 1,000 ms  |    20 ms | Not enabled pr. default
 `gyroscope `    | no      | 1,000 ms  |    20 ms | Not enabled pr. default
-`pedometer `    | yes     | 3,600 s   |          | Collected once pr. hour
-`light `        | no      | 60 s      |     1 s  | Collect once pr. minute for 1 second
-`battery `      | yes     | 234       |       234| 
-`screen `       | yes     | 234       |       234| 
+`pedometer `    | yes     | 3,600 s   |          | Once pr. hour
+`light `        | no      | 60 s      |     1 s  | Once pr. minute for 1 second
+`battery `      | yes     |           |          | Pr. battery change event
+`screen `       | yes     |           |          | On every screen event
 `memory `       | no      | 10 s      |          | Not enabled pr. default
-`location `     | yes     | 234       |       234| 
+`location `     | yes     |           |          | On every location event 
 `connectivity ` | yes     | 234       |       234| 
 `bluetooth ` | yes     | 234       |       234| 
 `apps ` | yes     | 234       |       234| 

@@ -23,17 +23,17 @@ The tables below outlines the setting of these schemas (except `none` which just
 
 Type            | enabled | frequency | duration | Notes
 ----------------|:-------:|:---------:|:--------:|:---------------------------
-`accelerometer` | no      | 1,000 ms  |    20 ms | Not enabled pr. default. Sample every sec for 20 ms.
-`gyroscope `    | no      | 1,000 ms  |    20 ms | Not enabled pr. default
-`pedometer `    | yes     | 3,600 s   |          | Once pr. hour
-`light `        | no      | 60 s      |     1 s  | Once pr. minute for 1 second
+`accelerometer` | no      | 1s       |    20ms | Not enabled pr. default. Sample every sec for 20 ms.
+`gyroscope `    | no      | 1s        |    20ms | Not enabled pr. default
+`pedometer `    | yes     | 1h       |          | Once pr. hour
+`light `        | no      | 60s      |     1s  | Once pr. minute for 1 second
 `battery `      | yes     |           |          | Pr. battery change event
 `screen `       | yes     |           |          | On every screen event
-`memory `       | no      | 10 s      |          | Not enabled pr. default
+`memory `       | no      | 10s      |          | Not enabled pr. default
 `location `     | yes     |           |          | On every location event 
 `connectivity ` | yes     |           |          | On every connectivity change event
-`bluetooth `    | no      | 3,600 s   |      2 s | Not enables pr. default. Scans for 2 secs. every hour 
-`apps `         | yes     | 24 h      |          | Once a day
+`bluetooth `    | no      | 1h   |      2s | Not enables pr. default. Scans for 2 secs. every hour 
+`apps `         | yes     | 24h      |          | Once a day
 `app_usage ` | yes     | 234       |       234| 
 `audio ` | yes     | 234       |       234| 
 `noise ` | yes     | 234       |       234| 

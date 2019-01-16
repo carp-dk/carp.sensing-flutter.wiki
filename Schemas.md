@@ -23,23 +23,23 @@ The tables below outlines the setting of these schemas (except `none` which just
 
 Type            | enabled | frequency | duration | Notes
 ----------------|:-------:|:---------:|:--------:|:---------------------------
-`accelerometer` | no      | 1s       |    20ms | Not enabled pr. default. Sample every sec for 20 ms.
-`gyroscope `    | no      | 1s        |    20ms | Not enabled pr. default
-`pedometer `    | yes     | 1h       |          | Once pr. hour
-`light `        | no      | 60s      |     1s  | Once pr. minute for 1 second
+`accelerometer` | no      | 1s        |    20ms  | Not enabled pr. default. Sample every sec for 20 ms.
+`gyroscope `    | no      | 1s        |    20ms  | Not enabled pr. default
+`pedometer `    | yes     | 1h        |          | Once pr. hour
+`light `        | no      | 60s       |     1s   | Once pr. minute for 1 second
 `battery `      | yes     |           |          | Pr. battery change event
 `screen `       | yes     |           |          | On every screen event
-`memory `       | no      | 10s      |          | Not enabled pr. default
+`memory `       | no      | 10s       |          | Not enabled pr. default
 `location `     | yes     |           |          | On every location event 
 `connectivity ` | yes     |           |          | On every connectivity change event
-`bluetooth `    | no      | 1h   |      2s | Not enables pr. default. Scans for 2 secs. every hour 
-`apps `         | yes     | 24h      |          | Once a day
-`app_usage ` | yes     | 234       |       234| 
-`audio ` | yes     | 234       |       234| 
-`noise ` | yes     | 234       |       234| 
-`activity ` | yes     | 234       |       234| 
-`phone_log ` | yes     | 234       |       234| 
-`telephony ` | yes     | 234       |       234| 
+`bluetooth `    | no      | 1h        |      2s  | Not enables pr. default. Scans for 2 secs. every hour 
+`apps `         | yes     | 24h       |          | Once a day
+`app_usage `    | yes     | 1h        |      1h  | Once pr. hour for the last hour
+`audio `        | no      | 60s       |     2s   | Not enabled pr. default. Sample every min for 2 secs. 
+`noise `        | yes     | 60s       |       2s | Sample every min for 2 secs.
+`activity `     | yes     |           |          | On every activity detection
+`phone_log `    | yes     | 234       |       234| 
+`telephony `    | yes     | 234       |       234| 
 `text_message_log ` | yes     | 234       |       234| 
 `text_message ` | yes     | 234       |       234| 
 `weather ` | yes     | 234       |       234| 

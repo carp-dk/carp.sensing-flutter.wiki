@@ -23,14 +23,14 @@ The tables below outlines the setting of these schemas (except `none` which just
 
 Type            | enabled | frequency | duration | Notes
 ----------------|:-------:|:---------:|:--------:|:------------
-`accelerometer` | no      | 1,000 ms  |    20 ms | Not enabled pr. default.
-`gyroscope `    | no      | 1,000 ms  |    20 ms | Not enabled pr. default.
-`pedometer `    | yes     | 3,600 s   |          | Collected once pr. hour. 
-`light ` | yes     | 234       |       234| 
-`battery ` | yes     | 234       |       234| 
-`screen ` | yes     | 234       |       234| 
-`memory ` | yes     | 234       |       234| 
-`location ` | yes     | 234       |       234| 
+`accelerometer` | no      | 1,000 ms  |    20 ms | Not enabled pr. default
+`gyroscope `    | no      | 1,000 ms  |    20 ms | Not enabled pr. default
+`pedometer `    | yes     | 3,600 s   |          | Collected once pr. hour
+`light `        | yes     | 234       |       234| 
+`battery `      | yes     | 234       |       234| 
+`screen `       | yes     | 234       |       234| 
+`memory `       | no      | 10 s      |          | Not enabled pr. default
+`location `     | yes     | 234       |       234| 
 `connectivity ` | yes     | 234       |       234| 
 `bluetooth ` | yes     | 234       |       234| 
 `apps ` | yes     | 234       |       234| 

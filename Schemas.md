@@ -26,10 +26,12 @@ accelerometer| + | 324 | 34 | 34 | +
 ````
 
 
-             | common  |           |          | minimum
 Type         | enabled | frequency | duration | enabled
 -------------|:-------:|:---------:|:--------:|:------------
-`accelerometer` | ok | test | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects accelerometer data.
+`accelerometer` | + | 234 | 234|+
+
+
+
 `gyroscope` | ok | test | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects gyroscope data.
 `pedometer` | ok | ok | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects pedometer (step count) data from the device on-board sensor.
 `light` | ok | test | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects ambient light from the phone's front light sensor.

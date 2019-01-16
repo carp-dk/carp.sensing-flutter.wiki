@@ -23,8 +23,8 @@ The tables below outlines the setting of these schemas (except `none` which just
 
 Type            | enabled | frequency | duration | Notes
 ----------------|:-------:|:---------:|:--------:|:------------
-`accelerometer` | no      | 1000 ms   |    20 ms | The accelerometer and gyroscope
-`gyroscope `    | no      | 1000 ms   |    20 ms | are not enables in this default schema
+`accelerometer` | no      | 1000 ms   |    20 ms | Not enabled pr. default.
+`gyroscope `    | no      | 1000 ms   |    20 ms | Not enabled pr. default.
 `pedometer ` | yes     | 234       |       234| 
 `light ` | yes     | 234       |       234| 
 `battery ` | yes     | 234       |       234| 

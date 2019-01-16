@@ -38,11 +38,11 @@ Type            | enabled | frequency | duration | Notes
 `audio `        | no      | 60s       |     2s   | Not enabled pr. default. Sample every min for 2 secs. 
 `noise `        | yes     | 60s       |       2s | Sample every min for 2 secs.
 `activity `     | yes     |           |          | On every activity detection
-`phone_log `    | yes     | 234       |       234| 
-`telephony `    | yes     | 234       |       234| 
-`text_message_log ` | yes     | 234       |       234| 
-`text_message ` | yes     | 234       |       234| 
-`weather ` | yes     | 234       |       234| 
+`phone_log `    | no      |           |          | Not enabled. 
+`telephony `    | yes     |           |          | On every phone event
+`text_message_log ` | no  |           |          | Not enabled. 
+`text_message ` | yes     |           |          | On every text message event
+`weather `      | no      |   2h      |          | Not enabled pr. default. Sample every 2nd hour
 
 
 

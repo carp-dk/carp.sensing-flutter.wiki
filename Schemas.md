@@ -23,9 +23,9 @@ The tables below outlines the setting of these schemas (except `none` which just
 
 Type            | enabled | frequency | duration | Notes
 ----------------|:-------:|:---------:|:--------:|:------------
-`accelerometer` | no      | 1000 ms   |    20 ms | Not enabled pr. default.
-`gyroscope `    | no      | 1000 ms   |    20 ms | Not enabled pr. default.
-`pedometer ` | yes     | 234       |       234| 
+`accelerometer` | no      | 1,000 ms  |    20 ms | Not enabled pr. default.
+`gyroscope `    | no      | 1,000 ms  |    20 ms | Not enabled pr. default.
+`pedometer `    | yes     | 3,600 s   |          | Collected once pr. hour. 
 `light ` | yes     | 234       |       234| 
 `battery ` | yes     | 234       |       234| 
 `screen ` | yes     | 234       |       234| 

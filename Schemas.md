@@ -14,14 +14,16 @@ A [`SamplingSchema`]() is an easy way to configure sampling. CARP Mobile Sensing
 * [`minimum`]() - a minimum set of measures, with a minimum sampling rate
 * [`none`]() - no sampling at all (used to stop sampling)
 
+All of these schemas are available via factory methods on [`SamplingSchema`]().
+
 The tables below outlines the setting of these schemas (except `none` which just disables all measures).
 
 
 ## `SamplingSchema.common`
 
-Type         | enabled | frequency | duration | enabled
--------------|:-------:|:---------:|:--------:|:------------
-`accelerometer` | + | 234 | 234|+
+Type            | enabled | frequency | duration | Notes
+----------------|:-------:|:---------:|:--------:|:------------
+`accelerometer` | yes     | 234       |       234| 
 
 
 

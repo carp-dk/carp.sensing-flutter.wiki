@@ -16,7 +16,7 @@ A [`SamplingSchema`]() is an easy way to configure sampling. CARP Mobile Sensing
 
 The table below outlines the setting of these schemas (except `none` which just disables all measures).
 
-             | common  |            |          | minimum
+             | common  |           |          | minimum
 Type         | enabled | frequency | duration | enabled
 -------------|:-------:|:---------:|:--------:|:------------
 `accelerometer` | ok | test | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects accelerometer data.

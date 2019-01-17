@@ -23,7 +23,7 @@ The tables below outlines the setting of these schemas (except `none` which just
 
 Type            | enabled | frequency | duration | Notes
 ----------------|:-------:|:---------:|:--------:|:---------------------------
-`accelerometer` | no      | 1s        |    10ms  | Not enabled pr. default. Sample every sec for 20 ms.
+`accelerometer` | no      | 1s        |    10ms  | Not enabled pr. default. Sample every sec for 10 ms.
 `gyroscope `    | no      | 1s        |    10ms  | Not enabled pr. default
 `pedometer `    | yes     | 1h        |          | Once pr. hour
 `light `        | no      | 60s       |     1s   | Once pr. minute for 1 second

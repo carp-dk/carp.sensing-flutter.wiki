@@ -7,15 +7,7 @@ CARP Mobile Sensing make extensive use of `schemas` to achieve higher-level func
 
 As outlined in the [Domain Model](Domain-Model), sampling is configured by specifying a [`Measure`]() for each measure to be done. However, it can be tedious to specify all the details of the many different measures and it is, furthermore, not easy to know all of the nitty-gritty details of configuring probes (via measures). What is, for example, a good sampling frequency for accelerometer data? Or, what is a good window for bluetooth scanning? 
 
-A [`SamplingSchema`]() is an easy way to configure sampling. There are two ways to use sampling schemas; you can [create your own](Extending#adding-sampling-schemas) or you can use some of the built-in schemas. CARP Mobile Sensing comes with a set of built-in sampling schemas:
-
-* [`common`]() - a default, most common configuration of all known measures
-* [`maximum`]() - using the `common` default configuration of all probes, but enabling all measures
-* [`light`]() - a light configuration, enabling low-frequent sampling but with good coverage
-* [`minimum`]() - a minimum set of measures, with a minimum sampling rate
-* [`none`]() - no sampling at all (used to stop sampling)
-
-All of these schemas are available via factory methods on [`SamplingSchema`]().
+A [`SamplingSchema`]() is an easy way to configure sampling. There are two ways to use sampling schemas; you can [create your own](Extending#adding-sampling-schemas) or you can use some of the built-in schemas. 
 
 A sampling schema can be specified and applied when creating a [`StudyController`](). For example, the following would create a study controller that uses the `common` sampling schema.
 
@@ -31,6 +23,16 @@ A sampling schema can be specified and applied when creating a [`StudyController
   // listening on all data events from the study
   controller.events.forEach(print);
 ````
+
+CARP Mobile Sensing comes with a set of built-in sampling schemas:
+
+* [`common`]() - a default, most common configuration of all known measures
+* [`maximum`]() - using the `common` default configuration of all probes, but enabling all measures
+* [`light`]() - a light configuration, enabling low-frequent sampling but with good coverage
+* [`minimum`]() - a minimum set of measures, with a minimum sampling rate
+* [`none`]() - no sampling at all (used to stop sampling)
+
+All of these schemas are available via factory methods on [`SamplingSchema`]().
 
 
 

@@ -41,6 +41,37 @@ A new `SamplingSchema` can be created to address domain-specific sampling. The f
 
 ````
 
+This schema can then be used to built a `Study` with a set of `Measure`s that corresponds to this schema. For example, the following would create a study and then add all the measures from the `activitySchema` above as measures.
+
+````dart
+  //creating a study
+  Study study = Study('DF#4dD', 'user@cachet.dk',
+      name: 'A outdoor activity study',
+      dataEndPoint: FileDataEndPoint()
+        ..bufferSize = 50 * 1000
+        ..zip = true
+        ..encrypt = false);
+
+  // adding all measure from the activity schema to one overall 'sensing' task
+  study.addTask(Task('Sensing Task')..measures = activitySchema.measures.values);
+````
+
+If you want to divide the measures into separate tasks, this can also be done like;
+
+````dart
+  // adding the measures to two separate tasks, while also adding a new light measure to the 2nd task
+  study.addTask(Task('Activity Sensing Task #1')
+    ..measures =
+        activitySchema.getMeasureList([DataType.PEDOMETER, DataType.LOCATION, DataType.ACTIVITY, DataType.WEATHER]));
+  study.addTask(Task('Phone Sensing Task #2')
+    ..measures = activitySchema.getMeasureList([DataType.SCREEN, DataType.NOISE])
+    ..addMeasure(PeriodicMeasure(MeasureType(NameSpace.CARP, DataType.LIGHT),
+        name: "Ambient Light", frequency: 11 * 1000, duration: 700)));
+````
+
+As shown, additional measures - in this case a Light measure - can also be added.
+
+
 
 ## Adding a New Data and/or Study Manager
 

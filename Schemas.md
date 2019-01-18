@@ -20,7 +20,7 @@ All of these schemas are available via factory methods on [`SamplingSchema`]().
 The tables below outlines the setting of these schemas (except `none` which just disables all measures).
 
 
-## `SamplingSchema.common`
+### `SamplingSchema.common`
 
 Type            | enabled | frequency | duration | Notes
 ----------------|:-------:|:---------:|:--------:|:---------------------------

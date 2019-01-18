@@ -5,8 +5,8 @@ This is done by implementing classes that inherits from the (abstract) classes i
 
 There are a couple of ways to extend the library according to the following scenarios:
 
-* [Adding new sensing capabilities (Measures and Probes)](#adding-new-sensing-capabilities)
-* [Adding a Sampling Schema]()
+* [Adding new sensing capabilities](#adding-new-sensing-capabilities)  (Measures and Probes)
+* [Adding a Sampling Schema](#adding-sampling-schemas)
 * [Adding a Data and/or Study Manager]()
 
 ## Adding New Sensing Capabilities
@@ -18,6 +18,9 @@ If you want to add new sensing capabilities you would basically create new class
 * `Probe` - specifies how data is collected
 
 See e.g. the [`location`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/location/location-library.html) library for an example of how these three classes are created for sampling location data.
+
+## Adding Sampling Schemas
+
 
 ## Adding a New Data and/or Study Manager
 

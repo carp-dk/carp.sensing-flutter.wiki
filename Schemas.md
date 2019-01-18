@@ -27,13 +27,13 @@ Type            | enabled | frequency | duration | Notes
 `accelerometer` | no      | 1s        |    10ms  | Not enabled pr. default. Sample every sec for 10 ms.
 `gyroscope `    | no      | 1s        |    10ms  | Not enabled pr. default
 `pedometer `    | yes     | 1h        |          | Once pr. hour
-`light `        | no      | 60s       |     1s   | Once pr. minute for 1 second
+`light `        | yes     | 60s       |     1s   | Once pr. minute for 1 second
 `battery `      | yes     |           |          | Pr. battery change event
 `screen `       | yes     |           |          | On every screen event
 `memory `       | no      | 10s       |          | Not enabled pr. default
 `location `     | yes     |           |          | On every location event 
 `connectivity ` | yes     |           |          | On every connectivity change event
-`bluetooth `    | no      | 1h        |      2s  | Not enables pr. default. Scans for 2 secs. every hour 
+`bluetooth `    | yes     | 1h        |      2s  | Not enables pr. default. Scans for 2 secs. every hour 
 `apps `         | yes     | 24h       |          | Once a day
 `app_usage `    | yes     | 1h        |      1h  | Once pr. hour for the last hour
 `audio `        | no      | 60s       |     2s   | Not enabled pr. default. Sample every min for 2 secs. 
@@ -43,10 +43,10 @@ Type            | enabled | frequency | duration | Notes
 `telephony `    | yes     |           |          | On every phone event
 `text_message_log ` | no  |           |          | Not enabled. 
 `text_message ` | yes     |           |          | On every text message event
-`weather `      | no      |   2h      |          | Not enabled pr. default. Sample every 2nd hour
+`weather `      | yes     |   2h      |          | Sample every 2nd hour
 
 
-## `SamplingSchema.light`
+### `SamplingSchema.light`
 
 Type            | enabled | frequency | duration | Notes
 ----------------|:-------:|:---------:|:--------:|:---------------------------
@@ -58,43 +58,43 @@ Type            | enabled | frequency | duration | Notes
 `screen `       | yes     |           |          | On every screen event
 `memory `       | no      | 10s       |          | Not enabled pr. default
 `location `     | yes     |           |          | On every location event 
-`connectivity ` | yes     |           |          | On every connectivity change event
+`connectivity ` | no      |           |          | On every connectivity change event
 `bluetooth `    | no      | 1h        |      2s  | Not enables pr. default. Scans for 2 secs. every hour 
 `apps `         | yes     | 24h       |          | Once a day
 `app_usage `    | yes     | 1h        |      1h  | Once pr. hour for the last hour
 `audio `        | no      | 60s       |     2s   | Not enabled pr. default. Sample every min for 2 secs. 
-`noise `        | yes     | 60s       |       2s | Sample every min for 2 secs.
+`noise `        | yes     | 600s      |       2s | Sample every 10 min for 2 secs.
 `activity `     | yes     |           |          | On every activity detection
 `phone_log `    | no      |           |          | Not enabled. 
-`telephony `    | yes     |           |          | On every phone event
+`telephony `    | no      |           |          | On every phone event
 `text_message_log ` | no  |           |          | Not enabled. 
-`text_message ` | yes     |           |          | On every text message event
-`weather `      | no      |   2h      |          | Not enabled pr. default. Sample every 2nd hour
+`text_message ` | no      |           |          | On every text message event
+`weather `      | no      |   2h      |          | Not enabled. 
 
 
-## `SamplingSchema.minimum`
+### `SamplingSchema.minimum`
 
 Type            | enabled | frequency | duration | Notes
 ----------------|:-------:|:---------:|:--------:|:---------------------------
 `accelerometer` | no      | 1s        |    10ms  | Not enabled pr. default. Sample every sec for 10 ms.
 `gyroscope `    | no      | 1s        |    10ms  | Not enabled pr. default
-`pedometer `    | yes     | 1h        |          | Once pr. hour
+`pedometer `    | no      | 1h        |          | Once pr. hour
 `light `        | no      | 60s       |     1s   | Once pr. minute for 1 second
 `battery `      | yes     |           |          | Pr. battery change event
 `screen `       | yes     |           |          | On every screen event
 `memory `       | no      | 10s       |          | Not enabled pr. default
-`location `     | yes     |           |          | On every location event 
-`connectivity ` | yes     |           |          | On every connectivity change event
+`location `     | no      |           |          | On every location event 
+`connectivity ` | no      |           |          | On every connectivity change event
 `bluetooth `    | no      | 1h        |      2s  | Not enables pr. default. Scans for 2 secs. every hour 
 `apps `         | yes     | 24h       |          | Once a day
 `app_usage `    | yes     | 1h        |      1h  | Once pr. hour for the last hour
 `audio `        | no      | 60s       |     2s   | Not enabled pr. default. Sample every min for 2 secs. 
-`noise `        | yes     | 60s       |       2s | Sample every min for 2 secs.
-`activity `     | yes     |           |          | On every activity detection
+`noise `        | no      | 60s       |       2s | Sample every min for 2 secs.
+`activity `     | no      |           |          | On every activity detection
 `phone_log `    | no      |           |          | Not enabled. 
-`telephony `    | yes     |           |          | On every phone event
+`telephony `    | no      |           |          | On every phone event
 `text_message_log ` | no  |           |          | Not enabled. 
-`text_message ` | yes     |           |          | On every text message event
+`text_message ` | no      |           |          | On every text message event
 `weather `      | no      |   2h      |          | Not enabled pr. default. Sample every 2nd hour
 
 

@@ -48,7 +48,7 @@ This schema can then be used to built a `Study` with a set of `Measure`s that co
   Study study = Study('DF#4dD', 'user@cachet.dk',
       name: 'A outdoor activity study',
       dataEndPoint: FileDataEndPoint()
-        ..bufferSize = 50 * 1000
+        ..bufferSize = 500 * 1000
         ..zip = true
         ..encrypt = false);
 

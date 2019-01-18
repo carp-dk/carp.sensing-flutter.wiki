@@ -21,6 +21,8 @@ See e.g. the [`location`](https://pub.dartlang.org/documentation/carp_mobile_sen
 
 ## Adding Sampling Schemas
 
+A new `SamplingSchema` can be created 
+
 
 ## Adding a New Data and/or Study Manager
 

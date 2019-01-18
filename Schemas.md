@@ -17,6 +17,23 @@ A [`SamplingSchema`]() is an easy way to configure sampling. There are two ways 
 
 All of these schemas are available via factory methods on [`SamplingSchema`]().
 
+A sampling schema can be specified and applied when creating a [StudyController](). For example, the following would create a study controller that uses the `common` sampling schema.
+
+````dart
+  StudyController controller = StudyController(
+    study,
+    samplingSchema: SamplingSchema.common(),
+  );
+
+  controller.initialize();
+  controller.start();
+
+  // listening on all data events from the study
+  controller.events.forEach(print);
+````
+
+
+
 The tables below outlines the setting of these schemas (except `none` which just disables all measures).
 
 

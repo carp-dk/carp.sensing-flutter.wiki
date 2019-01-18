@@ -7,7 +7,7 @@ CARP Mobile Sensing make extensive use of `schemas` to achieve higher-level func
 
 As outlined in the [Domain Model](Domain-Model), sampling is configured by specifying a [`Measure`]() for each measure to be done. However, it can be tedious to specify all the details of the many different measures and it is, furthermore, not easy to know all of the nitty-gritty details of configuring probes (via measures). What is, for example, a good sampling frequency for accelerometer data? Or, what is a good window for bluetooth scanning? 
 
-A [`SamplingSchema`]() is an easy way to configure sampling. There are two ways to use sampling schemas; you can create your own or you can use some of the built-in schemas. 
+A [`SamplingSchema`]() is an easy way to configure sampling. There are two ways to use sampling schemas; you can [create your own](Extending#adding-sampling-schemas) or you can use some of the built-in schemas. 
 
 CARP Mobile Sensing comes with a set of built-in sampling schemas:
 

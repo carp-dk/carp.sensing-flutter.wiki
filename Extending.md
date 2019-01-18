@@ -21,7 +21,25 @@ See e.g. the [`location`](https://pub.dartlang.org/documentation/carp_mobile_sen
 
 ## Adding Sampling Schemas
 
-A new `SamplingSchema` can be created 
+A new `SamplingSchema` can be created to address domain-specific sampling. The following example creates an outdoor activity sampling schema
+
+````dart
+  SamplingSchema activitySchema = SamplingSchema(name: 'Connectivity Sampling Schema', powerAware: true)
+    ..measures.addEntries([
+      MapEntry(DataType.PEDOMETER,
+          PeriodicMeasure(MeasureType(NameSpace.CARP, DataType.PEDOMETER), enabled: true, frequency: 60 * 60 * 1000)),
+      MapEntry(DataType.SCREEN, Measure(MeasureType(NameSpace.CARP, DataType.SCREEN), enabled: true)),
+      MapEntry(DataType.LOCATION, Measure(MeasureType(NameSpace.CARP, DataType.LOCATION), enabled: true)),
+      MapEntry(
+          DataType.NOISE,
+          PeriodicMeasure(MeasureType(NameSpace.CARP, DataType.NOISE),
+              enabled: true, frequency: 60 * 1000, duration: 2 * 1000)),
+      MapEntry(DataType.ACTIVITY, Measure(MeasureType(NameSpace.CARP, DataType.ACTIVITY), enabled: true)),
+      MapEntry(DataType.WEATHER,
+          WeatherMeasure(MeasureType(NameSpace.CARP, DataType.WEATHER), enabled: true, frequency: 2 * 60 * 60 * 1000))
+    ]);
+
+````
 
 
 ## Adding a New Data and/or Study Manager

@@ -117,7 +117,4 @@ Type            | enabled | frequency | duration | Notes
 `weather `      | no      |   2h      |          | Not enabled pr. default. Sample every 2nd hour
 
 
-
-
-
 # Privacy Schema

@@ -31,11 +31,11 @@ Application probes collect application-specific data, such as the contact list, 
 Type          | Android | iOS | Library | Description
 --------------|:-------:|:---:|:-------:|:------------
 `phone_log` | + | + | [`communication`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/communication/communication-library.html) | Log of phone calls in/out.
-`telephony` | ~ | N/A | [`communication`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/communication/communication-library.html) | Telephony events (in/out-going).
+`telephony` | ~ | - | [`communication`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/communication/communication-library.html) | Telephony events (in/out-going).
 `text_message_log` | + | + | [`communication`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/communication/communication-library.html) | Log of text messages (sms) in/out.
 `text_message` | + | + | [`communication`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/communication/communication-library.html) | Text message (sms) events when received.
-`apple_healthkit` | N/A | ~ |  [``]() | Health data from Apple HealthKit.
-`google_fit` | ~ | N/A | [``]() | Health data from GoogleFit.
+`apple_healthkit` | - | ~ |  [``]() | Health data from Apple HealthKit.
+`google_fit` | ~ | - | [``]() | Health data from GoogleFit.
 
 
 ## 3rd Party Probes
@@ -48,7 +48,7 @@ Type          | Android | iOS | Library | Description
 `movisens`    |    ~     | ~    |         | Integration to the Movisens [Move4](https://www.movisens.com/en/products/activity-sensor/) and [EcgMove4](https://www.movisens.com/en/products/ecg-sensor/).
 
 ```
-  + : implemented and tested
- N/A : unavailable in OS
-   ~ : not implemented yet
+ + : implemented and tested
+ ~ : not implemented yet
+ - : unavailable in OS
 ```

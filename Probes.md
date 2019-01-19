@@ -13,7 +13,7 @@ Type         | Android | iOS | Library | Description
 `pedometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects pedometer (step count) data from the device on-board sensor.
 `light` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects ambient light from the phone's front light sensor.
 `battery` | + | + | [`hardware`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/hardware/hardware-library.html) | Battery charging status and battery level.
-`screen` | + | ok+| [`hardware`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/hardware/hardware-library.html) | Screen event (on/off/unlock).
+`screen` | + | +| [`hardware`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/hardware/hardware-library.html) | Screen event (on/off/unlock).
 `memory` | + | + | [`hardware`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/hardware/hardware-library.html) | Free memory.
 `location` | + | + | [`location`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/location/location-library.html) | Location API on phone.
 `connectivity` | + | + | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | Connectivity status.
@@ -45,11 +45,10 @@ Type          | Android | iOS | Library | Description
 Type          | Android | iOS | Library | Description
 --------------|:-------:|:---:|:-------:|:------------
 `weather`     |    +     | +     |    [`weather`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html )    | Current weather, and weather forecasting
-`movisens`    |         |     |         |
+`movisens`    |    ~     | ~    |         | Integration to the Movisens [Move4](https://www.movisens.com/en/products/activity-sensor/) and [EcgMove4](https://www.movisens.com/en/products/ecg-sensor/).
 
 ```
-  ok : implemented and tested
-test : implemented but not tested
+  + : implemented and tested
  N/A : unavailable in OS
    ~ : not implemented yet
 ```

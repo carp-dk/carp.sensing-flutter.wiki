@@ -49,6 +49,6 @@ Type          | Android | iOS | Library | Description
 
 ```
  + : implemented and tested
- ~ : not implemented yet
  - : unavailable in OS
+ ~ : not implemented yet
 ```

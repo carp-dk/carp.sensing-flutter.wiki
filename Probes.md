@@ -40,7 +40,7 @@ Type          | Android | iOS | Library | Description
 
 ## 3rd Party Probes
 
-3rd party probes collect data from 3rd party APIs. This can be web-based APIs (such as the `weather' probe) or from bluetooth connected devices (like the `movisens` sensors).
+3rd party probes collect data from 3rd party APIs. This can be web-based APIs (such as the `weather` probe) or from bluetooth connected devices (like the `movisens` sensors).
 
 Type          | Android | iOS | Library | Description
 --------------|:-------:|:---:|:-------:|:------------

@@ -23,27 +23,55 @@ The `Measure` specify what to measure. This done by specifying the `MeasureType`
 
 Most measures are of either of type `Measure` or `PeriodicMeasure`. However, a few specialised measures exists (like `WeatherMeasure`). You can create your own measures as part of [extending the framework](Extending).
 
-An example of creating a `Study` is shown here:
+Now that we know to configure a measure, we're ready to create the study - which basically just is a list of tasks with a list of measures. An example of creating a `Study` is shown here:
 
-```dart
-  // Instantiate a new study
-  Study study = new Study("1234", "user@dtu.dk", name: "Test study #1");
+````dart
+  // create the study - id and user id are required
+  Study study = Study('DF#4dD', 'user@cachet.dk',
+      name: 'A outdoor activity study',
+      dataEndPoint: FileDataEndPoint()
+        ..bufferSize = 500 * 1000
+        ..zip = true
+        ..encrypt = false)
 
-  // Create a parallel task to hold measures
-  Task task = new ParallelTask("Simple Task");
-
-  // Create a battery and location measures and add them to the task
+  // Create a task that take a a battery and location measures.
   // Both are listening on events from changes from battery and location
-  task.addMeasure(new BatteryMeasure(ProbeRegistry.BATTERY_MEASURE));
-  task.addMeasure(new LocationMeasure(ProbeRegistry.LOCATION_MEASURE));
+  study.addTask(Task('Location and Battery Task')
+    ..addMeasure(Measure(MeasureType(NameSpace.CARP, DataType.BATTERY)))
+    ..addMeasure(Measure(MeasureType(NameSpace.CARP, DataType.LOCATION))));
 
-  // Create a measure for collecting text messages
-  // Add some specific configuration to it, which later can be used by the probe.
-  Measure measure = new Measure(ProbeRegistry.TEXT_MESSAGE_MEASURE);
-  measure.configuration["store_message_body"] = "false";
-  task.addMeasure(measure);
-  
-``` 
+  // Create another task to collect activity and weather information
+  study.addTask(SequentialTask('Sample Activity with Weather Task')
+    ..addMeasure(Measure(MeasureType(NameSpace.CARP, DataType.ACTIVITY))..configuration['jakob'] = 'was here')
+    ..addMeasure(PeriodicMeasure(MeasureType(NameSpace.CARP, DataType.WEATHER))));
+
+  study.addTask(Task('Location Task')..addMeasure(Measure(MeasureType(NameSpace.CARP, DataType.LOCATION))));
+
+  study.addTask(ParallelTask('Sensor Task')
+    ..addMeasure(PeriodicMeasure(MeasureType(NameSpace.CARP, DataType.ACCELEROMETER),
+        frequency: 10 * 1000, // sample every 10 secs
+        duration: 100 // for 100 ms
+        ))
+    ..addMeasure(PeriodicMeasure(MeasureType(NameSpace.CARP, DataType.GYROSCOPE),
+        frequency: 20 * 1000, // sample every 20 secs
+        duration: 100 // for 100 ms
+        )));
+
+  study.addTask(Task('Audio Recording Task')
+    ..addMeasure(AudioMeasure(MeasureType(NameSpace.CARP, DataType.AUDIO),
+        frequency: 10 * 60 * 1000, // sample sound every 10 min
+        duration: 10 * 1000, // for 10 secs
+        studyId: study.id))
+    ..addMeasure(NoiseMeasure(MeasureType(NameSpace.CARP, DataType.NOISE),
+        frequency: 10 * 60 * 1000, // sample sound every 10 min
+        duration: 10 * 1000, // for 10 secs
+        samplingRate: 500 // configure sampling rate to 500 ms
+        )));
+
+  study.addTask(SequentialTask('Task collecting a list of all installed apps')
+    ..addMeasure(Measure(MeasureType(NameSpace.CARP, DataType.APPS))));
+
+```` 
 
 ## Data Collection
 

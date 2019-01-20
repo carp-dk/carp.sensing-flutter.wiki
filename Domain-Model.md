@@ -21,10 +21,7 @@ The `Measure` specify what to measure. This done by specifying the `MeasureType`
     ..duration = 2 * 1000;
 ````
 
-The `Measure` class can be extended to specify specific measures. For example, the `WeatherMeasure` specify the `frequency` and `duration` of data collection by polling a [probe](Probe) on a regular basis.
-
-If you don't want to extend the `Measure` class, you can add configuration to its `configuration` as simple String key-value pairs.
-
+Most measures are of either of type `Measure` or `PeriodicMeasure `. However, a few specialised measures exists (like `WeatherMeasure`). You can create your own measures as part of [extending the framework](Extending).
 
 An example of creating a `Study` is shown here:
 

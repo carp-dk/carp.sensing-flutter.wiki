@@ -34,27 +34,21 @@ Now that we know to configure a measure, we're ready to create the study - which
         ..zip = true
         ..encrypt = false)
 
-  // Create a task that take a a battery and location measures.
-  // Both are listening on events from changes from battery and location
-  study.addTask(Task('Location and Battery Task')
-    ..addMeasure(Measure(MeasureType(NameSpace.CARP, DataType.BATTERY)))
-    ..addMeasure(Measure(MeasureType(NameSpace.CARP, DataType.LOCATION))));
-
-  // Create another task to collect activity and weather information
+  // add a task that collect location, activity and weather information
   study.addTask(SequentialTask('Sample Activity with Weather Task')
-    ..addMeasure(Measure(MeasureType(NameSpace.CARP, DataType.ACTIVITY))..configuration['jakob'] = 'was here')
-    ..addMeasure(PeriodicMeasure(MeasureType(NameSpace.CARP, DataType.WEATHER))));
+    ..addMeasure(Measure(MeasureType(NameSpace.CARP, DataType.LOCATION)))
+    ..addMeasure(Measure(MeasureType(NameSpace.CARP, DataType.ACTIVITY)))
+    ..addMeasure(WeatherMeasure(MeasureType(NameSpace.CARP, DataType.WEATHER))));
 
-  study.addTask(Task('Location Task')..addMeasure(Measure(MeasureType(NameSpace.CARP, DataType.LOCATION))));
-
+  // add sensor collection from accelerometer and gyroscope (careful - these generate a lot of data!)
   study.addTask(ParallelTask('Sensor Task')
     ..addMeasure(PeriodicMeasure(MeasureType(NameSpace.CARP, DataType.ACCELEROMETER),
         frequency: 10 * 1000, // sample every 10 secs
-        duration: 100 // for 100 ms
+        duration: 10 // for 10 ms
         ))
     ..addMeasure(PeriodicMeasure(MeasureType(NameSpace.CARP, DataType.GYROSCOPE),
         frequency: 20 * 1000, // sample every 20 secs
-        duration: 100 // for 100 ms
+        duration: 10 // for 10 ms
         )));
 
   study.addTask(Task('Audio Recording Task')
@@ -70,7 +64,6 @@ Now that we know to configure a measure, we're ready to create the study - which
 
   study.addTask(SequentialTask('Task collecting a list of all installed apps')
     ..addMeasure(Measure(MeasureType(NameSpace.CARP, DataType.APPS))));
-
 ```` 
 
 ## Data Collection

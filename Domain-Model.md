@@ -1,16 +1,27 @@
 The [`carp_mobile_sensing`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/) library makes use of a set of core [`domain`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain/domain-library.html) concepts which can be related to setting up a `Study`, collecting `Datum`s via `Probe`s and handing it over to a `DataBackend`.
 
-## Study
+## Configuration of a Study - `Study`, `Task`, `Measure`
 
 Data collection is configures as a `Study`. A `Study` holds a set of `Task`s which again hold a set of `Measure`s.
 
 `  Study---*Task---*Meassure`
     
-A `Study` can be fetched via a `StudyManager`.
+A `Study` can be fetched via a `StudyManager`. At the time of writing, no study managers have been implemented, so you should create your own study 'by hand' (or create your own study manager).
 
-There are two types of tasks; the `SequentialTask` which takes all its measures in sequence, and `ParallelTask`, which starts immediately and runs all measures in parallel. Note that most measures are done either in an polling manner or as listeners to the underlying sensors. Hence, most measures run infinitely and in parallel. 
+There are two types of tasks; the `SequentialTask` which takes all its measures in sequence, and `ParallelTask`, which starts immediately and runs all measures in parallel. Note that most measures are done either periodically (i.e. on a regular basis) or as listeners to the underlying sensors. Hence, most measures run infinitely and in parallel. 
 
-The `Measure` specify what to measure. The `Measure` class can be extended to specify specific measures. For example, the `PollingProbeMeasure` specify the `frequency` and `duration` of data collection by polling a [probe](Probe) on a regular basis.
+The `Measure` specify what to measure. This done by specifying the `MeasureType` of the `Measure`. For example, the following would create two measure; one (`mLco`) for sampling location data based on event from the underlying location API on the phone, and one (`mBT`) that scans for bluetooth devices every 10 minutes using a scanning window of 2 seconds. 
+
+````dart
+  Measure mLoc = Measure(MeasureType(NameSpace.CARP, DataType.LOCATION));
+
+  Measure mBT = PeriodicMeasure(MeasureType(NameSpace.CARP, DataType.BLUETOOTH))
+    ..enabled = true
+    ..frequency = 10 * 60 * 1000
+    ..duration = 2 * 1000;
+````
+
+The `Measure` class can be extended to specify specific measures. For example, the `WeatherMeasure` specify the `frequency` and `duration` of data collection by polling a [probe](Probe) on a regular basis.
 
 If you don't want to extend the `Measure` class, you can add configuration to its `configuration` as simple String key-value pairs.
 

@@ -9,7 +9,7 @@ As outlined in the [Domain Model](Domain-Model), sampling is configured by speci
 
 A [`SamplingSchema`]() is an easy way to configure sampling. There are two ways to use sampling schemas; you can [create your own](Extending#adding-sampling-schemas) or you can use some of the built-in schemas. 
 
-A sampling schema can be specified and applied when creating a [`StudyController`](). For example, the following would create a study controller that uses the `common` sampling schema.
+A sampling schema can be specified and applied when creating a [`StudyController`](). For example, the following would create a study controller that adapts the measures in `study` to the `common` sampling schema.
 
 ````dart
   StudyController controller = StudyController(
@@ -34,7 +34,15 @@ CARP Mobile Sensing comes with a set of built-in sampling schemas:
 
 All of these schemas are available via factory methods on [`SamplingSchema`]().
 
+These default schemas can be used to create your own `Study`. For example, if you want to use the default (`common`) schema when creating a `study`, then do like this:
 
+````dart
+ Study study = Study('DF#4dD', 'user@cachet.dk',
+    name: 'CARP Mobile Sensing - default configuration', 
+    dataEndPoint: DataEndPoint(DataEndPointType.PRINT)
+   )
+   ..addTask(Task()..measures = SamplingSchema.common(namespace: NameSpace.CARP).measures.values.toList());
+````
 
 The tables below outlines the setting of these schemas (except `none` which just disables all measures).
 

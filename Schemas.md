@@ -37,11 +37,10 @@ All of these schemas are available via factory methods on [`SamplingSchema`]().
 These default schemas can be used to create your own `Study`. For example, if you want to use the default (`common`) schema when creating a `study`, then do like this:
 
 ````dart
- Study study = Study('DF#4dD', 'user@cachet.dk',
-    name: 'CARP Mobile Sensing - default configuration', 
-    dataEndPoint: DataEndPoint(DataEndPointType.PRINT)
-   )
-   ..addTask(Task()..measures = SamplingSchema.common(namespace: NameSpace.CARP).measures.values.toList());
+ Study study = Study('DF#4dD', 'user@cachet.dk')
+        ..name = 'CARP Mobile Sensing - default configuration'
+        ..dataEndPoint = DataEndPoint(DataEndPointType.PRINT)
+        ..addTask(Task()..measures = SamplingSchema.common(namespace: NameSpace.CARP).measures.values.toList());
 ````
 
 The tables below outlines the setting of these schemas (except `none` which just disables all measures).

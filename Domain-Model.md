@@ -1,6 +1,6 @@
 The [`carp_mobile_sensing`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/) library makes use of a set of core [`domain`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/domain/domain-library.html) concepts which can be related to setting up a `Study`, collecting `Datum`s via `Probe`s and handing it over to a `DataBackend`.
 
-## Configuration of a Study - `Study`, `Task`, `Measure`
+## Configuration of a Study
 
 Data collection is configures as a `Study`. A `Study` holds a set of `Task`s which again hold a set of `Measure`s.
 
@@ -82,34 +82,26 @@ By using the `SamplingSchema.common()` factory we can access a list of measure w
 
 ## Data Collection
 
-The [`runtime`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime/runtime-library.html) contains the main classes for running studies and collecting data. 
+The [`runtime`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime/runtime-library.html) library contains the main classes for running studies and collecting data. 
 
-The `StudyExecutor` is responsible for executing a `Study`. For each `Task`, it starts a `TaskExecutor`, which collects data as specified in its `Measure` specification. 
-Each measure has a `measureType` which is use to look up an appropriate `Probe` in the `ProbeRegistry`. The probe is initialized and started. 
+The `StudyController` is responsible for controlling and executing a `Study`. For each `Task`, it starts a `TaskExecutor`, which collects data as specified in its `Measure` specification. Each measure has a `measureType` which is use to look up an appropriate `Probe` in the `ProbeRegistry`. The probe is initialized and started. 
 
-Note that the `StudyExecutor` and `TaskExecutor` are themselves probes and hence work as a 'super probe'. This - amongst other things - imply that you can add `ProbeListener`s to a study manager.
+Note that the `StudyExecutor` and `TaskExecutor` are themselves probes and hence work as a 'super probe'. This - amongst other things - imply that you can listen to the stream of `events` both from the overall study as well as from each probe.
 
-Probes collect data as `Datum` objects. For example, the [`LocationDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/location/LocationDatum-class.html) holds data on GPS data. When a probe has collected a datum object, it hand over this datum to the `DataEndPoint` of the study and notifies its listeners.
+Probes collect data as `Datum` objects. For example, the [`LocationDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/location/LocationDatum-class.html) holds data on GPS data. When a probe has collected a datum object, it hand over this datum to the `DataEndPoint` of the study.
 
 ```dart
-  // Create an executor that can execute this study.
-  StudyExecutor executor = new StudyExecutor(study);
-  // add `this` as a [ProbeListener] so we can update the log.
-  // see the [notify()] method
-  executor.addProbeListener(this);
-  executor.initialize();
-  executor.start();
-```
+  StudyController controller = StudyController(study);
+  await controller.initialize();
+  await controller.start();
+  print("Sensing started ...");
 
-There are four main types of probes:
- 
- * `DatumProbe` -   a probe that collects one piece of data and then returns. 
-                    Used to collect a single piece of information, which may take a while to collect. 
-                    For example, network dependent sensors. 
- * `ListeningProbe` -   are triggered by a change in state within the underlying device or sensor. 
-                        For example, the `AccelerometerProbe` register itself as a listener on the accelerometer and collects movement data via a callback method.
- * `PollingProbe` - are triggered at regular intervals, specified by its `interval` property in 
-                    the `Measure`.
+  // listening on all data events from the study
+  controller.events.forEach(print);
+
+  // listening on a specific probe
+  ProbeRegistry.probes[DataType.LOCATION].events.forEach(print);
+```
 
 ## Study and Data Management
 

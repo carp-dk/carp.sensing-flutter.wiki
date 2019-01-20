@@ -33,7 +33,11 @@ Now that we know to configure a measure, we're ready to create the study - which
         ..bufferSize = 500 * 1000
         ..zip = true
         ..encrypt = false)
+````
 
+Once the study is created, then tasks and measures can be added.
+
+````dart
   // add a task that collect location, activity and weather information
   study.addTask(SequentialTask('Sample Activity with Weather Task')
     ..addMeasure(Measure(MeasureType(NameSpace.CARP, DataType.LOCATION)))
@@ -59,21 +63,18 @@ Now that we know to configure a measure, we're ready to create the study - which
 
 ### Sampling Schemas
 
-CARP Mobile Sensing have a notion of [Sampling Schemas](Schemas#sampling-schema). These can be used to set up a study in a much more convenient manner. For example, the following code sets up a study (almost) equivalent to the code above:
+CARP Mobile Sensing have a notion of [Sampling Schemas](Schemas#sampling-schema). These can be used to set up a study in a much more convenient manner. For example, the following code configures out study (almost) equivalent to the code above:
 
 ````dart
-  Study study = Study('DF#4dD', 'user@cachet.dk',
-      name: 'A outdoor activity study',
-      dataEndPoint: FileDataEndPoint()
-        ..bufferSize = 500 * 1000
-        ..zip = true
-        ..encrypt = false);
-
-  // adding a set of specific measures from the `common` sampling schema to one overall task
-  study.addTask(Task('Sensing Task #1')
-    ..measures = SamplingSchema.common()
-        .getMeasureList([DataType.PEDOMETER, DataType.LOCATION, DataType.ACTIVITY, DataType.WEATHER]));
-
+  study.addTask(Task('One Common Sensing Task')
+    ..measures = SamplingSchema.common().getMeasureList([
+      DataType.LOCATION,
+      DataType.ACTIVITY,
+      DataType.WEATHER,
+      DataType.ACCELEROMETER,
+      DataType.GYROSCOPE,
+      DataType.APPS
+    ]));
 ```
 
 

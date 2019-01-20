@@ -41,15 +41,17 @@ The tables below outlines the setting of these schemas (except `none` which just
 
 ### `SamplingSchema.common`
 
+This schema enables most of the measures, except the accelerometer and gyroscope sensor which generates a lot of data, and audio recording, phone log, and sms log which can be problematic from a privacy point-of-view.
+
 Type            | enabled | frequency | duration | Notes
 ----------------|:-------:|:---------:|:--------:|:---------------------------
-`accelerometer` | no      | 1s        |    10ms  | Not enabled pr. default. Sample every sec for 10 ms.
-`gyroscope `    | no      | 1s        |    10ms  | Not enabled pr. default
+`accelerometer` | no      | 1s        |    10ms  | Not enabled pr. default. Sample every sec for 10 ms
+`gyroscope `    | no      | 1s        |    10ms  | Not enabled pr. default. Sample every sec for 10 ms
 `pedometer `    | yes     | 1h        |          | Once pr. hour
 `light `        | yes     | 60s       |     1s   | Once pr. minute for 1 second
 `battery `      | yes     |           |          | Pr. battery change event
 `screen `       | yes     |           |          | On every screen event
-`memory `       | no      | 10s       |          | Not enabled pr. default
+`memory `       | yes     | 60s       |          | Once every minute
 `location `     | yes     |           |          | On every location event 
 `connectivity ` | yes     |           |          | On every connectivity change event
 `bluetooth `    | yes     | 1h        |      2s  | Not enables pr. default. Scans for 2 secs. every hour 
@@ -58,63 +60,41 @@ Type            | enabled | frequency | duration | Notes
 `audio `        | no      | 60s       |     2s   | Not enabled pr. default. Sample every min for 2 secs. 
 `noise `        | yes     | 60s       |       2s | Sample every min for 2 secs.
 `activity `     | yes     |           |          | On every activity detection
-`phone_log `    | no      |           |          | Not enabled. 
+`phone_log `    | no      |           |    30d   | Not enabled. Default setting is 30 days of log
 `telephony `    | yes     |           |          | On every phone event
-`text_message_log ` | no  |           |          | Not enabled. 
+`text_message_log ` | no  |           |          | Not enabled. Default setting is the entire log
 `text_message ` | yes     |           |          | On every text message event
-`weather `      | yes     |   2h      |          | Sample every 2nd hour
+`weather `      | yes     |   1h      |          | Sample every hour
 
 
 ### `SamplingSchema.light`
 
+The following table only shows the **enabled** measures in this schema. The default setting are similar to the setting in the `common` schema above. 
+
 Type            | enabled | frequency | duration | Notes
 ----------------|:-------:|:---------:|:--------:|:---------------------------
-`accelerometer` | no      | 1s        |    10ms  | Not enabled pr. default. Sample every sec for 10 ms.
-`gyroscope `    | no      | 1s        |    10ms  | Not enabled pr. default
 `pedometer `    | yes     | 1h        |          | Once pr. hour
-`light `        | no      | 60s       |     1s   | Once pr. minute for 1 second
 `battery `      | yes     |           |          | Pr. battery change event
 `screen `       | yes     |           |          | On every screen event
-`memory `       | no      | 10s       |          | Not enabled pr. default
 `location `     | yes     |           |          | On every location event 
-`connectivity ` | no      |           |          | On every connectivity change event
-`bluetooth `    | no      | 1h        |      2s  | Not enables pr. default. Scans for 2 secs. every hour 
 `apps `         | yes     | 24h       |          | Once a day
 `app_usage `    | yes     | 1h        |      1h  | Once pr. hour for the last hour
-`audio `        | no      | 60s       |     2s   | Not enabled pr. default. Sample every min for 2 secs. 
-`noise `        | yes     | 600s      |       2s | Sample every 10 min for 2 secs.
+`noise `        | yes     | 60s       |       2s | Sample every min for 2 secs.
 `activity `     | yes     |           |          | On every activity detection
-`phone_log `    | no      |           |          | Not enabled. 
-`telephony `    | no      |           |          | On every phone event
-`text_message_log ` | no  |           |          | Not enabled. 
-`text_message ` | no      |           |          | On every text message event
-`weather `      | no      |   2h      |          | Not enabled. 
 
 
 ### `SamplingSchema.minimum`
 
+The following table only shows the **enabled** measures and their settings in this schema.
+
+
 Type            | enabled | frequency | duration | Notes
 ----------------|:-------:|:---------:|:--------:|:---------------------------
-`accelerometer` | no      | 1s        |    10ms  | Not enabled pr. default. Sample every sec for 10 ms.
-`gyroscope `    | no      | 1s        |    10ms  | Not enabled pr. default
-`pedometer `    | no      | 1h        |          | Once pr. hour
-`light `        | no      | 60s       |     1s   | Once pr. minute for 1 second
 `battery `      | yes     |           |          | Pr. battery change event
 `screen `       | yes     |           |          | On every screen event
-`memory `       | no      | 10s       |          | Not enabled pr. default
-`location `     | no      |           |          | On every location event 
-`connectivity ` | no      |           |          | On every connectivity change event
-`bluetooth `    | no      | 1h        |      2s  | Not enables pr. default. Scans for 2 secs. every hour 
 `apps `         | yes     | 24h       |          | Once a day
 `app_usage `    | yes     | 1h        |      1h  | Once pr. hour for the last hour
-`audio `        | no      | 60s       |     2s   | Not enabled pr. default. Sample every min for 2 secs. 
-`noise `        | no      | 60s       |       2s | Sample every min for 2 secs.
-`activity `     | no      |           |          | On every activity detection
-`phone_log `    | no      |           |          | Not enabled. 
-`telephony `    | no      |           |          | On every phone event
-`text_message_log ` | no  |           |          | Not enabled. 
-`text_message ` | no      |           |          | On every text message event
-`weather `      | no      |   2h      |          | Not enabled pr. default. Sample every 2nd hour
+
 
 
 # Privacy Schema

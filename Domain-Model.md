@@ -38,7 +38,9 @@ Now that we know to configure a measure, we're ready to create the study - which
   study.addTask(SequentialTask('Sample Activity with Weather Task')
     ..addMeasure(Measure(MeasureType(NameSpace.CARP, DataType.LOCATION)))
     ..addMeasure(Measure(MeasureType(NameSpace.CARP, DataType.ACTIVITY)))
-    ..addMeasure(WeatherMeasure(MeasureType(NameSpace.CARP, DataType.WEATHER))));
+    ..addMeasure(WeatherMeasure(MeasureType(NameSpace.CARP, DataType.WEATHER))
+      ..enabled = true
+      ..frequency = 2 * 60 * 60 * 1000));
 
   // add sensor collection from accelerometer and gyroscope (careful - these generate a lot of data!)
   study.addTask(ParallelTask('Sensor Task')
@@ -49,17 +51,6 @@ Now that we know to configure a measure, we're ready to create the study - which
     ..addMeasure(PeriodicMeasure(MeasureType(NameSpace.CARP, DataType.GYROSCOPE),
         frequency: 20 * 1000, // sample every 20 secs
         duration: 10 // for 10 ms
-        )));
-
-  study.addTask(Task('Audio Recording Task')
-    ..addMeasure(AudioMeasure(MeasureType(NameSpace.CARP, DataType.AUDIO),
-        frequency: 10 * 60 * 1000, // sample sound every 10 min
-        duration: 10 * 1000, // for 10 secs
-        studyId: study.id))
-    ..addMeasure(NoiseMeasure(MeasureType(NameSpace.CARP, DataType.NOISE),
-        frequency: 10 * 60 * 1000, // sample sound every 10 min
-        duration: 10 * 1000, // for 10 secs
-        samplingRate: 500 // configure sampling rate to 500 ms
         )));
 
   study.addTask(SequentialTask('Task collecting a list of all installed apps')

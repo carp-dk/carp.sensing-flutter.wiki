@@ -66,6 +66,27 @@ Now that we know to configure a measure, we're ready to create the study - which
     ..addMeasure(Measure(MeasureType(NameSpace.CARP, DataType.APPS))));
 ```` 
 
+### Sampling Schemas
+
+CARP Mobile Sensing have a notion of [Sampling Schemas](Schemas#sampling-schema). These can be used to set up a study in a much more convenient manner. For example, the following code sets up a study (almost) equivalent to the code above:
+
+````dart
+  Study study = Study('DF#4dD', 'user@cachet.dk',
+      name: 'A outdoor activity study',
+      dataEndPoint: FileDataEndPoint()
+        ..bufferSize = 500 * 1000
+        ..zip = true
+        ..encrypt = false);
+
+  // adding a set of specific measures from the `common` sampling schema to one overall task
+  study.addTask(Task('Sensing Task #1')
+    ..measures = SamplingSchema.common()
+        .getMeasureList([DataType.PEDOMETER, DataType.LOCATION, DataType.ACTIVITY, DataType.WEATHER]));
+
+```
+
+
+
 ## Data Collection
 
 The [`runtime`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime/runtime-library.html) contains the main classes for running studies and collecting data. 

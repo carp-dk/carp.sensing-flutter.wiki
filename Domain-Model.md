@@ -75,8 +75,9 @@ CARP Mobile Sensing have a notion of [Sampling Schemas](Schemas#sampling-schema)
       DataType.GYROSCOPE,
       DataType.APPS
     ]));
-```
+````
 
+By using the `SamplingSchema.common()` factory we can access a list of measure with a standard configuration. Note, however, that the measures are configured according to this [table](Schemas#samplingschemacommon), which, for example, implies that the accelerometer and gyroscope measures are **not** enabled pr. default. Another difference is that all measures are added to one overall task and not divided into 3 tasks.
 
 
 ## Data Collection

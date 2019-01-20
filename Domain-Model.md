@@ -21,7 +21,7 @@ The `Measure` specify what to measure. This done by specifying the `MeasureType`
     ..duration = 2 * 1000;
 ````
 
-Most measures are of either of type `Measure` or `PeriodicMeasure `. However, a few specialised measures exists (like `WeatherMeasure`). You can create your own measures as part of [extending the framework](Extending).
+Most measures are of either of type `Measure` or `PeriodicMeasure`. However, a few specialised measures exists (like `WeatherMeasure`). You can create your own measures as part of [extending the framework](Extending).
 
 An example of creating a `Study` is shown here:
 

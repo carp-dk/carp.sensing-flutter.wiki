@@ -1,12 +1,12 @@
 This page describes the CARP data format for the data being sampled, i.e. the `carp` namespace.
 
-## `carp.accelerometer`
+### `carp.accelerometer`
 
-## `carp.gyroscope`
+### `carp.gyroscope`
 
-## `carp.pedometer`
+### `carp.pedometer`
 
-## `carp.light`
+### `carp.light`
 
 ## `carp.device`
 

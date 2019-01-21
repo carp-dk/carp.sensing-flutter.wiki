@@ -87,6 +87,13 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ### `carp.pedometer`
 
 ````json
+"carp_body":{  
+   "id":"b5d1b7d0-0b50-11e9-bbec-a1bdb411d91a",
+   "timestamp":"2019-01-21T21:01:23.785896Z",
+   "start_time":"2019-01-21T22:01:23.433511",
+   "end_time":"2019-01-21T22:01:23.785181",
+   "step_count":10131
+}
 ````
 
 ### `carp.light`

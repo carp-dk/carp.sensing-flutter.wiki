@@ -1,4 +1,4 @@
-This page describes the CARP data format for the data being sampled, i.e. the `carp` namespace.
+This page describes the CARP JSON data format for the data being sampled, i.e. the `carp` namespace.
 
 In general, the CARP data format consists of two parts; a `carp_header` and a `carp_body`. For example, a `carp.activity` data object would look like:
 

@@ -59,6 +59,9 @@ Accelerometer data are reported as a [`MultiDatum`](https://pub.dartlang.org/doc
 
 ### `carp.gyroscope`
 
+Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/core/MultiDatum-class.html) and hence returns a list of [`GyroscopeDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/GyroscopeDatum-class.html). 
+
+
 ````json
 ````
 
@@ -134,4 +137,3 @@ Accelerometer data are reported as a [`MultiDatum`](https://pub.dartlang.org/doc
 ## `carp.text_message_log`
 
 ## `carp.text_message`
-

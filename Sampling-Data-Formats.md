@@ -1,28 +1,45 @@
 This page describes the CARP data format for the data being sampled, i.e. the `carp` namespace.
 
+## `carp.accelerometer`
+
+## `carp.gyroscope`
+
+## `carp.pedometer`
+
+## `carp.light`
+
 ## `carp.device`
 
-## `carp.`
+## `carp.battery`
 
-## `carp.`
+## `carp.screen`
 
-## `carp.`
+## `carp.memory`
 
-## `carp.`
+## `carp.location`
 
-## `carp.`
+## `carp.connectivity`
 
-## `carp.`
+## `carp.bluetooth`
 
-## `carp.`
+## `carp.apps`
 
-## `carp.`
+## `carp.app_usage`
 
-## `carp.`
+## `carp.audio`
 
-## `carp.`
+## `carp.noise`
 
-## `carp.`
+## `carp.activity`
+
+## `carp.phone_log`
+
+## `carp.telephony`
+
+## `carp.text_message_log`
+
+## `carp.text_message`
+
 
 
 

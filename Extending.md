@@ -19,6 +19,14 @@ If you want to add new sensing capabilities you would basically create new class
 
 See e.g. the [`location`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/location/location-library.html) library for an example of how these three classes are created for sampling location data.
 
+### Auto generation of files 
+
+Files depending on JSON serialization can be generated using `build_runner`, by running the following command in the root of your Flutter project:
+```
+flutter packages pub run build_runner build --delete-conflicting-outputs
+```
+ 
+
 ## Adding Sampling Schemas
 
 A new `SamplingSchema` can be created to address domain-specific sampling. The following example creates an outdoor activity sampling schema

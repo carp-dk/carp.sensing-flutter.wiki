@@ -1,4 +1,4 @@
-This is the wiki pages for the CACHET Research Platform (CARP) Mobile Sensing software. An overview and access to the software libraries are listed in the [main github site](carp.sensing-flutter).
+This is the wiki pages for the CACHET Research Platform (CARP) Mobile Sensing software. An overview and access to the software libraries are listed in the [main github site](/carp.sensing-flutter).
 
 ## CARP Mobile Sensing Framework in Flutter
 

@@ -28,9 +28,42 @@ In general, the CARP data format consists of two parts; a `carp_header` and a `c
 
 ### `carp.accelerometer`
 
+````json
+"carp_body":{  
+   "id":"169ba2f0-0b50-11e9-85bc-73acf4045ef9",
+   "timestamp":"2019-01-21T19:59:40.700676Z",
+   "data":[  
+      {  
+         "timestamp":"2019-01-21T19:59:41.624280Z",
+         "x":1.3982137441635132,
+         "y":6.97430944442749,
+         "z":6.8378400802612305
+      },
+      {  
+         "timestamp":"2019-01-21T19:59:41.624587Z",
+         "x":1.3024457693099976,
+         "y":6.950367450714111,
+         "z":7.062894821166992
+      },
+      {  
+         "timestamp":"2019-01-21T19:59:41.624699Z",
+         "x":1.2090718746185303,
+         "y":7.015010833740234,
+         "z":6.710947513580322
+      }
+   ]
+}
+````
+
 ### `carp.gyroscope`
 
+````json
+````
+
 ### `carp.pedometer`
+
+````json
+````
 
 ### `carp.light`
 

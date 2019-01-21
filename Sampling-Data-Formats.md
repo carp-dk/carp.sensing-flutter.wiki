@@ -97,6 +97,17 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ### `carp.device`
 
 ````json
+"carp_body":{  
+   "id":"b593eb80-0b50-11e9-f578-d166c3ba5f3b",
+   "timestamp":"2019-01-21T21:01:23.365699Z",
+   "platform":"Android",
+   "device_id":"R16NW",
+   "hardware":"samsungexynos7870",
+   "device_name":"a3y17lte",
+   "device_manufacturer":"samsung",
+   "device_model":"SM-A320FL",
+   "operating_system":""
+}
 ````
 
 ### `carp.battery`

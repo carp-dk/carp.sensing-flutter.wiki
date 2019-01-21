@@ -122,6 +122,11 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ### `carp.connectivity`
 
 ````json
+"carp_body":{  
+   "id":"162ba310-0b50-11e9-84b1-f1e86774c60c",
+   "timestamp":"2019-01-21T19:59:39.963692Z",
+   "connectivity_status":"wifi"
+}
 ````
 
 ### `carp.bluetooth`

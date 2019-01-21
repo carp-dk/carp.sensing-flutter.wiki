@@ -99,6 +99,14 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ### `carp.light`
 
 ````json
+"carp_body":{  
+   "id":"da01a250-0b50-11e9-964e-e99b40033314",
+   "timestamp":"2019-01-21T21:02:24.499780Z",
+   "mean_lux":10.0,
+   "std_lux":0.0,
+   "min_lux":10,
+   "max_lux":10
+}
 ````
 
 ### `carp.device`

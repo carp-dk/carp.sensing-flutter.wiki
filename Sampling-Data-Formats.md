@@ -86,6 +86,8 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 
 ### `carp.pedometer`
 
+[`PedometerDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/PedometerDatum-class.html)
+
 ````json
 "carp_body":{  
    "id":"b5d1b7d0-0b50-11e9-bbec-a1bdb411d91a",

@@ -139,6 +139,11 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ### `carp.screen`
 
 ````json
+"carp_body":{  
+   "id":"cad20a80-0b50-11e9-e0e6-5588a66a9c01",
+   "timestamp":"2019-01-21T21:09:08.520178Z",
+   "screen_event":"SCREEN_OFF"
+}
 ````
 
 ### `carp.memory`

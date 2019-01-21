@@ -206,6 +206,14 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ### `carp.noise`
 
 ````json
+"carp_body":{  
+   "id":"dabf4d00-0b50-11e9-f6ae-df91cec3f4e8",
+   "timestamp":"2019-01-21T21:02:25.743592Z",
+   "mean_decibel":43.24516129032258,
+   "std_decibel":11.845424833669513,
+   "min_decibel":0,
+   "max_decibel":90
+}
 ````
 
 

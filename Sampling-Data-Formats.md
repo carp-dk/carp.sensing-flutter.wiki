@@ -117,6 +117,15 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ### `carp.location`
 
 ````json
+"carp_body":{  
+   "id":"162dc5f0-0b50-11e9-dca5-d7e8cedf9560",
+   "timestamp":"2019-01-21T19:59:39.979340Z",
+   "latitude":55.7837952,
+   "longitude":12.5181839,
+   "altitude":0.0,
+   "accuracy":33.340999603271484,
+   "speed":0.0
+}
 ````
 
 ### `carp.connectivity`

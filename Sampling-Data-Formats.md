@@ -24,7 +24,7 @@ In general, the CARP data format consists of two parts; a `carp_header` and a `c
 }
 ````
 
-
+## CARP Body Formats
 
 ### `carp.accelerometer`
 

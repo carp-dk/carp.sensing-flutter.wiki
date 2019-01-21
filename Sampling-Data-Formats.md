@@ -34,19 +34,53 @@ In general, the CARP data format consists of two parts; a `carp_header` and a `c
 
 ### `carp.light`
 
-## `carp.device`
+````json
+````
 
-## `carp.battery`
+### `carp.device`
 
-## `carp.screen`
+````json
+````
 
-## `carp.memory`
+### `carp.battery`
 
-## `carp.location`
+````json
+````
 
-## `carp.connectivity`
+### `carp.screen`
 
-## `carp.bluetooth`
+````json
+````
+
+### `carp.memory`
+
+````json
+````
+
+### `carp.location`
+
+````json
+````
+
+### `carp.connectivity`
+
+````json
+````
+
+### `carp.bluetooth`
+
+````json
+"carp_body":{  
+   "id":"16984790-0b50-11e9-9b86-27fd69181bda",
+   "timestamp":"2019-01-21T19:59:40.680530Z",
+   "bluetooth_device_id":"65:F2:23:6C:4E:2A",
+   "bluetooth_device_name":"",
+   "bluetooth_device_type":"unknown",
+   "connectable":true,
+   "rssi":-40
+}
+````
+
 
 ## `carp.apps`
 
@@ -65,6 +99,5 @@ In general, the CARP data format consists of two parts; a `carp_header` and a `c
 ## `carp.text_message_log`
 
 ## `carp.text_message`
-
 
 

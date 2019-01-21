@@ -28,6 +28,8 @@ In general, the CARP data format consists of two parts; a `carp_header` and a `c
 
 ### `carp.accelerometer`
 
+Accelerometer data are reported as a [`MultiDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/core/MultiDatum-class.html) and hence returns a list of [`AccelerometerDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/AccelerometerDatum-class.html). 
+
 ````json
 "carp_body":{  
    "id":"169ba2f0-0b50-11e9-85bc-73acf4045ef9",
@@ -132,5 +134,4 @@ In general, the CARP data format consists of two parts; a `carp_header` and a `c
 ## `carp.text_message_log`
 
 ## `carp.text_message`
-
 

@@ -52,15 +52,18 @@ This schema enables most of the measures, except the accelerometer and gyroscope
 
 Type            | enabled | frequency | duration | Notes
 ----------------|:-------:|:---------:|:--------:|:---------------------------
+**`device`**    |         |           |          |
+`device`        | yes     |           |          | Once pr. study
+`battery`       | yes     |           |          | Pr. battery change event
+`screen`        | yes     |           |          | On every screen event
+`memory`        | yes     | 60s       |          | Once every minute
 **`sensors`**   |         |           |          |
 `accelerometer` | no      | 1s        |    10ms  | Not enabled pr. default. Sample every sec for 10 ms
-`gyroscope `    | no      | 1s        |    10ms  | Not enabled pr. default. Sample every sec for 10 ms
-`pedometer `    | yes     | 1h        |          | Once pr. hour
-`light `        | yes     | 60s       |     1s   | Once pr. minute for 1 second
-`battery `      | yes     |           |          | Pr. battery change event
-`screen `       | yes     |           |          | On every screen event
-`memory `       | yes     | 60s       |          | Once every minute
-`location `     | yes     |           |          | On every location event 
+`gyroscope`     | no      | 1s        |    10ms  | Not enabled pr. default. Sample every sec for 10 ms
+`pedometer`     | yes     | 1h        |          | Once pr. hour
+`light`         | yes     | 60s       |     1s   | Once pr. minute for 1 second
+`location`      | yes     |           |          | On every location event 
+**`connectivity`**   |         |           |          |
 `connectivity ` | yes     |           |          | On every connectivity change event
 `bluetooth `    | yes     | 1h        |      2s  | Not enables pr. default. Scans for 2 secs. every hour 
 `apps `         | yes     | 24h       |          | Once a day

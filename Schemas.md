@@ -109,6 +109,7 @@ Type            | enabled | frequency | duration | Notes
 `screen `       | yes     |           |          | On every screen event
 `apps `         | yes     | 24h       |          | Once a day
 `app_usage `    | yes     | 1h        |      1h  | Once pr. hour for the last hour
+`location `     | yes     |           |          | On every location event 
 
 
 

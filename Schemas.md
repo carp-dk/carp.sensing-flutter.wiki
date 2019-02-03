@@ -30,7 +30,7 @@ CARP Mobile Sensing comes with a set of built-in sampling schemas:
 * [`maximum`]() - using the `common` default configuration of all probes, but enabling all measures
 * [`light`]() - a light configuration, enabling low-frequent sampling but with good coverage
 * [`minimum`]() - a minimum set of measures, with a minimum sampling rate
-* [`none`]() - no sampling at all (used to stop sampling)
+* [`none`]() - no sampling at all (used to pause sampling)
 
 All of these schemas are available via factory methods on [`SamplingSchema`]().
 

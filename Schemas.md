@@ -62,20 +62,24 @@ Type            | enabled | frequency | duration | Notes
 `gyroscope`     | no      | 1s        |    10ms  | Not enabled pr. default. Sample every sec for 10 ms
 `pedometer`     | yes     | 1h        |          | Once pr. hour
 `light`         | yes     | 60s       |     1s   | Once pr. minute for 1 second
-`location`      | yes     |           |          | On every location event 
 **`connectivity`**   |         |           |          |
 `connectivity ` | yes     |           |          | On every connectivity change event
 `bluetooth `    | yes     | 1h        |      2s  | Not enables pr. default. Scans for 2 secs. every hour 
+**`apps`**      |         |           |          |
 `apps `         | yes     | 24h       |          | Once a day
 `app_usage `    | yes     | 1h        |      1h  | Once pr. hour for the last hour
-`audio `        | no      | 60s       |     2s   | Not enabled pr. default. Sample every min for 2 secs. 
-`noise `        | yes     | 60s       |       2s | Sample every min for 2 secs.
-`activity `     | yes     |           |          | On every activity detection
+**`communication`**   |         |           |          |
 `phone_log `    | no      |           |    30d   | Not enabled. Default setting is 30 days of log
 `telephony `    | yes     |           |          | On every phone event
 `text_message_log ` | no  |           |          | Not enabled. Default setting is the entire log
 `text_message ` | yes     |           |          | On every text message event
+**`context`**   |         |           |          |
+`location`      | yes     |           |          | On every location event 
+`activity `     | yes     |           |          | On every activity detection
 `weather `      | yes     |   1h      |          | Sample every hour
+**`audio`**   |         |           |          |
+`audio `        | no      | 60s       |     2s   | Not enabled pr. default. Sample every min for 2 secs. 
+`noise `        | yes     | 60s       |       2s | Sample every min for 2 secs.
 
 
 ### `SamplingSchema.light`

@@ -52,6 +52,7 @@ This schema enables most of the measures, except the accelerometer and gyroscope
 
 Type            | enabled | frequency | duration | Notes
 ----------------|:-------:|:---------:|:--------:|:---------------------------
+**`sensors`**   |         |           |          |
 `accelerometer` | no      | 1s        |    10ms  | Not enabled pr. default. Sample every sec for 10 ms
 `gyroscope `    | no      | 1s        |    10ms  | Not enabled pr. default. Sample every sec for 10 ms
 `pedometer `    | yes     | 1h        |          | Once pr. hour

@@ -64,7 +64,7 @@ Type            | enabled | frequency | duration | Notes
 `light`         | yes     | 60s       |     1s   | Once pr. minute for 1 second
 **`connectivity`**   |         |           |          |
 `connectivity ` | yes     |           |          | On every connectivity change event
-`bluetooth `    | yes     | 1h        |      2s  | Not enables pr. default. Scans for 2 secs. every hour 
+`bluetooth `    | yes     | 10m       |      2s  | Scans for 2 secs. every 10 min. 
 **`apps`**      |         |           |          |
 `apps `         | yes     | 24h       |          | Once a day
 `app_usage `    | yes     | 1h        |      1h  | Once pr. hour for the last hour

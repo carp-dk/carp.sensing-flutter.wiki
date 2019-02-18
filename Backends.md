@@ -34,6 +34,7 @@ A separate Flutter package for supporting [Google Firebase as a backend](https:/
 
 ## CARP
 
-It is designed to upload data to various local and remote data backends.
-It is born together with the [CARP](https://github.com/cph-cachet/carp.documentation/wiki) backend for handling data, studies, participants, etc. and hence follows the overall CARP ontology ([domain model](Domain-Model)). 
-But it is also designed to work stand-alone if you want to manage data on your own. Therefore, it comes with built-in [backend](Backends) support both for the CARP backend, as well as for storing data locally in a file format, and 
+A separate Flutter package supports [uploading of data from the CARP Mobile Sensing Framework](https://github.com/cph-cachet/carp.sensing-flutter/tree/master/carp_backend) 
+to the [CARP web service backend](https://github.com/cph-cachet/carp.webservices).
+Full documentation is on the Github page.
+

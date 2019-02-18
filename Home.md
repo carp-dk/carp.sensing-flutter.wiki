@@ -17,12 +17,3 @@ These wiki pages contains an overall documentation of the main software architec
 
 []()
 
-
-
-CARP Sensing Flutter is a framework and hence can be [extended](Extending). The [API documentation](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/) explains how you can e.g. create new sensing capabilities by adding your own probes (with their configuration and data formats), as well as add new data management implementation for e.g. storing data in your own data back-end.
-
-The following pages contains further documentation:
-
-* [Domain model](Domain-Model)
-* [Built-in Probes](Probes)
-* [Extending](Extending) `carp_mobile_sensing`

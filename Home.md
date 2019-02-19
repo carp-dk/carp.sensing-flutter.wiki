@@ -15,6 +15,5 @@ These wiki pages contains an overall documentation of the main software architec
 
 3. [Extending CARP Mobile Sensing](4.-Extending-CARP-Mobile-Sensing)
 
-[4. Available Sampling Packages]()
 
 []()

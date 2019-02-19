@@ -14,10 +14,8 @@ These wiki pages contains an overall documentation of the main software architec
 
 **Appendices**
 
-* A
-* B
-* C
-* D
+* [A - Measure Types](A.-Measure-Types)
+* [B - Sampling Data Formats](B.-Sampling-Data)
+* [C - Data Backends](C.-Data-Backends)
+* [D - Sampling Schemas](D.-Sampling-Schemas)
 
-
-[]()

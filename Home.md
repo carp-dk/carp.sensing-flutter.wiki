@@ -8,12 +8,9 @@ These wiki pages contains an overall documentation of the main software architec
 ## Table of Content
 
 1. [Software Architecture](1.-Software-Architecture)
-
 2. [Domain Model](2.-Domain-Model)
-
-2. [Using CARP Mobile Sensing](3.-Using-CARP Mobile-Sensing)
-
-3. [Extending CARP Mobile Sensing](4.-Extending-CARP-Mobile-Sensing)
+3. [Using CARP Mobile Sensing](3.-Using-CARP Mobile-Sensing)
+4. [Extending CARP Mobile Sensing](4.-Extending-CARP-Mobile-Sensing)
 
 
 []()

@@ -3,7 +3,7 @@ This is the wiki pages for the CACHET Research Platform (CARP) Mobile Sensing so
 ## CARP Mobile Sensing Framework in Flutter
 
 The CARP Mobile Sensing Flutter Plugin [`carp_mobile_sensing`](https://pub.dartlang.org/packages/carp_mobile_sensing) is a digital phenotyping research platform designed to collect research-quality smartphone sensor data and attached wearable devices. 
-These wiki pages contains an overall documentation of the main software architecture and domain model of the framework, and how to use and extend it.
+These wiki pages contains an overall documentation of the main [software architecture](1.-Software-Architecture) and [domain model](2.-Domain-Model) of the framework, and how to [use](3.-Using-CARP-Mobile-Sensing) and [extend](4.-Extending-CARP-Mobile-Sensing) it, plus a set of appendices providing details on measure types, data formats, data backends, and sampling schemas.
 
 ## Table of Content
 
@@ -18,4 +18,3 @@ These wiki pages contains an overall documentation of the main software architec
 * [B - Sampling Data Formats](B.-Sampling-Data-Formats)
 * [C - Data Backends](C.-Data-Backends)
 * [D - Sampling Schemas](D.-Sampling-Schemas)
-

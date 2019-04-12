@@ -6,10 +6,9 @@ In general, the CARP data format consists of two parts; a `carp_header` and a `c
 {  
   "carp_header":{  
      "study_id":"DF#4dD-2",
-     "device_role_name":"unknown",
-     "trigger_id":"unknown",
      "user_id":"user@cachet.dk",
      "start_time":"2019-01-21T19:59:40.437443Z",
+     "end_time":"2019-01-21T19:59:40.437443Z",
      "data_format":{  
         "namepace":"carp",
         "name":"activity"

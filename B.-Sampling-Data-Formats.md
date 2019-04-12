@@ -1,6 +1,6 @@
 This page describes the CARP JSON data format for the data being sampled, i.e. the `carp` namespace.
 
-In general, the CARP data format consists of two parts; a `carp_header` and a `carp_body`. For example, a `carp.activity` data object would look like:
+In general, the CARP data format consists of two parts; a `header` and a `body`. For example, a `carp.activity` data object would look like:
 
 ````json
 {  
@@ -30,7 +30,7 @@ In general, the CARP data format consists of two parts; a `carp_header` and a `c
 Accelerometer data are reported as a [`MultiDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/core/MultiDatum-class.html) and hence returns a list of [`AccelerometerDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/AccelerometerDatum-class.html). 
 
 ````json
-"carp_body":{  
+"body":{  
    "id":"169ba2f0-0b50-11e9-85bc-73acf4045ef9",
    "timestamp":"2019-01-21T19:59:40.700676Z",
    "data":[  
@@ -62,7 +62,7 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 
 
 ````json
-"carp_body":{  
+"body":{  
    "id":"185bf090-0b50-11e9-e418-f709bd0e06a9",
    "timestamp":"2019-01-21T19:59:43.640638Z",
    "data":[  
@@ -88,7 +88,7 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 [`PedometerDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/PedometerDatum-class.html)
 
 ````json
-"carp_body":{  
+"body":{  
    "id":"b5d1b7d0-0b50-11e9-bbec-a1bdb411d91a",
    "timestamp":"2019-01-21T21:01:23.785896Z",
    "start_time":"2019-01-21T22:01:23.433511",
@@ -102,7 +102,7 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 [`LightDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/LightDatum-class.html)
 
 ````json
-"carp_body":{  
+"body":{  
    "id":"da01a250-0b50-11e9-964e-e99b40033314",
    "timestamp":"2019-01-21T21:02:24.499780Z",
    "mean_lux":10.0,
@@ -115,7 +115,7 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ### `carp.device`
 
 ````json
-"carp_body":{  
+"body":{  
    "id":"b593eb80-0b50-11e9-f578-d166c3ba5f3b",
    "timestamp":"2019-01-21T21:01:23.365699Z",
    "platform":"Android",
@@ -131,7 +131,7 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ### `carp.battery`
 
 ````json
-"carp_body":{  
+"body":{  
    "id":"1b2808e0-0b50-11e9-981f-cbd4cfcb7638",
    "timestamp":"2019-01-21T19:59:48.333966Z",
    "battery_level":60,
@@ -142,7 +142,7 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ### `carp.screen`
 
 ````json
-"carp_body":{  
+"body":{  
    "id":"cad20a80-0b50-11e9-e0e6-5588a66a9c01",
    "timestamp":"2019-01-21T21:09:08.520178Z",
    "screen_event":"SCREEN_OFF"
@@ -152,7 +152,7 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ### `carp.memory`
 
 ````json
-"carp_body":{  
+"body":{  
    "id":"d3b91800-0b50-11e9-e90a-cd9dbffc94c8",
    "timestamp":"2019-01-21T21:09:23.455748Z",
    "free_physical_memory":80412672,
@@ -163,7 +163,7 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ### `carp.location`
 
 ````json
-"carp_body":{  
+"body":{  
    "id":"162dc5f0-0b50-11e9-dca5-d7e8cedf9560",
    "timestamp":"2019-01-21T19:59:39.979340Z",
    "latitude":55.7837952,
@@ -177,7 +177,7 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ### `carp.connectivity`
 
 ````json
-"carp_body":{  
+"body":{  
    "id":"162ba310-0b50-11e9-84b1-f1e86774c60c",
    "timestamp":"2019-01-21T19:59:39.963692Z",
    "connectivity_status":"wifi"
@@ -187,7 +187,7 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ### `carp.bluetooth`
 
 ````json
-"carp_body":{  
+"body":{  
    "id":"16984790-0b50-11e9-9b86-27fd69181bda",
    "timestamp":"2019-01-21T19:59:40.680530Z",
    "bluetooth_device_id":"65:F2:23:6C:4E:2A",
@@ -220,7 +220,7 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ### `carp.noise`
 
 ````json
-"carp_body":{  
+"body":{  
    "id":"dabf4d00-0b50-11e9-f6ae-df91cec3f4e8",
    "timestamp":"2019-01-21T21:02:25.743592Z",
    "mean_decibel":43.24516129032258,
@@ -234,7 +234,7 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ### `carp.activity`
 
 ````json
-"carp_body":{  
+"body":{  
    "id":"16733360-0b50-11e9-d9ea-3b7d72eb49cf",
    "timestamp":"2019-01-21T19:59:40.437443Z",
    "confidence":100,

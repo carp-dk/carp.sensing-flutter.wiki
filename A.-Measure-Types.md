@@ -7,7 +7,7 @@ The [`MeasureType`](https://pub.dartlang.org/documentation/carp_mobile_sensing/l
 ### Built-in Sampling Packages
 
 Type         | Android | iOS | Package | Description
--------------|:-------:|:---:|:-------:|:------------
+-------------|:-------:|:---:|:--------|:------------
 `accelerometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects accelerometer data.
 `gyroscope` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects gyroscope data.
 `pedometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects pedometer (step count) data from the device on-board sensor.
@@ -24,7 +24,7 @@ Type         | Android | iOS | Package | Description
 ### External Sampling Packages
 
 Type         | Android | iOS | Package | Description
--------------|:-------:|:---:|:-------:|:------------
+-------------|:-------:|:---:|:--------|:------------
 `location` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | Location API on phone.
 `activity ` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | Activity as recognized by OS.
 `weather`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package )    | Current weather, and weather forecasting

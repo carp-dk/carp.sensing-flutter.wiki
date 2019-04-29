@@ -173,6 +173,17 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
    "speed":0.0
 }
 ````
+### `carp.geofence`
+
+````json 
+"body":{  
+  "id": "81b95900-5970-11e9-ff4f-bd7f37ca2b09",
+  "timestamp": "2019-04-29T11:18:25.679758Z",
+  "name": "DTU",
+  "type": "ENTER"
+}
+````
+
 
 ### `carp.connectivity`
 

@@ -114,6 +114,8 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 
 ### `carp.device`
 
+[`DeviceDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/DeviceDatum-class.html)
+
 ````json
 "body":{  
    "id":"b593eb80-0b50-11e9-f578-d166c3ba5f3b",
@@ -130,6 +132,8 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 
 ### `carp.battery`
 
+[`BatteryDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/BatteryDatum-class.html)
+
 ````json
 "body":{  
    "id":"1b2808e0-0b50-11e9-981f-cbd4cfcb7638",
@@ -141,6 +145,8 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 
 ### `carp.screen`
 
+[`ScreenDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/ScreenDatum-class.html)
+
 ````json
 "body":{  
    "id":"cad20a80-0b50-11e9-e0e6-5588a66a9c01",
@@ -150,6 +156,8 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ````
 
 ### `carp.memory`
+
+[`FreeMemoryDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/FreeMemoryDatum-class.html)
 
 ````json
 "body":{  
@@ -161,6 +169,8 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ````
 
 ### `carp.location`
+
+[`LocationDatum`](https://pub.dartlang.org/documentation/carp_context_package/latest/context/LocationDatum-class.html)
 
 ````json
 "body":{  

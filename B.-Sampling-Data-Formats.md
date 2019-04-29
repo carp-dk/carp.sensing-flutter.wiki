@@ -197,6 +197,8 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 
 ### `carp.connectivity`
 
+[`ConnectivityDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/ConnectivityDatum-class.html)
+
 ````json
 "body":{  
    "id":"162ba310-0b50-11e9-84b1-f1e86774c60c",
@@ -206,6 +208,8 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 ````
 
 ### `carp.bluetooth`
+
+[`BluetoothDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/BluetoothDatum-class.html)
 
 ````json
 "body":{  
@@ -234,11 +238,15 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 
 ### `carp.audio`
 
+[`AudioDatum`](https://pub.dartlang.org/documentation/carp_audio_package/latest/audio/AudioDatum-class.html)
+
 ````json
 ````
 
 
 ### `carp.noise`
+
+[`NoiseDatum`](https://pub.dartlang.org/documentation/carp_audio_package/latest/audio/NoiseDatum-class.html)
 
 ````json
 "body":{  
@@ -253,6 +261,8 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 
 
 ### `carp.activity`
+
+[`ActivityDatum`](https://pub.dartlang.org/documentation/carp_context_package/latest/context/ActivityDatum-class.html)
 
 ````json
 "body":{  

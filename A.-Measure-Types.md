@@ -35,6 +35,7 @@ Type         | Android | iOS | Package | Description
 `telephony` | ~ | - | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Telephony events (in/out-going).
 `text_message_log` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Log of text messages (sms) in/out.
 `text_message` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Text message (sms) events when received.
+`calendar` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Collects all calendar events from all calendars on the phone.
 
 
 ```

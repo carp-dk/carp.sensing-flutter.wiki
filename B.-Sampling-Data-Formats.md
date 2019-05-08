@@ -321,8 +321,7 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
       "all_day":false, 
       "location":"", 
       "attendees":[""]
-     }, 
-     .....
+     }
    ]
 }
 

@@ -34,7 +34,7 @@ Type            | enabled | frequency | duration | Notes
 `telephony`     | yes     |           |          | On every phone event
 `text_message_log` | no  |           |          | Not enabled. Default setting is the entire log
 `text_message`  | yes     |           |          | On every text message event
-`calendar`      | yes     |           |          | Once pr. day, collecting events one day back and one day ahead
+`calendar`      | yes     |  24h      |  +/-1d   | Once pr. day, collecting events one day back and one day ahead
 **`context`**   |         |           |          |
 `location`      | yes     |           |          | On every location event 
 `activity `     | yes     |           |          | On every activity detection

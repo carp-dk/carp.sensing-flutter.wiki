@@ -24,16 +24,17 @@ Type            | enabled | frequency | duration | Notes
 `pedometer`     | yes     | 1h        |          | Once pr. hour
 `light`         | yes     | 60s       |     1s   | Once pr. minute for 1 second
 **`connectivity`**   |         |           |          |
-`connectivity ` | yes     |           |          | On every connectivity change event
-`bluetooth `    | yes     | 10m       |      2s  | Scans for 2 secs. every 10 min. 
+`connectivity`  | yes     |           |          | On every connectivity change event
+`bluetooth`     | yes     | 10m       |      2s  | Scans for 2 secs. every 10 min. 
 **`apps`**      |         |           |          |
-`apps `         | yes     | 24h       |          | Once a day
-`app_usage `    | yes     | 1h        |      1h  | Once pr. hour for the last hour
+`apps`          | yes     | 24h       |          | Once a day
+`app_usage`     | yes     | 1h        |      1h  | Once pr. hour for the last hour
 **`communication`**   |         |           |          |
-`phone_log `    | no      |           |    30d   | Not enabled. Default setting is 30 days of log
-`telephony `    | yes     |           |          | On every phone event
-`text_message_log ` | no  |           |          | Not enabled. Default setting is the entire log
-`text_message ` | yes     |           |          | On every text message event
+`phone_log`     | no      |           |    30d   | Not enabled. Default setting is 30 days of log
+`telephony`     | yes     |           |          | On every phone event
+`text_message_log` | no  |           |          | Not enabled. Default setting is the entire log
+`text_message`  | yes     |           |          | On every text message event
+`calendar`      | yes     |           |          | Once pr. day, collecting events one day back and one day ahead
 **`context`**   |         |           |          |
 `location`      | yes     |           |          | On every location event 
 `activity `     | yes     |           |          | On every activity detection

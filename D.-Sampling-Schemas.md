@@ -54,6 +54,8 @@ Type            | enabled | frequency | duration | Notes
 `pedometer `    | yes     | 1h        |          | Once pr. hour
 `battery `      | yes     |           |          | Pr. battery change event
 `screen `       | yes     |           |          | On every screen event
+`connectivity`  | yes     |           |          | On every connectivity change event
+`wifi`          | yes     | 60s       |          | Scans for wifi B/SSID every 60 sec. 
 `location `     | yes     |           |          | On every location event 
 `apps `         | yes     | 24h       |          | Once a day
 `app_usage `    | yes     | 1h        |      1h  | Once pr. hour for the last hour

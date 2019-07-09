@@ -26,6 +26,7 @@ Type            | enabled | frequency | duration | Notes
 **`connectivity`**   |         |           |          |
 `connectivity`  | yes     |           |          | On every connectivity change event
 `bluetooth`     | yes     | 10m       |      2s  | Scans for 2 secs. every 10 min. 
+`wifi`          | yes     | 60s       |          | Scans for wifi B/SSID every 60 sec. 
 **`apps`**      |         |           |          |
 `apps`          | yes     | 24h       |          | Once a day
 `app_usage`     | yes     | 1h        |      1h  | Once pr. hour for the last hour

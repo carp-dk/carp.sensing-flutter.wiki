@@ -300,8 +300,7 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
   "id":"bd1c69d0-5970-11e9-aac4-2dc2f5f59293",
   "timestamp":"2019-05-08T19:23:20.173255Z",
   "calendar_events":[           
-     {"c__":"CalendarEvent", 
-      "event_id":"327",
+     {"event_id":"327",
       "calendar_id":"2", 
       "title":"Jakob", 
       "description":"", 
@@ -311,8 +310,7 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
       "location":"", 
       "attendees":[]
      },
-     {"c__":"CalendarEvent", 
-      "event_id":"279", 
+     {"event_id":"279", 
       "calendar_id":"2", 
       "title":"Work out", 
       "description":"This event was added from Goals in Google Calendar. Changes made to it here may not be saved. Use the Google Calendar app to edit and view Goal details.", 

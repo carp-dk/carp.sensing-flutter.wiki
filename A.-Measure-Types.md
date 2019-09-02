@@ -32,7 +32,7 @@ Type         | Android | iOS | Package | Description
 `geofence`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package )    | Tracking entry, dwell, and exit event in circular geofences
 `audio` | + | + | [`audio`](https://pub.dartlang.org/documentation/carp_audio_package/latest/)  | Records audio from the device microphone.
 `noise` | + | ~ | [`audio`](https://pub.dartlang.org/documentation/carp_audio_package/latest/)  | Detects ambient noise from the device microphone.
-`phone_log` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Log of phone calls in/out.
+`phone_log` | + | - | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Log of phone calls in/out.
 `telephony` | ~ | - | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Telephony events (in/out-going).
 `text_message_log` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Log of text messages (sms) in/out.
 `text_message` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Text message (sms) events when received.

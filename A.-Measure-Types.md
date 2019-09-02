@@ -38,6 +38,12 @@ Type         | Android | iOS | Package | Description
 `text_message` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Text message (sms) events when received.
 `calendar` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Collects all calendar events from all calendars on the phone.
 
+### Wearable Device Sampling Packages
+
+Type         | Android | iOS | Package | Description
+-------------|:-------:|:---:|:--------|:------------
+`movisens`   | + | - | [`movisens`](https://pub.dev/packages/carp_movisens_package) | Activity and Heart Rate Monitoring using the [Movisens](https://www.movisens.com/en/) [Move4](https://www.movisens.com/en/products/activity-sensor/) and [EcgMove4](https://www.movisens.com/en/products/ecg-sensor/) devices.
+
 
 ```
  + : implemented and tested

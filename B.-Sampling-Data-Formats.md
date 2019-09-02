@@ -213,7 +213,7 @@ Gyroscope data are reported as a [`MultiDatum`](https://pub.dartlang.org/documen
 "body":{  
    "id":"16984790-0b50-11e9-9b86-27fd69181bda",
    "timestamp":"2019-01-21T19:59:40.680530Z",
-   scan_result":[
+   "scan_result":[
      {"advertisement_name":"",
       "bluetooth_device_id":"62:3E:D2:2B:F3:4D",
       "bluetooth_device_name":"",

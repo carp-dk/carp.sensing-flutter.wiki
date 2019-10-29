@@ -11,6 +11,7 @@ These wiki pages contains an overall documentation of the main [software archite
 2. [Domain Model](2.-Domain-Model)
 3. [Using CARP Mobile Sensing](3.-Using-CARP-Mobile-Sensing)
 4. [Extending CARP Mobile Sensing](4.-Extending-CARP-Mobile-Sensing)
+5. [Best Practice](4.-Best-Practice)
 
 **Appendices**
 

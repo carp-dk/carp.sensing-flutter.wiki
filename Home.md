@@ -2,7 +2,7 @@ This is the wiki pages for the CACHET Research Platform (CARP) Mobile Sensing so
 
 ## CARP Mobile Sensing Framework in Flutter
 
-The CARP Mobile Sensing (CAMS) Flutter Plugin [`carp_mobile_sensing`](https://pub.dartlang.org/packages/carp_mobile_sensing) is a programming framework for adding digital phenotyping capabilities to your mobile (health) app. CAMS is designed to collect research-quality smartphone sensor data and attached wearable devices. 
+The CARP Mobile Sensing (CAMS) Flutter package [`carp_mobile_sensing`](https://pub.dartlang.org/packages/carp_mobile_sensing) is a programming framework for adding digital phenotyping capabilities to your mobile (health) app. CAMS is designed to collect research-quality smartphone sensor data and attached wearable devices. 
 These wiki pages contains an overall documentation of the main [software architecture](1.-Software-Architecture) and [domain model](2.-Domain-Model) of the framework, and how to [use](3.-Using-CARP-Mobile-Sensing) and [extend](4.-Extending-CARP-Mobile-Sensing) it, plus a set of appendices providing details on measure types, data formats, data backends, and sampling schemas.
 
 ## Table of Content

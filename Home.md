@@ -11,7 +11,7 @@ These wiki pages contains an overall documentation of the main [software archite
 2. [Domain Model](2.-Domain-Model) – the detailed picture of the data model(s).
 3. [Using CARP Mobile Sensing](3.-Using-CARP-Mobile-Sensing) – how to use the framework in your app.
 4. [Extending CARP Mobile Sensing](4.-Extending-CARP-Mobile-Sensing) – how to extends the framework, with a focus on new sensing capabilities and external (wearable) devices.
-5. [Best Practice](5.-Best-Practice) – tips and trick, especially related to difference between Android and iOS.
+5. [Best Practice](5.-Best-Practice) – tips and trick, especially related to differences between Android and iOS.
 
 **Appendices**
 

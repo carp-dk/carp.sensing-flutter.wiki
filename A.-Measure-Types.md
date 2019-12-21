@@ -29,6 +29,7 @@ Type         | Android | iOS | Package | Description
 `location` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | Location API on phone.
 `activity ` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | Activity as recognized by OS.
 `weather`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package )    | Current weather, and weather forecasting
+`air_quality`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package )    | Local air quality (from land-based stations)
 `geofence`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package )    | Tracking entry, dwell, and exit event in circular geofences
 `audio` | + | + | [`audio`](https://pub.dartlang.org/documentation/carp_audio_package/latest/)  | Records audio from the device microphone.
 `noise` | + | ~ | [`audio`](https://pub.dartlang.org/documentation/carp_audio_package/latest/)  | Detects ambient noise from the device microphone.

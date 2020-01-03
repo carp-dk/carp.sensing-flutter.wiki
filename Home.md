@@ -82,4 +82,4 @@ In essence, the core control logic of CARP Mobile Sensing is:
 6. initialize and start the `StudyController`
 7. optionally listen in on all or parts of the `events` stream
 
-Section 3 on [Using CARP Mobile Sensing](3.-Using-CARP-Mobile-Sensing) contains more details on this flow. But before digging in to this, read section 2 on the [Domain Model](2.-Domain-Model). Section 1 provide some technical details on the [CAMS Architecture](1.-Architecture), but this should not be necessary to read before using CAMS.
+Section 3 on [Using CARP Mobile Sensing](3.-Using-CARP-Mobile-Sensing) contains more details on this flow. But before digging in to this, read section 2 on the [Domain Model](2.-Domain-Model). Section 1 provide some technical details on the [CAMS Architecture](1.-Software-Architecture), but this should not be necessary to read before using CAMS.

@@ -72,7 +72,7 @@ void sensing() async {
 ```
 
 
-In essence, the core control logic of CARP Mobile Sensing is:
+In essence, the core control logic of CAMS is:
 
 1. [create or load a `Study`](2.-Domain-Model#study-task-measure-and-data-endpoint)
 2. create a `StudyController` for a study

@@ -27,3 +27,46 @@ The overall goal of CAMS is to have a programming framework that helps building 
 The basic scenario we want to support is to allow programmers to design and implement a custom mHealth app e.g. for [cardiovascular diseases](http://www.cachet.dk/research/studies/mcardia). Such an app would have its main focus on providing application-specific functionality for cardiovascular patients. However, the goal of a mobile sensing programming framework would be to enable the programmers to add mobile sensing capabilities in a 'flexible and simple' manner. This would include adding support for collecting data like ECG, location, activity, and step counts; to format this data according to different health data formats (like Open mHealth); to use this data in the app (e.g. showing it to the user); and to upload it to a specific server, using a specific API (e.g. REST), in a specific format. 
 
 The app should be cross-platform, i.e. available both on Android and iOS, and should be able to support different wearable devices for ECG monitoring and activity tracking. Hence, focus is on software engineering support in terms of a sound programming API and runtime execution environment, which is being maintained as the underlying mobile phone operating systems are evolving. Moreover, focus is on providing an extensible API and runtime environment, which allow for adding application-specific data sampling, wearable devices, data formatting, data management, and data uploading functionality.
+
+## Initial Example
+
+The code listing below shows a simple Dart example of how to add sampling to a Flutter app. This basic example illustrates how sampling is configured, initialized and used in three basic steps; (i) a study is defined (line 6–21); (ii) the runtime environment is created, initialized and started (line 23–26), and (iii) the stream of sampling events is consumed and used in the app (line 28–35). In the following, we shall dig into the details of these three steps.
+
+```dart
+import 'package:carp_mobile_sensing/carp_mobile_sensing.dart';
+import 'dart:convert';
+
+/// A simple example of how to set up sampling.
+void sensing() async {
+  // create the study
+  Study study = Study('DF#4dD-1', 'user@gmail.com',
+      name: 'A simple example study',
+      dataEndPoint: FileDataEndPoint()
+        ..bufferSize = 500 * 1000
+        ..zip = true
+        ..encrypt = false)
+    ..addTriggerTask(
+        ImmediateTrigger(),
+        Task('One Common Sensing Task')
+          ..measures = SamplingSchema.common().getMeasureList([
+            ConnectivitySamplingPackage.BLUETOOTH,
+            ConnectivitySamplingPackage.CONNECTIVITY,
+            SensorSamplingPackage.ACCELEROMETER,
+            SensorSamplingPackage.GYROSCOPE
+          ]));
+
+  // setup and start the sampling runtime
+  StudyController controller = StudyController(study);
+  await controller.initialize();
+  controller.start();
+
+  // subscribe to events
+  controller.events.listen((Datum datum) {
+    // do something w. the datum, e.g. print the json
+    print(JsonEncoder.withIndent(' ').convert(datum));
+  });
+
+  // listening on events from a specific probe
+  ProbeRegistry.lookup(DeviceSamplingPackage.SCREEN).events.forEach(print);
+}
+``

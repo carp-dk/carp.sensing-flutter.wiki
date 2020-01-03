@@ -30,7 +30,7 @@ The app should be cross-platform, i.e. available both on Android and iOS, and sh
 
 ## Initial Example
 
-The code listing below shows a simple Dart example of how to add sampling to a Flutter app. This basic example illustrates how sampling is configured, initialized and used in three basic steps; (i) a study is defined (line 6–21); (ii) the runtime environment is created, initialized and started (line 23–26), and (iii) the stream of sampling events is consumed and used in the app (line 28–35). In the following, we shall dig into the details of these three steps.
+The code listing below shows a simple Dart example of how to add sampling to a Flutter app. This basic example illustrates how sampling is configured, initialized and used in three basic steps; (i) a study is defined; (ii) the runtime environment is created, initialized and started, and (iii) the stream of sampling events is consumed and used in the app. 
 
 ```dart
 import 'package:carp_mobile_sensing/carp_mobile_sensing.dart';

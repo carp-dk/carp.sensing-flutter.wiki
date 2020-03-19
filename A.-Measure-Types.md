@@ -39,7 +39,7 @@ Type         | Android | iOS | Package | Description
 `text_message_log` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Log of text messages (sms) in/out.
 `text_message` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Text message (sms) events when received.
 `calendar` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Collects all calendar events from all calendars on the phone.
-`health` | + | + | [`health_package`](https://pub.dev/packages/carp_health_package) | Collects all health data from Apple Health or Google Fit available on the phone.
+`health` | + | + | [`health`](https://pub.dev/packages/carp_health_package) | Collects all health data from Apple Health or Google Fit available on the phone.
 
 ### Wearable Device Sampling Packages
 

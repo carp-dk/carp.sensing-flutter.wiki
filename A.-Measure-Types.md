@@ -26,7 +26,7 @@ Type         | Android | iOS | Package | Description
 
 Type         | Android | iOS | Package | Description
 -------------|:-------:|:---:|:--------|:------------
-`location` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | Request the location of the phone on a regular basis.
+`location` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | Request the current location of the phone.
 `geolocation` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | Listens to the stream of location changes from the phone's OS.
 `activity ` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | Activity as recognized by OS.
 `weather`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package )    | Current weather, and weather forecasting

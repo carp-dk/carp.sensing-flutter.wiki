@@ -33,7 +33,7 @@ Type         | Android | iOS | Package | Description
 `air_quality`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package )    | Local air quality (from land-based stations)
 `geofence`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package )    | Tracking entry, dwell, and exit event in circular geofences
 `audio` | + | + | [`audio`](https://pub.dartlang.org/documentation/carp_audio_package/latest/)  | Records audio from the device microphone.
-`noise` | + | ~ | [`audio`](https://pub.dartlang.org/documentation/carp_audio_package/latest/)  | Detects ambient noise from the device microphone.
+`noise` | + | + | [`audio`](https://pub.dartlang.org/documentation/carp_audio_package/latest/)  | Detects ambient noise from the device microphone.
 `phone_log` | + | - | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Log of phone calls in/out.
 `telephony` | ~ | - | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Telephony events (in/out-going).
 `text_message_log` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Log of text messages (sms) in/out.

@@ -40,6 +40,7 @@ Type         | Android | iOS | Package | Description
 `text_message` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Text message (sms) events when received.
 `calendar` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Collects all calendar events from all calendars on the phone.
 `health` | + | + | [`health`](https://pub.dev/packages/carp_health_package) | Collects different types of health data from Apple Health or Google Fit available on the phone.
+`survey` | + | + | [`survey`](https://pub.dev/packages/carp_survey_package) | Collects data from surveys (questionnaires) via the [Research Package](https://pub.dev/packages/research_package).
 
 ### Wearable Device Sampling Packages
 

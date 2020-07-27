@@ -47,8 +47,7 @@ Type         | Android | iOS | Package | Description
 Type         | Android | iOS | Package | Description
 -------------|:-------:|:---:|:--------|:------------
 `movisens`   | + | - | [`movisens`](https://pub.dev/packages/carp_movisens_package) | Activity and Heart Rate Monitoring using the [Movisens](https://www.movisens.com/en/) [Move4](https://www.movisens.com/en/products/activity-sensor/) and [EcgMove4](https://www.movisens.com/en/products/ecg-sensor/) devices.
-`esense_button` | + | + | [`esense`](https://pub.dev/packages/carp_esense_package) | Button press/release events from the [eSense](http://www.esense.io) device.
-`esense_sensor` | + | + | [`esense`](https://pub.dev/packages/carp_esense_package) | Sensor events from the [eSense](http://www.esense.io) device.
+`esense` | + | + | [`esense`](https://pub.dev/packages/carp_esense_package) | Sensor events and button press/release events from the [eSense](http://www.esense.io) device.
 
 
 ```

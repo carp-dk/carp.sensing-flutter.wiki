@@ -16,7 +16,6 @@ Type         | Android | iOS | Package | Description
 `battery` | + | + | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | Battery charging status and battery level.
 `screen` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | Screen event (on/off/unlock).
 `memory` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | Free memory.
-`connectivity` | + | + | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | Connectivity status.
 `apps` | + | - | [`apps`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/apps/apps-library.html) | List of installed apps.
 `app_usage` | + | - | [`apps`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/apps/apps-library.html) | List of app usage.
 
@@ -32,6 +31,7 @@ Type         | Android | iOS | Package | Description
 `geofence`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package )    | Tracking entry, dwell, and exit event in circular geofences
 `bluetooth` | + | + | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | Scanning nearby bluetooth devices.
 `wifi` | + | + | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | Collecting SSID and BSSID from connected wifi networks.
+`connectivity` | + | + | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | Connectivity status.
 `audio` | + | + | [`audio`](https://pub.dartlang.org/documentation/carp_audio_package/latest/)  | Records audio from the device microphone.
 `noise` | + | + | [`audio`](https://pub.dartlang.org/documentation/carp_audio_package/latest/)  | Detects ambient noise from the device microphone.
 `phone_log` | + | - | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Log of phone calls in/out.

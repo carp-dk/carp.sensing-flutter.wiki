@@ -16,8 +16,6 @@ Type         | Android | iOS | Package | Description
 `battery` | + | + | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | Battery charging status and battery level.
 `screen` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | Screen event (on/off/unlock).
 `memory` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | Free memory.
-`apps` | + | - | [`apps`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/apps/apps-library.html) | List of installed apps.
-`app_usage` | + | - | [`apps`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/apps/apps-library.html) | List of app usage.
 
 ### External Sampling Packages
 
@@ -41,7 +39,8 @@ Type         | Android | iOS | Package | Description
 `calendar` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Collects all calendar events from all calendars on the phone.
 `health` | + | + | [`health`](https://pub.dev/packages/carp_health_package) | Collects different types of health data from Apple Health or Google Fit available on the phone.
 `survey` | + | + | [`survey`](https://pub.dev/packages/carp_survey_package) | Collects data from surveys (questionnaires) via the [Research Package](https://pub.dev/packages/research_package).
-
+`apps` | + | - | [`apps`](https://pub.dartlang.org/packages/carp_apps_package) | List of installed apps.
+`app_usage` | + | - | [`apps`](https://pub.dartlang.org/packages/carp_apps_package) | List of app usage.
 ### Wearable Device Sampling Packages
 
 Type         | Android | iOS | Package | Description

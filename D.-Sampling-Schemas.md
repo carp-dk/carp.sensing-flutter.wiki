@@ -37,9 +37,12 @@ Type            | enabled | frequency | duration | Notes
 `text_message`  | yes     |           |          | On every text message event
 `calendar`      | yes     |  24h      |  +/-1d   | Once pr. day, collecting events one day back and one day ahead
 **`context`**   |         |           |          |
-`location`      | yes     |           |          | On every location event 
-`activity `     | yes     |           |          | On every activity detection
-`weather `      | yes     |   1h      |          | Sample every hour
+`location`      | yes     |           |          | On request 
+`geolocation`   | yes     |           |          | On every location event 
+`activity`      | yes     |           |          | On every activity detection
+`weather`       | yes     |   1h      |          | On request
+`air_quality`   | yes     |   1h      |          | On request
+`mobility`      | yes     |   1h      |          | On every mobility feature event
 **`audio`**   |         |           |          |
 `audio `        | no      | 60s       |     2s   | Not enabled pr. default. Sample every min for 2 secs. 
 `noise `        | yes     | 60s       |       2s | Sample every min for 2 secs.

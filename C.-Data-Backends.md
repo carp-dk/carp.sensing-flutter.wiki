@@ -22,7 +22,7 @@ Files will be stored in the directory where the application may place files that
 
 On iOS, this is the `NSDocumentsDirectory` and this can be accessed like accessing files on iOS via the Finder.
 
-On Android Flutter file are stored in the `AppData` directory, which is located in the 
+On Android Flutter files are stored in the `AppData` directory, which is located in the 
 `data/data/<<package_name>>/app_flutter` folder. Files can be accessed via AndroidStudio.
 
 CARP sensing data is store in a subfolder called `carp/data/<study_id>/`. 

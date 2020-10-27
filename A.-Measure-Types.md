@@ -42,7 +42,9 @@ Type         | Android | iOS | Package | Description
 `apps` | + | - | [`apps`](https://pub.dartlang.org/packages/carp_apps_package) | List of installed apps.
 `app_usage` | + | - | [`apps`](https://pub.dartlang.org/packages/carp_apps_package) | List of app usage.
 
-* : not available on iOS >= 13.
+```
+* : not available on iOS >= 13
+```
 
 ### Wearable Device Sampling Packages
 

@@ -28,7 +28,7 @@ Type         | Android | iOS | Package | Description
 `air_quality`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package )    | Local air quality (from land-based stations)
 `geofence`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package )    | Tracking entry, dwell, and exit event in circular geofences
 `bluetooth` | + | + | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | Scanning nearby bluetooth devices.
-`wifi` | + | + | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | Collecting SSID and BSSID from connected wifi networks.
+`wifi` | + | +* | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | Collecting SSID and BSSID from connected wifi networks.
 `connectivity` | + | + | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | Connectivity status.
 `audio` | + | + | [`audio`](https://pub.dartlang.org/documentation/carp_audio_package/latest/)  | Records audio from the device microphone.
 `noise` | + | + | [`audio`](https://pub.dartlang.org/documentation/carp_audio_package/latest/)  | Detects ambient noise from the device microphone.
@@ -41,6 +41,9 @@ Type         | Android | iOS | Package | Description
 `survey` | + | + | [`survey`](https://pub.dev/packages/carp_survey_package) | Collects data from surveys (questionnaires) via the [Research Package](https://pub.dev/packages/research_package).
 `apps` | + | - | [`apps`](https://pub.dartlang.org/packages/carp_apps_package) | List of installed apps.
 `app_usage` | + | - | [`apps`](https://pub.dartlang.org/packages/carp_apps_package) | List of app usage.
+
+* : not available on iOS >= 13.
+
 ### Wearable Device Sampling Packages
 
 Type         | Android | iOS | Package | Description

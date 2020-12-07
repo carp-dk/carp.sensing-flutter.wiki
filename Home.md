@@ -34,43 +34,43 @@ The code listing below shows a simple Dart example of how to add sampling to a F
 
 ```dart
 import 'package:carp_mobile_sensing/carp_mobile_sensing.dart';
-import 'dart:convert';
 
-/// A simple example of how to set up sampling.
-void sensing() async {
-  // create the study
-  Study study = Study('DF#4dD-1', 'user@gmail.com',
-      name: 'A simple example study',
+/// This is an example of how to set up a study by using the `common` sampling schema.
+void example() async {
+  // Create a study using a local file to store data
+  Study study = Study('2', 'user@cachet.dk',
+      name: 'A study collecting ..',
       dataEndPoint: FileDataEndPoint()
         ..bufferSize = 500 * 1000
         ..zip = true
-        ..encrypt = false)
-    ..addTriggerTask(
-        ImmediateTrigger(),
-        Task('One Common Sensing Task')
-          ..measures = SamplingSchema.common().getMeasureList([
-            ConnectivitySamplingPackage.BLUETOOTH,
-            ConnectivitySamplingPackage.CONNECTIVITY,
-            SensorSamplingPackage.ACCELEROMETER,
-            SensorSamplingPackage.GYROSCOPE
-          ]));
+        ..encrypt = false);
 
-  // setup and start the sampling runtime
+  // Add an automatic task that immediately starts collecting
+  // step counts, ambient light, screen activity, and battery level
+  study.addTriggerTask(
+      ImmediateTrigger(),
+      AutomaticTask()
+        ..measures = SamplingSchema.common().getMeasureList(
+          namespace: NameSpace.CARP,
+          types: [
+            SensorSamplingPackage.PEDOMETER,
+            SensorSamplingPackage.LIGHT,
+            DeviceSamplingPackage.SCREEN,
+            DeviceSamplingPackage.BATTERY,
+          ],
+        ));
+
+  // Create a Study Controller that can manage this study.
   StudyController controller = StudyController(study);
+
+  // await initialization before starting/resuming
   await controller.initialize();
-  controller.start();
+  controller.resume();
 
-  // subscribe to events
-  controller.events.listen((Datum datum) {
-    // do something w. the datum, e.g. print the json
-    print(JsonEncoder.withIndent(' ').convert(datum));
-  });
-
-  // listening on events from a specific probe
-  ProbeRegistry.lookup(DeviceSamplingPackage.SCREEN).events.forEach(print);
+  // listening and print all data events from the study
+  controller.events.forEach(print);
 }
 ```
-
 
 In essence, the core control logic of CAMS is:
 

@@ -1,6 +1,6 @@
 This page describes the CARP JSON data format for the data being sampled, i.e. the `carp` namespace.
 
-In general, the CARP data format consists of two parts; a `header` and a `body`. For example, a `carp.activity` data object would look like:
+In general, a CARP [DataPoint](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/DataPoint-class.html) consists of two parts; a `header` and a `body`. For example, a `carp.activity` data object would look like:
 
 ````json
 {  

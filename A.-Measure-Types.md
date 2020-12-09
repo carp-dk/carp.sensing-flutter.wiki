@@ -3,6 +3,7 @@ This page contains an overview of the measure types available in sampling packag
 ## Measure Types
 
 The [`MeasureType`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/MeasureType-class.html) specify what type of data to collect. Each `SamplingPackage` provides a list of what types of measures it supports using the [`dataTypes`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage/dataTypes.html) property.
+Each measure is configured using a specific [`Measure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/Measure-class.html) object, some of which are specific to the type of measure, as listed below.
 
 ### Built-in Sampling Packages
 

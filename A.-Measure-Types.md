@@ -6,9 +6,9 @@ The [`MeasureType`](https://pub.dev/documentation/carp_mobile_sensing/latest/dom
 
 ### Built-in Sampling Packages
 
-Type         | Android | iOS | Package | Description
--------------|:-------:|:---:|:--------|:------------
-`accelerometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects accelerometer data.
+Type         | Android | iOS | Package | Measure | Description
+-------------|:-------:|:---:|:--------|:--------|:------------
+`accelerometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Measure | Collects accelerometer data.
 `gyroscope` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects gyroscope data.
 `pedometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects pedometer (step count) data from the device on-board sensor.
 `light` | + | - | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects ambient light from the phone's front light sensor.

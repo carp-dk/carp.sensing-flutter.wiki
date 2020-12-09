@@ -11,7 +11,7 @@ Type         | Android | iOS | Package | Measure | Description
 `accelerometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Measure | Collects accelerometer data.
 `gyroscope` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Measure | Collects gyroscope data.
 `pedometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | [`Measure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/Measure-class.html) | Collects pedometer (step count) data from the device on-board sensor.
-`light` | + | - | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Measure | Collects ambient light from the phone's front light sensor.
+`light` | + | - | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | [`PeriodicMeasure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/PeriodicMeasure-class.html) | Collects ambient light from the phone's front light sensor.
 `device` | + | + | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | Measure | Basic device information.
 `battery` | + | + | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | Measure | Battery charging status and battery level.
 `screen` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | Measure | Screen event (on/off/unlock).

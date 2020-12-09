@@ -9,10 +9,10 @@ Each measure is configured using a specific [`Measure`](https://pub.dev/document
 
 Type         | Android | iOS | Package | Measure | Description
 :------------|:-------:|:---:|:--------|:--------|:------------
-`accelerometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Measure | Collects accelerometer data.
-`gyroscope` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Measure | Collects gyroscope data.
-`periodic_ accelerometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Measure | Collects accelerometer data periodically.
-`periodic_ gyroscope` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Measure | Collects gyroscope data periodically.
+`accelerometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | [`Measure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/Measure-class.html) | Collects accelerometer data.
+`gyroscope` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | [`Measure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/Measure-class.html) | Collects gyroscope data.
+`periodic_ accelerometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | [`PeriodicMeasure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/PeriodicMeasure-class.html)| Collects accelerometer data periodically.
+`periodic_ gyroscope` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | [`PeriodicMeasure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/PeriodicMeasure-class.html) | Collects gyroscope data periodically.
 `pedometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | [`Measure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/Measure-class.html) | Collects pedometer (step count) data from the device on-board sensor.
 `light` | + | - | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | [`PeriodicMeasure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/PeriodicMeasure-class.html) | Collects ambient light from the phone's front light sensor.
 `device` | + | + | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | [`Measure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/Measure-class.html) | Basic device information.

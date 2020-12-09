@@ -8,7 +8,7 @@ Each measure is configured using a specific [`Measure`](https://pub.dev/document
 ### Built-in Sampling Packages
 
 Type         | Android | iOS | Package | Measure | Description
--------------|:-------:|:---:|:--------|:--------|:------------
+:------------|:-------:|:---:|:--------|:--------|:------------
 `accelerometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Measure | Collects accelerometer data.
 `gyroscope` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Measure | Collects gyroscope data.
 `pedometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | [`Measure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/Measure-class.html) | Collects pedometer (step count) data from the device on-board sensor.

@@ -38,10 +38,14 @@ carp/data/<study_id>/carp-data-yyyy-mm-dd-hh-mm-ss-ms.json
 
 ## Firebase
 
-A separate Flutter package for supporting [Google Firebase as a backend](https://github.com/cph-cachet/carp.sensing-flutter/tree/master/carp_firebase_backend) is available supporting upload both as files in [Storage](https://firebase.google.com/products/storage/) as well as raw JSON in [Firestore](https://firebase.google.com/products/firestore/). Full documentation is on the Github page.
+The [`carp_firebase_backend`](https://pub.dev/packages/carp_firebase_backend) is a separate Flutter package for supporting [Google Firebase](https://firebase.google.com) as a backend. 
+It supports uploading of data both as files in [Storage](https://firebase.google.com/products/storage/) as well as raw JSON in [Firestore](https://firebase.google.com/products/firestore/). Full documentation is provided as part of the plugin.
 
 ## CARP
 
-A separate Flutter package supports [uploading of data from the CARP Mobile Sensing Framework](https://github.com/cph-cachet/carp.sensing-flutter/tree/master/carp_backend) 
-to the [CARP web service backend](https://github.com/cph-cachet/carp.webservices).
-Full documentation is on the Github page.
+The [`carp_backend`](https://pub.dev/packages/carp_backend) is a separate Flutter package supporting the [CARP backend](https://carp.cachet.dk). It supports:
+ * download of a study configuration from CARP
+ * upload of data from CAMS to CARP
+ * upload of custom study configurations to CARP
+
+Full documentation is provided as part of the plugin.

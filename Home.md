@@ -109,7 +109,7 @@ void example_1() async {
 In essence, the core control logic of CAMS is:
 
 1. create (or load) a [`CAMSStudyProtocol`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/CAMSStudyProtocol-class.html)
-2. as part of the protocol, specify a [`DataEndpoint`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/DataEndPoint-class.html) that configures the `DataManager` that upload data to [a data backend](C.-Data-Backends)
+2. as part of the protocol, specify a [`DataEndpoint`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/DataEndPoint-class.html) that configures the [`DataManager`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/DataManager-class.html) that upload data to [a data backend](C.-Data-Backends)
 2. deploy the protocol in a [`DeploymentService](https://pub.dev/documentation/carp_core/latest/carp_core/DeploymentService-class.html) like the CAMS-specific [`CAMSDeploymentService`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/CAMSDeploymentService-class.html).
 2. create a [`StudyDeploymentController `](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/StudyDeploymentController-class.html) for executing the deployment
 5. if needed, load and registers external `SamplingPackage`s

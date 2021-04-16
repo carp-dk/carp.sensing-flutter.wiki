@@ -107,13 +107,14 @@ void example_1() async {
 
 In essence, the core control logic of CAMS is:
 
-1. [create or load a `Study`](2.-Domain-Model#study-task-measure-and-data-endpoint)
-2. create a `StudyController` for a study
-3. optionally specify a [`SamplingSchema`](3.-Using-CARP-Mobile-Sensing#sampling-schemas) and/or a [`PrivacySchema`](3.-Using-CARP-Mobile-Sensing#privacy-schema)
-4. specify a [`DataEndpoint`](C.-Data-Backends) that configures the `DataManager` that upload data to some data backend
-5. optionally load and registers external `SamplingPackage`s
-6. initialize and start the `StudyController`
-7. optionally listen in on all or parts of the `events` stream
+1. create (or load) a [`CAMSStudyProtocol`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/CAMSStudyProtocol-class.html)
+2. as part of the protocol, specify a [`DataEndpoint`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/DataEndPoint-class.html) that configures the `DataManager` that upload data to [a data backend](C.-Data-Backends)
+2. deploy the protocol in a [`DeploymentService](https://pub.dev/documentation/carp_core/latest/carp_core/DeploymentService-class.html) like the CAMS-specific [`CAMSDeploymentService`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/CAMSDeploymentService-class.html).
+2. create a [`StudyDeploymentController `](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/StudyDeploymentController-class.html) for executing the deployment
+5. if needed, load and registers external `SamplingPackage`s
+6. initialize and start the `StudyDeploymentController `
+7. if the generated data is to be used in the app (e.g., show in the interface), listen in on the `data` stream
 
-Section 3 on [Using CARP Mobile Sensing](3.-Using-CARP-Mobile-Sensing) contains more details on this flow. But before digging in to this, read section 2 on the [Domain Model](2.-Domain-Model). Section 1 provide some technical details on the [CAMS Architecture](1.-Software-Architecture), but this should not be necessary to read before using CAMS.
+Section 3 on [Using CARP Mobile Sensing](3.-Using-CARP-Mobile-Sensing) contains more details on this flow. But before digging in to this, read section 2 on the [Domain Model](2.-Domain-Model). 
+Section 1 provide some technical details on the [CAMS Architecture](1.-Software-Architecture), but this should not be necessary to read before using CAMS.
 Section 4 provides details on how to [extend CAMS](4.-Extending-CARP-Mobile-Sensing).

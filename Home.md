@@ -37,42 +37,67 @@ The app should be cross-platform, i.e. available both on Android and iOS, and sh
 The code listing below shows a simple Dart example of how to add sampling to a Flutter app. This basic example illustrates how sampling is configured, initialized and used in three basic steps; (i) a study is defined; (ii) the runtime environment is created, initialized and started, and (iii) the stream of sampling events is consumed and used in the app. 
 
 ```dart
+import 'package:carp_core/carp_core.dart';
 import 'package:carp_mobile_sensing/carp_mobile_sensing.dart';
 
 /// This is an example of how to set up a study by using the `common` sampling schema.
-void example() async {
-  // Create a study using a local file to store data
-  Study study = Study('2', 'user@cachet.dk',
-      name: 'A study collecting ..',
-      dataEndPoint: FileDataEndPoint()
-        ..bufferSize = 500 * 1000
-        ..zip = true
-        ..encrypt = false);
+void example_1() async {
+  // Create a study protocol using a local file to store data
+  CAMSStudyProtocol protocol = CAMSStudyProtocol()
+    ..name = 'Track patient movement'
+    ..owner = ProtocolOwner(
+      id: 'AB',
+      name: 'Alex Boyon',
+      email: 'alex@uni.dk',
+    )
+    ..dataEndPoint = FileDataEndPoint(
+      bufferSize: 500 * 1000,
+      zip: true,
+      encrypt: false,
+    )
+    ..protocolDescription = StudyProtocolDescription(
+        title: 'Test Study',
+        purpose: 'For testing purposes',
+        description: 'Testing');
+
+  // define which devices are used for data collection
+  // in this case, its only this smartphone
+  Smartphone phone = Smartphone();
+  protocol.addMasterDevice(phone);
 
   // Add an automatic task that immediately starts collecting
   // step counts, ambient light, screen activity, and battery level
-  study.addTriggerTask(
+  protocol.addTriggeredTask(
       ImmediateTrigger(),
       AutomaticTask()
-        ..measures = SamplingSchema.common().getMeasureList(
-          namespace: NameSpace.CARP,
+        ..addMeasures(SensorSamplingPackage().common.getMeasureList(
           types: [
             SensorSamplingPackage.PEDOMETER,
             SensorSamplingPackage.LIGHT,
             DeviceSamplingPackage.SCREEN,
             DeviceSamplingPackage.BATTERY,
           ],
-        ));
+        )),
+      phone);
 
-  // Create a Study Controller that can manage this study.
-  StudyController controller = StudyController(study);
 
-  // await initialization before starting/resuming
+  // deploy this protocol using the on-phone deployment service
+  StudyDeploymentStatus status =
+      await CAMSDeploymentService().createStudyDeployment(protocol);
+
+  // now ready to get the device deployment configuration for this phone
+  CAMSMasterDeviceDeployment deployment = await CAMSDeploymentService()
+      .getDeviceDeployment(status.studyDeploymentId);
+
+  // Create a study deployment controller that can manage this deployment
+  StudyDeploymentController controller = StudyDeploymentController(deployment);
+
+  // initialize the controller and resume sampling
   await controller.initialize();
   controller.resume();
 
   // listening and print all data events from the study
-  controller.events.forEach(print);
+  controller.data.forEach(print);
 }
 ```
 

@@ -35,11 +35,12 @@ The framework should be able to support different wearable devices for ECG  or g
 
 ## Initial Example
 
-The code listing below shows a simple Dart example of how to add sampling to a Flutter app. This basic example illustrates how sampling is configured, deployed, initialized and used in three basic steps; 
-(i) a study protocol is defined; 
-(ii) the protocol is deployed,
-(iii) the runtime environment is created, initialized and started, and 
-(iv) the stream of sampling events is consumed and used in the app. 
+The code listing below shows a simple Dart example of how to add sampling to a Flutter app. This basic example illustrates how sampling is configured, deployed, initialized and used in four basic steps; 
+
+ 1. a study protocol is defined; 
+ 2. the protocol is deployed,
+ 3. the runtime environment is created, initialized and started, and 
+ 4.  the stream of sampling events is consumed and used in the app. 
 
 ```dart
 import 'package:carp_core/carp_core.dart';

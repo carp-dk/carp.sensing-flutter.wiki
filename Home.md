@@ -49,7 +49,7 @@ import 'package:carp_mobile_sensing/carp_mobile_sensing.dart';
 /// This is an example of how to set up a study by using the `common`
 /// sampling schema. Used in the README file.
 void example() async {
-  // Create a study protocol
+  // create a study protocol
   StudyProtocol protocol = StudyProtocol(
     ownerId: 'AB',
     name: 'Track patient movement',

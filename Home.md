@@ -116,7 +116,7 @@ This entails:
 2. create a [`StudyDeploymentController `](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/StudyDeploymentController-class.html) for executing the deployment
 5. if needed, load and registers external `SamplingPackage`s
 6. [configure](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/StudyDeploymentController/configure.html) and [resume](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/StudyDeploymentController/resume.html) the `StudyDeploymentController `
-7. if the generated data is to be used in the app (e.g., show in the interface), listen in on the [`data`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/StudyDeploymentController/data.html) stream
+7. if the generated data is to be used in the app (e.g., shown in the interface), listen in on the [`data`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/StudyDeploymentController/data.html) stream
 
 Section 3 on [Using CARP Mobile Sensing](3.-Using-CARP-Mobile-Sensing) contains more details on this flow. But before digging in to this, read section 2 on the [Domain Model](2.-Domain-Model). 
 Section 1 provide some technical details on the [CAMS Architecture](1.-Software-Architecture), but this should not be necessary to read before using CAMS.

@@ -106,7 +106,7 @@ In essence, the core logic of CAMS can be broken up in two parts:
 This entails:
 
 1. create (or load) a [`StudyProtocol`](https://pub.dev/documentation/carp_core/latest/carp_core_protocols/StudyProtocol-class.html)
-2. deploy the protocol in a [`DeploymentService`](https://pub.dev/documentation/carp_core/latest/carp_core/DeploymentService-class.html) like the CAMS-specific [`SmartphoneDeploymentService`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartphoneDeploymentService-class.html).
+2. deploy the protocol in a [`DeploymentService`](https://pub.dev/documentation/carp_core/latest/carp_core_deployment/DeploymentService-class.html) like the CAMS-specific [`SmartphoneDeploymentService`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartphoneDeploymentService-class.html).
 
 **2. Load a study deployment for the smartphone and execute the sensing**
 

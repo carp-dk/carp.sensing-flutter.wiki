@@ -99,15 +99,24 @@ void example() async {
 }
 ```
 
-In essence, the core control logic of CAMS is:
+In essence, the core logic of CAMS can be broken up in two parts:
+
+**1. Create and deploy a study protocol**
+
+This entails:
 
 1. create (or load) a [`StudyProtocol`](https://pub.dev/documentation/carp_core/latest/carp_core_protocols/StudyProtocol-class.html)
-2. as part of the protocol, specify a [`DataEndpoint`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/DataEndPoint-class.html) that configures the [`DataManager`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/DataManager-class.html) that upload data to [a data backend](C.-Data-Backends)
-2. deploy the protocol in a [`DeploymentService`](https://pub.dev/documentation/carp_core/latest/carp_core/DeploymentService-class.html) like the CAMS-specific [`CAMSDeploymentService`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/CAMSDeploymentService-class.html).
+2. deploy the protocol in a [`DeploymentService`](https://pub.dev/documentation/carp_core/latest/carp_core/DeploymentService-class.html) like the CAMS-specific [`SmartphoneDeploymentService`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartphoneDeploymentService-class.html).
+
+**2. Load a study deployment for the smartphone and execute the sensing**
+
+This entails:
+
+1. creating and configuring a [`ClientManager`](https://pub.dev/documentation/carp_core/latest/carp_core_client/ClientManager-class.html) like the CAMS-specific [`SmartPhoneClientManager`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartPhoneClientManager-class.html)
 2. create a [`StudyDeploymentController `](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/StudyDeploymentController-class.html) for executing the deployment
 5. if needed, load and registers external `SamplingPackage`s
-6. initialize and start the `StudyDeploymentController `
-7. if the generated data is to be used in the app (e.g., show in the interface), listen in on the `data` stream
+6. [configure](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/StudyDeploymentController/configure.html) and [resume](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/StudyDeploymentController/resume.html) the `StudyDeploymentController `
+7. if the generated data is to be used in the app (e.g., show in the interface), listen in on the [`data`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/StudyDeploymentController/data.html) stream
 
 Section 3 on [Using CARP Mobile Sensing](3.-Using-CARP-Mobile-Sensing) contains more details on this flow. But before digging in to this, read section 2 on the [Domain Model](2.-Domain-Model). 
 Section 1 provide some technical details on the [CAMS Architecture](1.-Software-Architecture), but this should not be necessary to read before using CAMS.

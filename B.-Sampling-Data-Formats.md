@@ -21,9 +21,16 @@ In general, a CARP [`DataPoint`](https://pub.dev/documentation/carp_core/latest/
  },
  "carp_body":{
   "id":"39626920-f494-11eb-a614-d9cf1100a924",
-  "timestamp":"2021-08-03T19:51:43.999Z","latitude":55.7943675,"longitude":12.4462652,"altitude":81.73887167361109,"accuracy":13.515999794006348,"speed":0.00003816556272795424,"speed_accuracy":0.44027945399284363,"heading":254.6099395751953}}
-
-
+  "time":"2021-08-03T19:51:43.999Z",
+  "latitude":55.7943675,
+  "longitude":12.4462652,
+  "altitude":81.73887167361109,
+  "accuracy":13.515999794006348,
+  "speed":0.00003816556272795424,
+  "speed_accuracy":0.44027945399284363,
+  "heading":254.6099395751953
+ }
+}
 ````
 
 ## CARP Body Formats

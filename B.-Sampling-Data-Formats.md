@@ -4,7 +4,7 @@ Note that all timestamps in CAMS is in UTC (zulu) time following this format: `2
 
 ## DataPoint
 
-In general, a CARP [`DataPoint`](https://pub.dev/documentation/carp_core/latest/carp_core_data/DataPoint-class.html) consists of two parts; a `header` and a `body`. For example, a `carp.activity` data object would look like:
+In general, a CARP [`DataPoint`](https://pub.dev/documentation/carp_core/latest/carp_core_data/DataPoint-class.html) consists of two parts; a `header` and a `body`. For example, a `dk.cachet.carp.location` json data object would look like:
 
 ````json
 {
@@ -33,7 +33,11 @@ In general, a CARP [`DataPoint`](https://pub.dev/documentation/carp_core/latest/
 }
 ````
 
-## CARP Body Formats
+## DataPoint Header
+
+The [`DataPointHeader`](https://pub.dev/documentation/carp_core/latest/carp_core_data/DataPointHeader-class.html) contains meta-information for each data point. This includes the 
+
+## DataPoint Body Formats
 
 All data point body format are of the type [`Datum`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/Datum-class.html).
 Each datum always have a unique UUID (`id`) and a timestamp (`timestamp`) in UTC time format.

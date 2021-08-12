@@ -1,6 +1,10 @@
-This page describes the CARP JSON data format for the data being sampled, i.e. the `carp` namespace.
+This page describes the CARP data format for the data being sampled, i.e. the `dk.cachet.carp` namespace and how it looks in JSON.
 
-In general, a CARP [DataPoint](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/DataPoint-class.html) consists of two parts; a `header` and a `body`. For example, a `carp.activity` data object would look like:
+Note that all timestamps in CAMS is in UTC (zulu) time following this format: `2019-01-21T19:59:40.437443Z`
+
+## DataPoint
+
+In general, a CARP [`DataPoint`](https://pub.dev/documentation/carp_core/latest/carp_core_data/DataPoint-class.html) consists of two parts; a `header` and a `body`. For example, a `carp.activity` data object would look like:
 
 ````json
 {  

@@ -29,6 +29,9 @@ In general, a CARP [`DataPoint`](https://pub.dev/documentation/carp_core/latest/
 
 ## CARP Body Formats
 
+All data point body format are of the type [`Datum`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/Datum-class.html).
+Each datum always have a unique UUID (`id`) and a timestamp (`timestamp`) in UTC time format.
+
 ### `carp.accelerometer`
 
 Accelerometer data are reported as a [`MultiDatum`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/MultiDatum-class.html) and hence returns a list of [`AccelerometerDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/AccelerometerDatum-class.html). 

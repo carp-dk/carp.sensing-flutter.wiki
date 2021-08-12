@@ -7,24 +7,23 @@ Note that all timestamps in CAMS is in UTC (zulu) time following this format: `2
 In general, a CARP [`DataPoint`](https://pub.dev/documentation/carp_core/latest/carp_core_data/DataPoint-class.html) consists of two parts; a `header` and a `body`. For example, a `carp.activity` data object would look like:
 
 ````json
-{  
-  "header":{  
-     "study_id":"DF#4dD-2",
-     "user_id":"user@cachet.dk",
-     "start_time":"2019-01-21T19:59:40.437443Z",
-     "end_time":"2019-01-21T19:59:40.437443Z",
-     "data_format":{  
-        "namepace":"carp",
-        "name":"activity"
-     }
-  },
-  "body":{  
-     "id":"16733360-0b50-11e9-d9ea-3b7d72eb49cf",
-     "timestamp":"2019-01-21T19:59:40.437443Z",
-     "confidence":100,
-     "type":"STILL"
+{
+ "carp_header":{
+  "study_id":"18aa6750-f494-11eb-a614-d9cf1100a924",
+  "device_role_name":"masterphone",
+  "trigger_id":"2",
+  "user_id":"41b93331-c13c-4bae-801f-d1667fc5dcca",
+  "start_time":"2021-08-03T19:51:42.002620Z",
+  "data_format":{
+   "namespace":"dk.cachet.carp",
+   "name":"location"
   }
-}
+ },
+ "carp_body":{
+  "id":"39626920-f494-11eb-a614-d9cf1100a924",
+  "timestamp":"2021-08-03T19:51:43.999Z","latitude":55.7943675,"longitude":12.4462652,"altitude":81.73887167361109,"accuracy":13.515999794006348,"speed":0.00003816556272795424,"speed_accuracy":0.44027945399284363,"heading":254.6099395751953}}
+
+
 ````
 
 ## CARP Body Formats

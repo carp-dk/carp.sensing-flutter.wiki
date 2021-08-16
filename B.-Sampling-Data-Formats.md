@@ -35,7 +35,15 @@ In general, a CARP [`DataPoint`](https://pub.dev/documentation/carp_core/latest/
 
 ## DataPoint Header
 
-The [`DataPointHeader`](https://pub.dev/documentation/carp_core/latest/carp_core_data/DataPointHeader-class.html) contains meta-information for each data point. This includes the 
+The [`DataPointHeader`](https://pub.dev/documentation/carp_core/latest/carp_core_data/DataPointHeader-class.html) contains meta-information for each data point. This includes:
+
+* `study_id` - the id of the study, typically the study deployment id.
+* `device_role_name` - the role name of the master device which collected this data point.
+* `trigger_id` - the id of the trigger in the study protocol that triggered the sampling of this data point.
+* `user_id` - the user id that this data point belongs to (note that this might be different from who uploaded the data)
+* `start_time` - the (start) timestamp of this data point.
+* `end_time` - the end timestamp, if this data point covers a time period.
+* `data_format` - the format of this data point - e.g. `dk.cachet.carp.location`.
 
 ## DataPoint Body Formats
 

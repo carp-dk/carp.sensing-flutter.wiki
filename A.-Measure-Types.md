@@ -16,18 +16,18 @@ Each sampling package also comes with a [`common`](https://pub.dev/documentation
 
 ### Built-in Sampling Packages
 
-Type         | Android | iOS | Package | Measure | Description
-:------------|:-------:|:---:|:--------|:--------|:------------
-`accelerometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | [`Measure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/Measure-class.html) | Collects accelerometer data.
-`gyroscope` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | [`Measure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/Measure-class.html) | Collects gyroscope data.
-`periodic_ accelerometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | [`PeriodicMeasure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/PeriodicMeasure-class.html)| Collects accelerometer data periodically.
-`periodic_ gyroscope` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | [`PeriodicMeasure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/PeriodicMeasure-class.html) | Collects gyroscope data periodically.
-`pedometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | [`Measure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/Measure-class.html) | Collects step count events since last system reboot from the device on-board sensor.
-`light` | + | - | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | [`PeriodicMeasure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/PeriodicMeasure-class.html) | Collects ambient light from the phone's front light sensor.
+Type         | Android | iOS | Package | Description
+:------------|:-------:|:---:|:--------|:------------
+`accelerometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects accelerometer data.
+`gyroscope` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) |  Collects gyroscope data.
+`periodic_ accelerometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) |  Collects accelerometer data periodically.
+`periodic_ gyroscope` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects gyroscope data periodically.
+`pedometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) |  Collects step count events since last system reboot from the device on-board sensor.
+`light` | + | - | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | Collects ambient light from the phone's front light sensor.
 `device` | + | + | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | [`Measure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/Measure-class.html) | Basic device information.
-`battery` | + | + | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | [`Measure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/Measure-class.html) | Battery charging status and battery level.
-`screen` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | [`Measure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/Measure-class.html) | Screen event (on/off/unlock).
-`memory` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | [`PeriodicMeasure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/PeriodicMeasure-class.html) | Free memory.
+`battery` | + | + | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) |  Battery charging status and battery level.
+`screen` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) |  Screen event (on/off/unlock).
+`memory` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) |  Free memory.
 
 ### External Sampling Packages
 

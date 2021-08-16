@@ -9,8 +9,9 @@ This is typically on the form
   dk.cachet.carp.<type>
 ```
 
+as specified in the tables below.
+
 Each [`SamplingPackage`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage-class.html) provides a list of what types of measures it supports using the [`dataTypes`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage/dataTypes.html) property.
-Each measure is configured using a specific [`Measure`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/Measure-class.html) object, some of which are specific to the type of measure, as listed below.
 
 ### Built-in Sampling Packages
 

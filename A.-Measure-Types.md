@@ -2,7 +2,7 @@ This page contains an overview of the measure types available in sampling packag
 
 ## Measure Types
 
-The [`type`](https://pub.dev/documentation/carp_core/latest/carp_core_protocols/Measure/type.html) of a [`MeasureType`](https://pub.dev/documentation/carp_core/latest/carp_core_protocols/Measure-class.html) specify what type of data to collect. 
+The [`type`](https://pub.dev/documentation/carp_core/latest/carp_core_protocols/Measure/type.html) of a [`Measure`](https://pub.dev/documentation/carp_core/latest/carp_core_protocols/Measure-class.html) specify what type of data to collect. 
 This is typically on the form 
 
 ```
@@ -12,6 +12,7 @@ This is typically on the form
 as specified in the tables below.
 
 Each [`SamplingPackage`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage-class.html) provides a list of what types of measures it supports using the [`dataTypes`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage/dataTypes.html) property.
+Each sampling package also comes with a [`common`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage/common.html) sampling schema of each of its measure types. 
 
 ### Built-in Sampling Packages
 

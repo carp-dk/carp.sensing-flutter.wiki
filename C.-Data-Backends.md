@@ -20,7 +20,11 @@ The `FileDataEndPoint` allow sensing data to be stored in a JSON file on the loc
 
 Files will be stored in the directory where the application may place files that are private to the application. 
 
-CARP sensing data is store in a subfolder called `<local_application_path>/carp/deployments/<study_deployment_id>/data`, where `local_application_path` is the folder where an application can place files that are private to the application.
+CARP sensing data is store in a subfolder called 
+
+`<local_application_path>/carp/deployments/<study_deployment_id>/data`
+
+where `local_application_path` is the folder where an application can place files that are private to the application.
 
 * On iOS, this is the `NSDocumentsDirectory` and this can be accessed like accessing files on iOS via the Finder.
 

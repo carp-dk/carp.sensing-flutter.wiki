@@ -20,19 +20,14 @@ The `FileDataEndPoint` allow sensing data to be stored in a JSON file on the loc
 
 Files will be stored in the directory where the application may place files that are private to the application. 
 
-On iOS, this is the `NSDocumentsDirectory` and this can be accessed like accessing files on iOS via the Finder.
+CARP sensing data is store in a subfolder called `<local_application_path>/carp/deployments/<study_deployment_id>/data`, where `local_application_path` is the folder where an application can place files that are private to the application.
 
-On Android Flutter files are stored in the `AppData` directory, which is located in the 
+* On iOS, this is the `NSDocumentsDirectory` and this can be accessed like accessing files on iOS via the Finder.
+
+* On Android, Flutter files are stored in the `AppData` directory, which is located in the 
 `data/data/<<package_name>>/app_flutter` folder. Files can be accessed via AndroidStudio.
 
-CARP sensing data is store in a subfolder called `carp/data/<study_id>/`. 
-Filenames are following the schema of `carp-data-yyyy-mm-dd-hh-mm-ss-ms.json`
-So a CARP JSON data file would look like.
-
-`
-carp/data/<study_id>/carp-data-yyyy-mm-dd-hh-mm-ss-ms.json
-`
-
+Data files are following the schema of `carp-data-yyyy-mm-dd-hh-mm-ss-ms.json`. 
 `.zip` is added, if the JSON file is zipped.
 
 

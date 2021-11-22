@@ -119,7 +119,9 @@ This entails:
 
 **3. Use the data in the app**
 
-If the generated data is to be used in the app (e.g., shown in the interface), listen in on the [`data`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/StudyDeploymentController/data.html) stream
+If the generated data is to be used in the app (e.g., shown in the interface), listen in on the [`data`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartphoneDeploymentController/data.html) stream
+
+--------------
 
 Section 3 on [Using CARP Mobile Sensing](3.-Using-CARP-Mobile-Sensing) contains more details on this flow. But before digging in to this, read section 2 on the [Domain Model](2.-Domain-Model). 
 Section 1 provide some technical details on the [CAMS Architecture](1.-Software-Architecture), but this should not be necessary to read before using CAMS.

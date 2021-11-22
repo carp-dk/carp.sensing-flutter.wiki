@@ -115,7 +115,7 @@ This entails:
 1. creating and configuring a [`ClientManager`](https://pub.dev/documentation/carp_core/latest/carp_core_client/ClientManager-class.html) like the CAMS-specific [`SmartPhoneClientManager`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartPhoneClientManager-class.html)
 2. create a [`SmartphoneDeploymentController `](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartphoneDeploymentController-class.html) for executing the deployment
 5. if needed, load and registers external `SamplingPackage`s
-6. [configure](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartphoneDeploymentController/configure.html) and [resume](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartphoneDeploymentController/resume.html) the `StudyDeploymentController `
+6. [configure](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartphoneDeploymentController/configure.html) and [resume](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartphoneDeploymentController/resume.html) the `SmartphoneDeploymentController `
 
 **3. Use the data in the app**
 

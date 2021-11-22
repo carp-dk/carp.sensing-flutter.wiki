@@ -87,7 +87,7 @@ void example() async {
   await client.configure();
 
   // create a study runtime to control this deployment
-  StudyDeploymentController controller =
+  SmartphoneDeploymentController controller =
       await client.addStudy(studyDeploymentId, deviceRolename);
 
   // configure the controller and resume sampling
@@ -113,9 +113,9 @@ This entails:
 This entails:
 
 1. creating and configuring a [`ClientManager`](https://pub.dev/documentation/carp_core/latest/carp_core_client/ClientManager-class.html) like the CAMS-specific [`SmartPhoneClientManager`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartPhoneClientManager-class.html)
-2. create a [`StudyDeploymentController `](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/StudyDeploymentController-class.html) for executing the deployment
+2. create a [`SmartphoneDeploymentController `](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartphoneDeploymentController-class.html) for executing the deployment
 5. if needed, load and registers external `SamplingPackage`s
-6. [configure](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/StudyDeploymentController/configure.html) and [resume](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/StudyDeploymentController/resume.html) the `StudyDeploymentController `
+6. [configure](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartphoneDeploymentController/configure.html) and [resume](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartphoneDeploymentController/resume.html) the `StudyDeploymentController `
 
 **3. Use the data in the app**
 

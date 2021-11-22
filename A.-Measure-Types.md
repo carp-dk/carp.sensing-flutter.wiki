@@ -36,8 +36,8 @@ Type         | Android | iOS | Package | Description
 `location` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | Request the current location of the phone.
 `geolocation` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | Listens to the stream of location changes from the phone's OS.
 `activity ` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | Activity as recognized by OS.
-`weather`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package )    | Current weather, and weather forecasting
-`air_quality`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package )    | Local air quality (from land-based stations)
+`weather`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package )    | Local weather and weather forecast of the current location of the phone
+`air_quality`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package )    | Air quality of the current location of the phone (from land-based stations)
 `geofence`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package )    | Tracking entry, dwell, and exit event in circular geofences
 `mobility`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package )    | Collects mobility features from the [`mobility_features`](https://pub.dev/packages/mobility_features) plugin.
 `bluetooth` | + | + | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | Scanning nearby bluetooth devices.

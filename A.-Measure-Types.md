@@ -41,12 +41,12 @@ Type         | Android | iOS | Package | OT/EB | Description
 `geolocation` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | EB | Listens to the stream of location changes from the phone's OS.
 `activity ` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | EB | Activity as recognized by OS.
 `weather`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package ) | OT | Local weather and weather forecast of the current location of the phone
-`air_quality`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package ) | OT | Air quality of the current location of the phone (from land-based stations)
-`geofence`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package ) | EB | Tracking entry, dwell, and exit event in circular geofences
-`mobility`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package ) | EB | Collects mobility features from the [`mobility_features`](https://pub.dev/packages/mobility_features) plugin.
-`bluetooth` | + | + | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | EB | Scanning nearby bluetooth devices.
-`wifi` | + | +* | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | OT | Collects SSID and BSSID from connected wifi networks.
-`connectivity` | + | + | [`connectivity`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/connectivity/connectivity-library.html) | Connectivity status.
+`air_quality`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package) | OT | Air quality of the current location of the phone (from land-based stations)
+`geofence`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package) | EB | Tracking entry, dwell, and exit event in circular geofences
+`mobility`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package) | EB | Collects mobility features from the [`mobility_features`](https://pub.dev/packages/mobility_features) plugin.
+`bluetooth` | + | + | [`connectivity`](https://pub.dartlang.org/packages/carp_connectivity_package) | EB | Scanning nearby bluetooth devices.
+`wifi` | + | +* | [`connectivity`](https://pub.dartlang.org/packages/carp_connectivity_package) | OT | Collects SSID and BSSID from connected wifi networks.
+`connectivity` | + | + | [`connectivity`](https://pub.dartlang.org/packages/carp_connectivity_package) | Connectivity status.
 `audio` | + | + | [`audio`](https://pub.dartlang.org/documentation/carp_audio_package/latest/)  | Records audio from the device microphone.
 `noise` | + | + | [`audio`](https://pub.dartlang.org/documentation/carp_audio_package/latest/)  | Detects ambient noise from the device microphone.
 `phone_log` | + | - | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | Log of phone calls in/out.

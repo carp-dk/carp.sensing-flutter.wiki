@@ -60,12 +60,13 @@ void example() async {
   Smartphone phone = Smartphone();
   protocol.addMasterDevice(phone);
 
-  // Add an automatic task that immediately starts collecting
-  // step counts, ambient light, screen activity, and battery level
+  // Add an automatic task that immediately starts collecting step counts,
+  // ambient light, screen activity, and battery level - using the
+  // SamplingPackageRegistry 'common' factory method.
   protocol.addTriggeredTask(
       ImmediateTrigger(),
       AutomaticTask()
-        ..addMeasures(SensorSamplingPackage().common.getMeasureList(
+        ..addMeasures(SamplingPackageRegistry().common.getMeasureList(
           types: [
             SensorSamplingPackage.PEDOMETER,
             SensorSamplingPackage.LIGHT,

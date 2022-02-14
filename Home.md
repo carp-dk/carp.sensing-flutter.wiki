@@ -91,6 +91,9 @@ void example() async {
   SmartphoneDeploymentController controller =
       await client.addStudy(studyDeploymentId, deviceRolename);
 
+  // deploy
+  await controller.tryDeployment();
+
   // configure the controller and resume sampling
   await controller.configure();
   controller.resume();

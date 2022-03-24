@@ -59,7 +59,7 @@ Future<void> sensing() async {
   protocol.addMasterDevice(phone);
 
   // automatically collect step count, ambient light, screen activity, and
-  //battery level, while delaying the sampling by 10 seconds
+  // battery level, while delaying the sampling by 10 seconds
   protocol.addTriggeredTask(
       DelayedTrigger(delay: Duration(seconds: 10)),
       AutomaticTask(name: 'Sensor Task')

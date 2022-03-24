@@ -46,7 +46,6 @@ import 'package:carp_core/carp_core.dart';
 import 'package:carp_mobile_sensing/carp_mobile_sensing.dart';
 
 /// This is an example of how to set up a the most minimal study
-/// Used in the intro on the wiki
 Future<void> sensing() async {
   // create a study protocol
   SmartphoneStudyProtocol protocol = SmartphoneStudyProtocol(

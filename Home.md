@@ -84,7 +84,7 @@ Future<void> sensing() async {
   SmartphoneDeploymentController controller =
       await client.addStudy(studyDeploymentId, deviceRolename);
 
-  // deploy the study on this phone (controller)
+  // deploy the study on this phone
   await controller.tryDeployment();
 
   // configure the controller and resume sampling

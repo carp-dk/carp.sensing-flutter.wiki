@@ -45,11 +45,11 @@ The code listing below shows a simple Dart example of how to add sampling to a F
 import 'package:carp_core/carp_core.dart';
 import 'package:carp_mobile_sensing/carp_mobile_sensing.dart';
 
-/// This is an example of how to set up a study by using the `common`
-/// sampling schema. Used in the README file.
-void example() async {
+/// This is an example of how to set up a the most minimal study
+/// Used in the intro on the wiki
+void example_0() async {
   // create a study protocol
-  StudyProtocol protocol = StudyProtocol(
+  SmartphoneStudyProtocol protocol = SmartphoneStudyProtocol(
     ownerId: 'AB',
     name: 'Track patient movement',
   );
@@ -59,20 +59,15 @@ void example() async {
   Smartphone phone = Smartphone();
   protocol.addMasterDevice(phone);
 
-  // Add an automatic task that immediately starts collecting step counts,
-  // ambient light, screen activity, and battery level - using the
-  // SamplingPackageRegistry 'common' factory method.
+  // automatically collect step count, ambient light, screen activity, and
+  //battery level, while delaying the sampling by 10 seconds
   protocol.addTriggeredTask(
-      ImmediateTrigger(),
-      AutomaticTask()
-        ..addMeasures(SamplingPackageRegistry().common.getMeasureList(
-          types: [
-            SensorSamplingPackage.PEDOMETER,
-            SensorSamplingPackage.LIGHT,
-            DeviceSamplingPackage.SCREEN,
-            DeviceSamplingPackage.BATTERY,
-          ],
-        )),
+      DelayedTrigger(delay: Duration(seconds: 10)),
+      AutomaticTask(name: 'Sensor Task')
+        ..addMeasure(Measure(type: SensorSamplingPackage.PEDOMETER))
+        ..addMeasure(Measure(type: SensorSamplingPackage.LIGHT))
+        ..addMeasure(Measure(type: DeviceSamplingPackage.SCREEN))
+        ..addMeasure(Measure(type: DeviceSamplingPackage.BATTERY)),
       phone);
 
   // deploy this protocol using the on-phone deployment service
@@ -80,7 +75,7 @@ void example() async {
       await SmartphoneDeploymentService().createStudyDeployment(protocol);
 
   String studyDeploymentId = status.studyDeploymentId;
-  String deviceRolename = status.masterDeviceStatus.device.roleName;
+  String deviceRolename = status.masterDeviceStatus!.device.roleName;
 
   // create and configure a client manager for this phone
   SmartPhoneClientManager client = SmartPhoneClientManager();
@@ -90,7 +85,7 @@ void example() async {
   SmartphoneDeploymentController controller =
       await client.addStudy(studyDeploymentId, deviceRolename);
 
-  // deploy
+  // deploy the study on this phone (controller)
   await controller.tryDeployment();
 
   // configure the controller and resume sampling

@@ -2,20 +2,19 @@ The framework contain the following data managers:
 
 * [`ConsoleDataManager`](https://pub.dev/documentation/carp_mobile_sensing/latest/managers/ConsoleDataManager-class.html) - prints data to the Dart console.
 * [`FileDataManager`](https://pub.dev/documentation/carp_mobile_sensing/latest/managers/FileDataManager-class.html) - a data manager that stores data to a local file as zipped json.
+* [`SQLiteDataManager`](https://pub.dev/documentation/carp_mobile_sensing/latest/managers/SQLiteDataManager-class.html) - a data manager that stores data to a local SQLite database.
 * [`carp_firebase_backend`](https://pub.dartlang.org/packages/carp_firebase_backend) supporting upload of data both as raw JSON to the Firebase database as well as (zipped) files to the Firebase Storage endpoint.
 * [`carp_backend`](https://pub.dartlang.org/packages/carp_backend) supporting upload of data to the CARP backend.
 
 ## Files
 
-The `FileDataEndPoint` allow sensing data to be stored in a JSON file on the local device. A `FileDataEndPoint` endpoint can be created and added to the study protocol, like this:
+The `FileDataEndPoint` allow sensing data to be stored in a JSON file on the local device. A `FileDataEndPoint` endpoint can be created and added to a study protocol, like this:
 
 ```dart
- Study study = Study("1234", "bardram",
-      name: "bardram study",
-      dataEndPoint: FileDataEndPoint()
-        ..bufferSize = 500 * 1000
-        ..zip = true
-        ..encrypt = false);
+    SmartphoneStudyProtocol protocol = SmartphoneStudyProtocol(
+        ownerId: 'AB',
+        name: 'Track patient movement',
+        dataEndPoint: FileDataEndPoint(bufferSize: 500 * 1000, zip: true));
 ```
 
 Files will be stored in the directory where the application may place files that are private to the application. 
@@ -34,6 +33,19 @@ where `local_application_path` is the folder where an application can place file
 Data files are following the schema of `carp-data-yyyy-mm-dd-hh-mm-ss-ms.json`. 
 `.zip` is added, if the JSON file is zipped.
 
+## SQLite
+
+This endpoint is very similar to the file endpoint, except that data is stored in an SQLite database instead of a file.
+This endpoint takes no configuration and can be added to a protocol like this:
+
+```dart
+    SmartphoneStudyProtocol protocol = SmartphoneStudyProtocol(
+        ownerId: 'AB',
+        name: 'Track patient movement',
+        dataEndPoint: SQLiteDataEndPoint());
+```
+
+The database files can be accessed like other files (see above).
 
 ## Firebase
 

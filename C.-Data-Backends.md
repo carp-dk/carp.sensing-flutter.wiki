@@ -45,7 +45,9 @@ This endpoint takes no configuration and can be added to a protocol like this:
         dataEndPoint: SQLiteDataEndPoint());
 ```
 
-The database files can be accessed like other files (see above).
+The database files can be accessed like other files (see above). 
+
+* On Android, the SQLite db file is located in the `data/data/<<package_name>>/databases` folder.
 
 ## Firebase
 

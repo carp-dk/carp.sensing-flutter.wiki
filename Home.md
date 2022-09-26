@@ -62,32 +62,45 @@ Future<void> sensing() async {
   // battery level, while delaying the sampling by 10 seconds
   protocol.addTriggeredTask(
       DelayedTrigger(delay: Duration(seconds: 10)),
-      AutomaticTask(name: 'Sensor Task')
-        ..addMeasure(Measure(type: SensorSamplingPackage.PEDOMETER))
-        ..addMeasure(Measure(type: SensorSamplingPackage.LIGHT))
-        ..addMeasure(Measure(type: DeviceSamplingPackage.SCREEN))
-        ..addMeasure(Measure(type: DeviceSamplingPackage.BATTERY)),
+      BackgroundTask(name: 'Sensor Task')
+        ..addMeasures([
+          Measure(type: SensorSamplingPackage.PEDOMETER),
+          Measure(type: SensorSamplingPackage.LIGHT),
+          Measure(type: DeviceSamplingPackage.SCREEN),
+          Measure(type: DeviceSamplingPackage.BATTERY),
+        ]),
       phone);
 
-  // deploy this protocol using the on-phone deployment service
+  // use the on-phone deployment service
+  DeploymentService deploymentService = SmartphoneDeploymentService();
+
+  // create a study deployment using the protocol
   StudyDeploymentStatus status =
-      await SmartphoneDeploymentService().createStudyDeployment(protocol);
+      await deploymentService.createStudyDeployment(protocol);
 
   String studyDeploymentId = status.studyDeploymentId;
   String deviceRolename = status.masterDeviceStatus!.device.roleName;
 
   // create and configure a client manager for this phone
   SmartPhoneClientManager client = SmartPhoneClientManager();
-  await client.configure();
+  await client.configure(deploymentService: deploymentService);
 
-  // create a study runtime to control this deployment
-  SmartphoneDeploymentController controller =
-      await client.addStudy(studyDeploymentId, deviceRolename);
+  // define the study to run based on id and role name
+  // normally this is achieved from a study invitation
+  // but here we just re-use the information in the [status] above
+  Study study = Study(
+    status.studyDeploymentId,
+    status.masterDeviceStatus!.device.roleName,
+  );
+
+  // add the study and get the study runtime (controller)
+  await client.addStudy(study);
+  SmartphoneDeploymentController? controller = client.getStudyRuntime(study);
 
   // deploy the study on this phone
   await controller.tryDeployment();
 
-  // configure the controller and resume sampling
+  // configure the controller and start the study
   await controller.configure();
   controller.resume();
 

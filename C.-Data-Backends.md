@@ -6,7 +6,7 @@ The framework contain the following data managers:
 * [`carp_firebase_backend`](https://pub.dartlang.org/packages/carp_firebase_backend) supporting upload of data both as raw JSON to the Firebase database as well as (zipped) files to the Firebase Storage endpoint.
 * [`carp_backend`](https://pub.dartlang.org/packages/carp_backend) supporting upload of data to the CARP backend.
 
-## Files
+# Files
 
 The `FileDataEndPoint` allow sensing data to be stored in a JSON file on the local device. A `FileDataEndPoint` endpoint can be created and added to a study protocol, like this:
 
@@ -33,7 +33,7 @@ where `local_application_path` is the folder where an application can place file
 Data files are following the schema of `carp-data-yyyy-mm-dd-hh-mm-ss-ms.json`. 
 `.zip` is added, if the JSON file is zipped.
 
-## SQLite
+# SQLite
 
 This endpoint is very similar to the file endpoint, except that data is stored in an SQLite database instead of a file.
 This endpoint takes no configuration and can be added to a protocol like this:
@@ -49,12 +49,12 @@ The database files can be accessed like other files (see above).
 
 * On Android, the SQLite db file is located in the `data/data/<<package_name>>/databases` folder.
 
-## Firebase
+# Firebase
 
 The [`carp_firebase_backend`](https://pub.dev/packages/carp_firebase_backend) package is a separate Flutter package for supporting [Google Firebase](https://firebase.google.com) as a backend. 
 It supports uploading of data both as files in [Storage](https://firebase.google.com/products/storage/) as well as raw JSON in [Firestore](https://firebase.google.com/products/firestore/). Full documentation is provided as part of the plugin.
 
-## CARP
+# CARP
 
 The [`carp_backend`](https://pub.dev/packages/carp_backend) package is a separate Flutter package supporting the [CARP backend](https://carp.cachet.dk). It supports:
  * download of a study configuration from CARP

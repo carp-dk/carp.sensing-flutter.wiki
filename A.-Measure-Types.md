@@ -16,7 +16,7 @@ Some measure are one-time (OT), i.e. sampling one piece of data when triggered.
 
 
 Each [`SamplingPackage`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage-class.html) provides a list of what types of measures it supports using the [`dataTypes`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage/dataTypes.html) property.
-Each sampling package also comes with a [`common`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage/common.html) sampling schema of each of its measure types. 
+Each sampling package also comes with a default [sampling schema](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage/samplingSchema.html) for each of its measure types (if needed). 
 
 ### Built-in Sampling Packages
 

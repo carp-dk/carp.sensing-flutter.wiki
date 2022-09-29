@@ -142,4 +142,4 @@ If the generated data is to be used in the app (e.g., shown in the interface), l
 
 Section 3 on [Using CARP Mobile Sensing](3.-Using-CARP-Mobile-Sensing) contains more details on this flow. But before digging in to this, read section 2 on the [Domain Model](2.-Domain-Model). 
 Section 1 provide some technical details on the [CAMS Architecture](1.-Software-Architecture), but this should not be necessary to read before using CAMS.
-Section 4 provides details on how to [extend CAMS](4.-Extending-CARP-Mobile-Sensing).
+Section 5 provides details on how to [extend CAMS](5.-Extending-CARP-Mobile-Sensing).

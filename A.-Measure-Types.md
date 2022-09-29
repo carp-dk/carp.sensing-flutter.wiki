@@ -55,7 +55,7 @@ Type         | Android | iOS | Package | OT/EB | Description
 `text_message` | + | - | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | EB | Text message (sms) events when received.
 `calendar` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | OT | Collects all calendar events from all calendars on the phone.
 `health` | + | + | [`health`](https://pub.dev/packages/carp_health_package) | OT | Collects different types of health data from Apple Health or Google Fit available on the phone.
-`survey` | + | + | [`survey`](https://pub.dev/packages/carp_survey_package) | OT | Collects data from surveys (questionnaires) via the [Research Package](https://pub.dev/packages/research_package).
+`survey` | + | + | [`survey`](https://pub.dev/packages/carp_survey_package) | OT | Collects data from surveys (questionnaires) via the [Research Package](https://pub.dev/packages/research_package) including cognitive assessments from the [Cognition Package](https://pub.dev/packages/cognition_package).
 `apps` | + | - | [`apps`](https://pub.dartlang.org/packages/carp_apps_package) | OT | List of installed apps.
 `app_usage` | + | - | [`apps`](https://pub.dartlang.org/packages/carp_apps_package) | OT | List of app usage.
 

@@ -12,7 +12,7 @@ CARP Mobile Sensing is designed to be used for collection of three main types of
  * collection of data from (wearable) devices and online services connected to the phone (e.g., heart rate, weather information, etc.)
  * active collection of data from the user (e.g., surveys, EMAs, questionnaires, etc.)
 
-These wiki pages contains an overall documentation of the main [software architecture](1.-Software-Architecture) and [domain model](2.-Domain-Model) of the framework, and how to [use](3.-Using-CARP-Mobile-Sensing) and [extend](5.-Extending-CARP-Mobile-Sensing) it, plus a set of appendices providing details on measure types, data formats, data backends, and sampling schemas.
+These wiki pages contains an overall documentation of the main [software architecture](1.-Software-Architecture) and [domain model](2.-Domain-Model) of the framework, and how to [use](3.-Using-CARP-Mobile-Sensing) and [extend](5.-Extending-CARP-Mobile-Sensing) it, plus a set of appendices providing details on measure types, data formats, and data backends.
 
 ## Table of Content
 

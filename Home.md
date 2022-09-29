@@ -28,7 +28,6 @@ These wiki pages contains an overall documentation of the main [software archite
 * [A - Measure Types](A.-Measure-Types)
 * [B - Sampling Data Formats](B.-Sampling-Data-Formats)
 * [C - Data Backends](C.-Data-Backends)
-* [D - Sampling Schemas](D.-Sampling-Schemas)
 
 ## Purpose and Goals
 

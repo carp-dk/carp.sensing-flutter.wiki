@@ -18,9 +18,10 @@ These wiki pages contains an overall documentation of the main [software archite
 
 1. [Software Architecture](1.-Software-Architecture) – the overall picture.
 2. [Domain Model](2.-Domain-Model) – the detailed picture of the data model(s).
-3. [Using CARP Mobile Sensing](3.-Using-CARP-Mobile-Sensing) – how to use the framework in your app.
-4. [Extending CARP Mobile Sensing](4.-Extending-CARP-Mobile-Sensing) – how to extends the framework, with a focus on new sensing capabilities and external (wearable) devices.
-5. [Best Practice](5.-Best-Practice) – tips and trick, especially related to differences between Android and iOS.
+3. [Using CARP Mobile Sensing](3.-Using-CARP-Mobile-Sensing) – how to configure passive sensing in your app.
+3. [The AppTask Model](4.-The-AppTask-Model) – how to collect data from the user in your app.
+4. [Extending CARP Mobile Sensing](5.-Extending-CARP-Mobile-Sensing) – how to extends the framework, with a focus on new sensing capabilities and external (wearable) devices.
+5. [Best Practice](6.-Best-Practice) – tips and trick, especially related to differences between Android and iOS.
 
 **Appendices**
 

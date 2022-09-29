@@ -1,7 +1,7 @@
 This is the wiki pages for the [CACHET Research Platform (CARP)](https://carp.cachet.dk) Mobile Sensing (CAMS) software. An overview and access to the software libraries are listed in the [main Github site](https://github.com/cph-cachet/carp.sensing-flutter).
 
 
-> **NOTE** - This documentation is aligned with the CARP Mobile Sensing version `0.33.x` libraries.
+> **NOTE** - This documentation is aligned with the CARP Mobile Sensing version `0.40.x` libraries.
 
 # CARP Mobile Sensing Framework in Flutter
 

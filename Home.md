@@ -3,7 +3,7 @@ This is the wiki pages for the [CACHET Research Platform (CARP)](https://carp.ca
 
 > **NOTE** - This documentation is aligned with the CARP Mobile Sensing version `0.33.x` libraries.
 
-## CARP Mobile Sensing Framework in Flutter
+# CARP Mobile Sensing Framework in Flutter
 
 The CARP Mobile Sensing (CAMS) Flutter package [`carp_mobile_sensing`](https://pub.dartlang.org/packages/carp_mobile_sensing) is a programming framework for adding digital phenotyping capabilities to your mobile (health) app. 
 CARP Mobile Sensing is designed to be used for collection of three main types of data:
@@ -38,7 +38,7 @@ The basic scenario we want to support is to allow programmers to design and impl
 However, the goal of a mobile sensing programming framework would be to enable the programmers to add mobile sensing capabilities in a 'flexible and simple' manner. This would include adding support for collecting data like ECG, location, activity, and step counts; to format this data according to different health data formats (like the [Open mHealth](https://www.openmhealth.org) formats); to use this data in the app (e.g. showing it to the user); and to upload it to a specific server, using a specific API (e.g. REST), in a specific format. 
 The framework should be able to support different wearable devices for ECG  or glucose monitoring. Hence, focus is on software engineering support in terms of a sound programming API and runtime execution environment, which is being maintained as the underlying mobile phone operating systems are evolving. Moreover, focus is on providing an extensible API and runtime environment, which allow for adding application-specific data sampling, wearable devices, data formatting, data management, and data uploading functionality.
 
-## Initial Example
+# Initial Example
 
 The code listing below shows a simple Dart example of how to add sampling to a Flutter app. This basic example illustrates how sampling is configured, deployed, initialized and used in four basic steps; 
 

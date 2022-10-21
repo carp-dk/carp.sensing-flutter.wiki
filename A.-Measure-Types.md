@@ -27,6 +27,7 @@ Type         | Android | iOS | Package | OT/EB | Description
 `magnetometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects magnetometer data.
 `periodic_ accelerometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects accelerometer data periodically.
 `periodic_ gyroscope` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | Collects gyroscope data periodically.
+`periodic_ magnetometer ` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | Collects magnetometer data periodically.
 `pedometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects step count events since last system reboot from the device on-board sensor.
 `light` | + | - | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | Collects ambient light from the phone's front light sensor.
 `device` | + | + | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | OT |  Basic device information.

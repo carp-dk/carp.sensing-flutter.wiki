@@ -97,29 +97,6 @@ Future<void> example() async {
 }
 ```
 
-In essence, the core logic of CAMS can be broken up in three independent parts:
-
-**1. Create and deploy a study protocol**
-
-This entails:
-
-1. create (or load) a [`StudyProtocol`](https://pub.dev/documentation/carp_core/latest/carp_core_protocols/StudyProtocol-class.html)
-2. deploy the protocol in a [`DeploymentService`](https://pub.dev/documentation/carp_core/latest/carp_core_deployment/DeploymentService-class.html) like the CAMS-specific [`SmartphoneDeploymentService`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartphoneDeploymentService-class.html).
-
-**2. Load a study deployment for the smartphone and execute the sensing**
-
-This entails:
-
-1. creating and configuring a [`ClientManager`](https://pub.dev/documentation/carp_core/latest/carp_core_client/ClientManager-class.html) like the CAMS-specific [`SmartPhoneClientManager`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartPhoneClientManager-class.html)
-2. create a [`SmartphoneDeploymentController `](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartphoneDeploymentController-class.html) for executing the deployment
-5. if needed, load and registers external `SamplingPackage`s
-5. if needed, load and registers external `DataEndPoint`s and corresponding `DataManager`'s.
-6. [configure](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartphoneDeploymentController/configure.html) and [resume](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartphoneDeploymentController/resume.html) the `SmartphoneDeploymentController `
-
-**3. Use the data in the app**
-
-If the generated data is to be used in the app (e.g., shown in the interface), listen in on the [`data`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SmartphoneDeploymentController/data.html) stream
-
 --------------
 
 Section 3 on [Using CARP Mobile Sensing](3.-Using-CARP-Mobile-Sensing) contains more details on this flow. But before digging in to this, read section 2 on the [Domain Model](2.-Domain-Model). 

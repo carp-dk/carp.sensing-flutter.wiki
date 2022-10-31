@@ -86,14 +86,18 @@ Future<void> example() async {
   SmartphoneDeploymentController? controller = client.getStudyRuntime(study);
   await controller?.tryDeployment();
 
+  // Get the study controller and try to deploy the study.
+  SmartphoneDeploymentController? controller = client.getStudyRuntime(study);
+  await controller?.tryDeployment();
+
   // Configure the controller.
-  await controller!.configure();
+  await controller?.configure();
 
   // Start the study
-  controller.start();
+  controller?.start();
 
   // Listening and print all data events from the study
-  controller.data.forEach(print);
+  controller?.data.forEach(print);
 }
 ```
 

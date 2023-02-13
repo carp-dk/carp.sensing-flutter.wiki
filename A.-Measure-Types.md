@@ -34,6 +34,7 @@ Type         | Android | iOS | Package | OT/EB | Description
 `battery` | + | + | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | EB |  Battery charging status and battery level.
 `screen` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | EB |  Screen event (on/off/unlock).
 `memory` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | EB |  Free memory.
+`timezone` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | OT |  Timezone of the device.
 
 ### External Sampling Packages
 

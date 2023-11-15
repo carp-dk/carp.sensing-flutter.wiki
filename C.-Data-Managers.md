@@ -3,25 +3,24 @@
 The CAMS Framework contains the following data managers:
 
 * [ConsoleDataManager](https://pub.dev/documentation/carp_mobile_sensing/latest/data_managers/ConsoleDataManager-class.html) - prints data to the Dart console.
-* [FileDataManager](https://pub.dev/documentation/carp_mobile_sensing/latest/data_managers/FileDataManager-class.html) - a data manager that stores data to a local file as zipped json.
+* [FileDataManager](https://pub.dev/documentation/carp_mobile_sensing/latest/data_managers/FileDataManager-class.html) - a data manager that stores data to a local file as zipped JSON.
 * [SQLiteDataManager](https://pub.dev/documentation/carp_mobile_sensing/latest/data_managers/SQLiteDataManager-class.html) - a data manager that stores data to a local SQLite database.
 * [carp_firebase_backend](https://pub.dartlang.org/packages/carp_firebase_backend) supporting upload of data both as raw JSON to the Firebase database as well as (zipped) files to the Firebase Storage endpoint.
-* [carp_backend](https://pub.dartlang.org/packages/carp_backend) supporting upload of data to the CARP backend.
+* [carp_backend](https://pub.dartlang.org/packages/carp_backend) supporting data upload to the CARP backend.
+
 
 # Files
 
-The `FileDataEndPoint` allow sensing data to be stored in a JSON file on the local device. A `FileDataEndPoint` endpoint can be created and added to a study protocol, like this:
+The `FileDataEndPoint` allows sensing data to be stored in a JSON file on the local device. A `FileDataEndPoint` endpoint can be created and added to a study protocol, like this:
 
 ```dart
-    SmartphoneStudyProtocol protocol = SmartphoneStudyProtocol(
+    var protocol = SmartphoneStudyProtocol(
         ownerId: 'AB',
         name: 'Track patient movement',
         dataEndPoint: FileDataEndPoint(bufferSize: 500 * 1000, zip: true));
 ```
 
-Files will be stored in the directory where the application may place files that are private to the application. 
-
-CARP sensing data is store in a subfolder called 
+CARP sensing data is stored in a subfolder called 
 
 `<local_application_path>/carp/deployments/<study_deployment_id>/data`
 
@@ -32,7 +31,7 @@ where `local_application_path` is the folder where an application can place file
 * On Android, Flutter files are stored in the `AppData` directory, which is located in the 
 `data/data/<<package_name>>/app_flutter` folder. Files can be accessed via AndroidStudio.
 
-Data files are following the schema of `carp-data-yyyy-mm-dd-hh-mm-ss-ms.json`. 
+Data files follow the schema of `carp-data-yyyy-mm-dd-hh-mm-ss-ms.json`. 
 `.zip` is added, if the JSON file is zipped.
 
 # SQLite
@@ -41,7 +40,7 @@ This endpoint is very similar to the file endpoint, except that data is stored i
 This endpoint takes no configuration and can be added to a protocol like this:
 
 ```dart
-    SmartphoneStudyProtocol protocol = SmartphoneStudyProtocol(
+    var protocol = SmartphoneStudyProtocol(
         ownerId: 'AB',
         name: 'Track patient movement',
         dataEndPoint: SQLiteDataEndPoint());
@@ -55,6 +54,9 @@ The database files can be accessed like other files (see above).
 
 The [`carp_firebase_backend`](https://pub.dev/packages/carp_firebase_backend) package is a separate Flutter package for supporting [Google Firebase](https://firebase.google.com) as a backend. 
 It supports uploading of data both as files in [Storage](https://firebase.google.com/products/storage/) as well as raw JSON in [Firestore](https://firebase.google.com/products/firestore/). Full documentation is provided as part of the plugin.
+
+
+> **NOTE -** The Firebase data manager has not (yet) been updated to API level 1.x.
 
 # CARP
 

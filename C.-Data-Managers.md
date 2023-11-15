@@ -1,4 +1,6 @@
-The framework contain the following data managers:
+> Updated to API level 1.x
+
+The CAMS Framework contains the following data managers:
 
 * [`ConsoleDataManager`](https://pub.dev/documentation/carp_mobile_sensing/latest/managers/ConsoleDataManager-class.html) - prints data to the Dart console.
 * [`FileDataManager`](https://pub.dev/documentation/carp_mobile_sensing/latest/managers/FileDataManager-class.html) - a data manager that stores data to a local file as zipped json.

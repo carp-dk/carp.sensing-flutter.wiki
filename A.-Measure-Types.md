@@ -1,24 +1,27 @@
-This page contains an overview of the measure types available in sampling packages; both packages that are are built-in to the `carp_mobile_sensing` framework, as well as the external ones. This list is constantly evolving as we release more and more support.
 
-## Measure Types
 
-The [`type`](https://pub.dev/documentation/carp_core/latest/carp_core_protocols/Measure/type.html) of a [`Measure`](https://pub.dev/documentation/carp_core/latest/carp_core_protocols/Measure-class.html) specify what type of data to collect. 
-This is typically on the form 
+This page contains an overview of the measure types available in sampling packages; both packages that are are built-in to the [carp_mobile_sensing](https://pub.dev/packages/carp_mobile_sensing) framework, as well as the external ones. 
+This list is constantly evolving as we release more and more support.
+
+## Measure Type Format
+
+The [`dataType`](https://pub.dev/documentation/carp_core/latest/carp_core_common/Measure/dataType.html) of a [`Measure`](https://pub.dev/documentation/carp_core/latest/carp_core_common/Measure-class.html) specify what type of data to collect. 
+This string version of this [`DataType`](https://pub.dev/documentation/carp_core/latest/carp_core_common/DataType-class.html) is typically on the "namespace" + "name" format, where the namespace typically is `dk.cachet.carp` and the name is the measure `type`:
 
 ```
   dk.cachet.carp.<type>
 ```
 
-where the `type` is specified in the tables below.
+The `type` is specified in the tables below.
 
-Most measures are event-based (EB), i.e., once triggered (resumed) they continuously sample data when an 'event' occur. For example, each step count event. 
-Some measure are one-time (OT), i.e. sampling one piece of data when triggered.
-
+Most measures are event-based (EB), i.e., once triggered they continuously sample data from its sensor. For example, collecting a step count event every time a step is detected on the phone. 
+However, some measures are one-time (OT), i.e. sampling one piece of data when triggered. For example, collecting location data.
+It is important to know what type (EB vs. OT) a measure is since an event-based measure can be started and run until stopped, whereas a one-time measure may need to be sampled periodically (using appropriate triggers, like the [`PeriodicTrigger`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/PeriodicTrigger-class.html)).  
 
 Each [`SamplingPackage`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage-class.html) provides a list of what types of measures it supports using the [`dataTypes`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage/dataTypes.html) property.
 Each sampling package also comes with a [default sampling schema](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage/samplingSchema.html) for each of its measure types (if needed). 
 
-### Built-in Sampling Packages
+## Built-in Sampling Packages
 
 Type         | Android | iOS | Package | OT/EB | Description
 :------------|:-------:|:---:|:--------|:-----:|-------------
@@ -36,7 +39,7 @@ Type         | Android | iOS | Package | OT/EB | Description
 `memory` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | EB |  Free memory.
 `timezone` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | OT |  Timezone of the device.
 
-### External Sampling Packages
+## External Sampling Packages
 
 Type         | Android | iOS | Package | OT/EB | Description
 :------------|:-------:|:---:|:--------|:-----:|-------------
@@ -67,7 +70,7 @@ Notes:
  * : not available on iOS >= 13
 ```
 
-### Wearable Device Sampling Packages
+## Wearable Device Sampling Packages
 
 Type         | Android | iOS | Package | Description
 -------------|:-------:|:---:|:--------|:------------

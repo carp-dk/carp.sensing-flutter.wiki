@@ -14,6 +14,8 @@ This string version of this [`DataType`](https://pub.dev/documentation/carp_core
 
 The `type` is specified in the tables below.
 
+## Event-based vs. One-Time Measures
+
 Most measures are event-based (EB), i.e., once triggered they continuously sample data from its sensor. For example, collecting a step count event every time a step is detected on the phone. 
 However, some measures are one-time (OT), i.e. sampling one piece of data when triggered. For example, collecting location data.
 It is important to know what type (EB vs. OT) a measure is since an event-based measure can be started and run until stopped, whereas a one-time measure may need to be sampled periodically (using appropriate triggers, like the [`PeriodicTrigger`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/PeriodicTrigger-class.html)).  

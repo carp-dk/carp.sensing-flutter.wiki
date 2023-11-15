@@ -2,11 +2,11 @@
 
 The CAMS Framework contains the following data managers:
 
-* [`ConsoleDataManager`](https://pub.dev/documentation/carp_mobile_sensing/latest/managers/ConsoleDataManager-class.html) - prints data to the Dart console.
-* [`FileDataManager`](https://pub.dev/documentation/carp_mobile_sensing/latest/managers/FileDataManager-class.html) - a data manager that stores data to a local file as zipped json.
-* [`SQLiteDataManager`](https://pub.dev/documentation/carp_mobile_sensing/latest/managers/SQLiteDataManager-class.html) - a data manager that stores data to a local SQLite database.
-* [`carp_firebase_backend`](https://pub.dartlang.org/packages/carp_firebase_backend) supporting upload of data both as raw JSON to the Firebase database as well as (zipped) files to the Firebase Storage endpoint.
-* [`carp_backend`](https://pub.dartlang.org/packages/carp_backend) supporting upload of data to the CARP backend.
+* [ConsoleDataManager](https://pub.dev/documentation/carp_mobile_sensing/latest/data_managers/ConsoleDataManager-class.html) - prints data to the Dart console.
+* [FileDataManager](https://pub.dev/documentation/carp_mobile_sensing/latest/managers/FileDataManager-class.html) - a data manager that stores data to a local file as zipped json.
+* [SQLiteDataManager](https://pub.dev/documentation/carp_mobile_sensing/latest/managers/SQLiteDataManager-class.html) - a data manager that stores data to a local SQLite database.
+* [carp_firebase_backend](https://pub.dartlang.org/packages/carp_firebase_backend) supporting upload of data both as raw JSON to the Firebase database as well as (zipped) files to the Firebase Storage endpoint.
+* [carp_backend](https://pub.dartlang.org/packages/carp_backend) supporting upload of data to the CARP backend.
 
 # Files
 

@@ -50,7 +50,7 @@ The code listing below shows a simple Dart example of how to add sampling to a F
 import 'package:carp_core/carp_core.dart';
 import 'package:carp_mobile_sensing/carp_mobile_sensing.dart';
 
-/// This is an example of how to set up a the most minimal study
+/// This is an example of how to set up a minimal study
 Future<void> example() async {
   // Create a study protocol
   SmartphoneStudyProtocol protocol = SmartphoneStudyProtocol(
@@ -59,22 +59,23 @@ Future<void> example() async {
   );
 
   // Define which devices are used for data collection.
-  // In this case, its only this smartphone
+  // In this case, it's only this smartphone
   var phone = Smartphone();
-  protocol.addMasterDevice(phone);
+  protocol.addPrimaryDevice(phone);
 
   // Automatically collect step count, ambient light, screen activity, and
-  // battery level. Sampling is delaying by 10 seconds.
-  protocol.addTriggeredTask(
-      DelayedTrigger(delay: Duration(seconds: 10)),
-      BackgroundTask(name: 'Sensor Task')
-        ..addMeasures([
-          Measure(type: SensorSamplingPackage.PEDOMETER),
-          Measure(type: SensorSamplingPackage.LIGHT),
-          Measure(type: DeviceSamplingPackage.SCREEN),
-          Measure(type: DeviceSamplingPackage.BATTERY),
-        ]),
-      phone);
+  // battery level. Sampling is delayed by 10 seconds.
+  protocol.addTaskControl(
+    DelayedTrigger(delay: const Duration(seconds: 10)),
+    BackgroundTask(measures: [
+      Measure(type: SensorSamplingPackage.STEP_COUNT),
+      Measure(type: SensorSamplingPackage.AMBIENT_LIGHT),
+      Measure(type: DeviceSamplingPackage.SCREEN_EVENT),
+      Measure(type: DeviceSamplingPackage.BATTERY_STATE),
+    ]),
+    phone,
+    Control.Start,
+  );
 
   // Create and configure a client manager for this phone, and
   // create a study based on the protocol.
@@ -89,11 +90,11 @@ Future<void> example() async {
   // Configure the controller.
   await controller?.configure();
 
-  // Start the study
+  // Start the data sampling
   controller?.start();
 
-  // Listening and print all data events from the study
-  controller?.data.forEach(print);
+  // Listening and printing all measurements collected
+  controller?.measurements.forEach(print);
 }
 ```
 

@@ -79,33 +79,32 @@ Type         | Android | iOS | Package | OT/EB | Description
 `batterystate` | + | + | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | EB |  Battery charging status and battery level.
 `screenevent` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | EB |  Screen event (on/off/unlock).
 `freememory` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | EB |  Free memory.
-`timezone` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | OT |  Timezone of the device.
+`timezone` | + | + | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | OT |  Timezone of the device.
 
 ### External Sampling Packages
 
 Type         | Android | iOS | Package | OT/EB | Description
 :------------|:-------:|:---:|:--------|:-----:|-------------
-`location` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | OT | Request the current location of the phone.
-`geolocation` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | EB | Listens to the stream of location changes from the phone's OS.
+`currentlocation` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | OT | Request the current location of the phone.
+`location` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | EB | Listens to the stream of location changes from the phone's OS.
 `activity ` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | EB | Activity as recognized by OS.
 `weather`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package ) | OT | Local weather and weather forecast of the current location of the phone
 `air_quality`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package) | OT | Air quality of the current location of the phone (from land-based stations)
 `geofence`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package) | EB | Tracking entry, dwell, and exit event in circular geofences
-`mobility`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package) | EB | Collects mobility features from the [`mobility_features`](https://pub.dev/packages/mobility_features) plugin.
+`mobility`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package) | EB | Track location and calculates mobility features based on the [`mobility_features`](https://pub.dev/packages/mobility_features) plugin.
 `bluetooth` | + | + | [`connectivity`](https://pub.dartlang.org/packages/carp_connectivity_package) | EB | Scanning nearby bluetooth devices.
 `wifi` | + | +* | [`connectivity`](https://pub.dartlang.org/packages/carp_connectivity_package) | EB | Collects SSID and BSSID from connected wifi networks.
-`connectivity` | + | + | [`connectivity`](https://pub.dartlang.org/packages/carp_connectivity_package) | OT | Connectivity status.
-`audio` | + | + | [`audio`](https://pub.dartlang.org/documentation/carp_audio_package/latest/)  | OT | Records audio from the device microphone.
-`noise` | + | + | [`audio`](https://pub.dartlang.org/documentation/carp_audio_package/latest/)  | EB | Detects ambient noise from the device microphone.
-`phone_log` | + | - | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | OT | Log of phone calls in/out.
-`telephony` | ~ | - | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | EB | Telephony events (in/out-going).
-`text_message_log` | + | - | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | OT | Log of text messages (sms) in/out.
-`text_message` | + | - | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | EB | Text message (sms) events when received.
-`calendar` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | OT | Collects all calendar events from all calendars on the phone.
+`connectivity` | + | + | [`connectivity`](https://pub.dartlang.org/packages/carp_connectivity_package) | EB | Connectivity status events.
+`audio` | + | + | [`media`](https://pub.dartlang.org/documentation/carp_media_package/latest/) | OT | Records audio from the device microphone.
+`noise` | + | + | [`media`](https://pub.dartlang.org/documentation/carp_media_package/latest/) | EB | Detects ambient noise from the device microphone.
+`phonelog` | + | - | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | OT | Log of phone calls in/out.
+`textmessagelog` | + | - | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | OT | Log of text messages (sms) in/out.
+`textmessage` | + | - | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | EB | Text message (sms) events when received.
+`calendar` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | OT | Collects all calendar events from the calendars on the phone.
 `health` | + | + | [`health`](https://pub.dev/packages/carp_health_package) | OT | Collects different types of health data from Apple Health or Google Fit available on the phone.
 `survey` | + | + | [`survey`](https://pub.dev/packages/carp_survey_package) | OT | Collects data from surveys (questionnaires) via the [Research Package](https://pub.dev/packages/research_package) including cognitive assessments from the [Cognition Package](https://pub.dev/packages/cognition_package).
 `apps` | + | - | [`apps`](https://pub.dartlang.org/packages/carp_apps_package) | OT | List of installed apps.
-`app_usage` | + | - | [`apps`](https://pub.dartlang.org/packages/carp_apps_package) | OT | List of app usage.
+`appusage` | + | - | [`apps`](https://pub.dartlang.org/packages/carp_apps_package) | OT | List of app usage.
 
 ```
 Notes:
@@ -116,9 +115,9 @@ Notes:
 
 Type         | Android | iOS | Package | Description
 -------------|:-------:|:---:|:--------|:------------
-`movisens`   | + | - | [`movisens`](https://pub.dev/packages/carp_movisens_package) | Activity and Heart Rate Monitoring using the [Movisens](https://www.movisens.com/en/) [Move4](https://www.movisens.com/en/products/activity-sensor/) and [EcgMove4](https://www.movisens.com/en/products/ecg-sensor/) devices.
-`esense` | + | + | [`esense`](https://pub.dev/packages/carp_esense_package) | Inertial measurement unit (IMU) sensor events and button press/release events from the [eSense](http://www.esense.io) device.
-`polar` | + | + | [`polar`](https://pub.dev/packages/carp_polar_package) | Inertial measurement (accelerometer, gyroscope, magnetometer) and heart rate (ECG, PPI, PPG, HR) data from the [Polar](http://www.polar.com) devices.
+`movisens`   | + | - | [`movisens`](https://pub.dev/packages/carp_movisens_package) | EB |Activity and Heart Rate Monitoring using the [Movisens](https://www.movisens.com/en/) [Move4](https://www.movisens.com/en/products/activity-sensor/) and [EcgMove4](https://www.movisens.com/en/products/ecg-sensor/) devices.
+`esense` | + | + | [`esense`](https://pub.dev/packages/carp_esense_package) | EB |Inertial measurement unit (IMU) sensor events and button press/release events from the [eSense](http://www.esense.io) device.
+`polar` | + | + | [`polar`](https://pub.dev/packages/carp_polar_package) | EB |Inertial measurement (accelerometer, gyroscope, magnetometer) and heart rate (ECG, PPI, PPG, HR) data from the [Polar](http://www.polar.com) devices.
 
 
 ```

@@ -121,7 +121,6 @@ Type         | Android | iOS | Package | Description
 
 
 ```
- + : implemented and tested
+ + : available in OS
  - : unavailable in OS
- ~ : not implemented yet
 ```

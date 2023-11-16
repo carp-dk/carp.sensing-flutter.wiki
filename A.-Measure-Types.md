@@ -115,7 +115,7 @@ Notes:
 
 Type         | Android | iOS | Package | OT/EB |Description
 -------------|:-------:|:---:|:--------|:-----:|:------------
-`health` | + | + | [`health`](https://pub.dev/packages/carp_health_package) | OT | Collects different types of health data from Apple Health or Google Fit available on the phone.
+`health` | + | + | [`health`](https://pub.dev/packages/carp_health_package) | OT | Collects different types of health data from Apple Health or Google Fit that may come from wearable devices.
 `movisens`   | + | - | [`movisens`](https://pub.dev/packages/carp_movisens_package) | EB |Activity and Heart Rate Monitoring using the [Movisens](https://www.movisens.com/en/) [Move4](https://www.movisens.com/en/products/activity-sensor/) and [EcgMove4](https://www.movisens.com/en/products/ecg-sensor/) devices.
 `esense` | + | + | [`esense`](https://pub.dev/packages/carp_esense_package) | EB |Inertial measurement unit (IMU) sensor events and button press/release events from the [eSense](http://www.esense.io) device.
 `polar` | + | + | [`polar`](https://pub.dev/packages/carp_polar_package) | EB |Inertial measurement (accelerometer, gyroscope, magnetometer) and heart rate (ECG, PPI, PPG, HR) data from the [Polar](http://www.polar.com) devices.

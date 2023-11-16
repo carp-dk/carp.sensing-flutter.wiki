@@ -16,9 +16,44 @@ The `type` is specified in the tables below.
 
 ## Event-based vs. One-Time Measures
 
-Most measures are event-based (EB), i.e., once triggered they continuously sample data from its sensor. For example, collecting a step count event every time a step is detected on the phone. 
-However, some measures are one-time (OT), i.e. sampling one piece of data when triggered. For example, collecting location data.
+Most measures are **event-based** (EB), i.e., once triggered they continuously sample data from its sensor. For example, collecting a step count event every time a step is detected on the phone. 
+However, some measures are **one-time** (OT), i.e. sampling one piece of data when triggered. For example, collecting location data.
 It is important to know what type (EB vs. OT) a measure is since an event-based measure can be started and run until stopped, whereas a one-time measure may need to be sampled periodically (using appropriate triggers, like the [`PeriodicTrigger`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/PeriodicTrigger-class.html)).  
+The difference when specifying the study protocol is illustrated below.
+The first task added to the protocol contains a one-time measure (device info) which is triggered only once.
+The second task contains a set of event-based measures that are triggered to start immediately.
+The third task collects location (one-time measure) periodically every 5 minutes. 
+
+```dart
+  // Collect device info only once, when this study is deployed.
+  protocol.addTaskControl(
+    OneTimeTrigger(),
+    BackgroundTask(
+        measures: [Measure(type: DeviceSamplingPackage.DEVICE_INFORMATION)]),
+    phone,
+  );
+
+  // Immediately start collecting step count, ambient light, screen activity, and
+  // battery level events. Alle event-based measures.
+  protocol.addTaskControl(
+    ImmediateTrigger(),
+    BackgroundTask(measures: [
+      Measure(type: SensorSamplingPackage.STEP_COUNT),
+      Measure(type: SensorSamplingPackage.AMBIENT_LIGHT),
+      Measure(type: DeviceSamplingPackage.SCREEN_EVENT),
+      Measure(type: DeviceSamplingPackage.BATTERY_STATE),
+    ]),
+    phone,
+  );
+
+  // Add a background task that collects location regularly
+  protocol.addTaskControl(
+    PeriodicTrigger(period: Duration(minutes: 5)),
+    BackgroundTask(measures: [
+      (Measure(type: ContextSamplingPackage.CURRENT_LOCATION)),
+    ]),
+    locationService);
+```
 
 Each [`SamplingPackage`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage-class.html) provides a list of what types of measures it supports using the [`dataTypes`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage/dataTypes.html) property.
 Each sampling package also comes with a [default sampling schema](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage/samplingSchema.html) for each of its measure types (if needed). 

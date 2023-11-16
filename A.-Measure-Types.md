@@ -120,10 +120,5 @@ Type         | Android | iOS | Package | OT/EB |Description
 `esense` | + | + | [`esense`](https://pub.dev/packages/carp_esense_package) | EB |Inertial measurement unit (IMU) sensor events and button press/release events from the [eSense](http://www.esense.io) device.
 `polar` | + | + | [`polar`](https://pub.dev/packages/carp_polar_package) | EB |Inertial measurement (accelerometer, gyroscope, magnetometer) and heart rate (ECG, PPI, PPG, HR) data from the [Polar](http://www.polar.com) devices.
 
-Note that each of these device measures has sub-types, such as `dk.cachet.carp.movisens.ecg`.
+Note that each of these device measures has sub-types, such as `dk.cachet.carp.movisens.hr` for heart rate (HR) measures from the Movisens device.
 
-
-```
- + : available in OS
- - : unavailable in OS
-```

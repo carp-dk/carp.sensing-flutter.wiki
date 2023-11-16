@@ -69,18 +69,16 @@ CAMS comes with a large set of predefined measure types, each available in diffe
 
 Type         | Android | iOS | Package | OT/EB | Description
 :------------|:-------:|:---:|:--------|:-----:|-------------
-`accelerometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | Collects accelerometer data.
-`gyroscope` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects gyroscope data.
-`magnetometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects magnetometer data.
-`periodic_ accelerometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects accelerometer data periodically.
-`periodic_ gyroscope` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | Collects gyroscope data periodically.
-`periodic_ magnetometer ` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | Collects magnetometer data periodically.
-`pedometer` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects step count events since last system reboot from the device on-board sensor.
-`light` | + | - | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | Collects ambient light from the phone's front light sensor.
-`device` | + | + | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | OT |  Basic device information.
-`battery` | + | + | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | EB |  Battery charging status and battery level.
-`screen` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | EB |  Screen event (on/off/unlock).
-`memory` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | EB |  Free memory.
+`acceleration` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | Collects accelerometer events.
+`rotation` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects gyroscope events.
+`magneticfield` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects magnetometer events.
+`accelerationfeatures` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects accelerometer events over a specific sampling period and calculates several higher-order features.
+`stepcount` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects step count events since last system reboot from the device on-board sensor.
+`ambientlight` | + | - | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | Collects ambient light from the phone's front light sensor.
+`deviceinformation ` | + | + | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | OT |  Basic device information.
+`batterystate` | + | + | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | EB |  Battery charging status and battery level.
+`screenevent` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | EB |  Screen event (on/off/unlock).
+`freememory` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | EB |  Free memory.
 `timezone` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | OT |  Timezone of the device.
 
 ### External Sampling Packages

@@ -101,7 +101,6 @@ Type         | Android | iOS | Package | OT/EB | Description
 `textmessagelog` | + | - | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | OT | Log of text messages (sms) in/out.
 `textmessage` | + | - | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | EB | Text message (sms) events when received.
 `calendar` | + | + | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | OT | Collects all calendar events from the calendars on the phone.
-`health` | + | + | [`health`](https://pub.dev/packages/carp_health_package) | OT | Collects different types of health data from Apple Health or Google Fit available on the phone.
 `survey` | + | + | [`survey`](https://pub.dev/packages/carp_survey_package) | OT | Collects data from surveys (questionnaires) via the [Research Package](https://pub.dev/packages/research_package) including cognitive assessments from the [Cognition Package](https://pub.dev/packages/cognition_package).
 `apps` | + | - | [`apps`](https://pub.dartlang.org/packages/carp_apps_package) | OT | List of installed apps.
 `appusage` | + | - | [`apps`](https://pub.dartlang.org/packages/carp_apps_package) | OT | List of app usage.
@@ -113,11 +112,15 @@ Notes:
 
 ### Wearable Device Sampling Packages
 
+
 Type         | Android | iOS | Package | OT/EB |Description
 -------------|:-------:|:---:|:--------|:-----:|:------------
+`health` | + | + | [`health`](https://pub.dev/packages/carp_health_package) | OT | Collects different types of health data from Apple Health or Google Fit available on the phone.
 `movisens`   | + | - | [`movisens`](https://pub.dev/packages/carp_movisens_package) | EB |Activity and Heart Rate Monitoring using the [Movisens](https://www.movisens.com/en/) [Move4](https://www.movisens.com/en/products/activity-sensor/) and [EcgMove4](https://www.movisens.com/en/products/ecg-sensor/) devices.
 `esense` | + | + | [`esense`](https://pub.dev/packages/carp_esense_package) | EB |Inertial measurement unit (IMU) sensor events and button press/release events from the [eSense](http://www.esense.io) device.
 `polar` | + | + | [`polar`](https://pub.dev/packages/carp_polar_package) | EB |Inertial measurement (accelerometer, gyroscope, magnetometer) and heart rate (ECG, PPI, PPG, HR) data from the [Polar](http://www.polar.com) devices.
+
+Note that each of these device measures has sub-types, such as `dk.cachet.carp.movisens.ecg`.
 
 
 ```

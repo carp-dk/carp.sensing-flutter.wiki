@@ -63,7 +63,7 @@ Each sampling package also comes with a [default sampling schema](https://pub.de
 
 ## Available Measure Types
 
-CAMS comes with a large set of predefined measure types, each available in different sampling packages. Some measures are part of CAMS, others are available as part of separate sampling packages, and some are part of device-specific sampling packages.
+CAMS comes with a large set of predefined measure types, each available in different sampling packages. Some measures are [part of CAMS](#built-in-sampling-packages), others are available in [separate sampling packages](#external-sampling-packages), and some are part of [device-specific sampling packages](#wearable-device-sampling-packages).
 
 ### Built-in Sampling Packages
 

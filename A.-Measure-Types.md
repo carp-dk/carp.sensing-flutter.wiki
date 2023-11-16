@@ -18,10 +18,11 @@ The `type` is specified in the tables below.
 
 Most measures are **event-based** (EB), i.e., once triggered they continuously sample data from its sensor. For example, collecting a step count event every time a step is detected on the phone. 
 However, some measures are **one-time** (OT), i.e. sampling one piece of data when triggered. For example, collecting location data.
-It is important to know what type (EB vs. OT) a measure is since an event-based measure can be started and run until stopped, whereas a one-time measure may need to be sampled periodically (using appropriate triggers, like the [`PeriodicTrigger`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/PeriodicTrigger-class.html)).  
+
+It is important to know the type (EB vs. OT) of a measure since an event-based measure can be started and run until stopped, whereas a one-time measure needs to be triggered in order to sample data. This can, for example, be done periodically using appropriate triggers, like the [`PeriodicTrigger`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/PeriodicTrigger-class.html).  
 The difference when specifying the study protocol is illustrated below.
 The first task added to the protocol contains a one-time measure (device info) which is triggered only once.
-The second task contains a set of event-based measures that are triggered to start immediately.
+The second task contains a set of event-based measures that are triggered to start immediately and keep sampling data based on events.
 The third task collects location (one-time measure) periodically every 5 minutes. 
 
 ```dart

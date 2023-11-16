@@ -60,7 +60,12 @@ The third task collects location (one-time measure) periodically every 5 minutes
 Each [`SamplingPackage`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage-class.html) provides a list of what types of measures it supports using the [`dataTypes`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage/dataTypes.html) property.
 Each sampling package also comes with a [default sampling schema](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage/samplingSchemes.html) for each of its measure types (if needed). 
 
-## Built-in Sampling Packages
+
+## Available Measure Types
+
+CAMS comes with a large set of predefined measure types, each available in different sampling packages. Some measures are part of CAMS, others are available as part of separate sampling packages, and some are part of device-specific sampling packages.
+
+### Built-in Sampling Packages
 
 Type         | Android | iOS | Package | OT/EB | Description
 :------------|:-------:|:---:|:--------|:-----:|-------------
@@ -78,7 +83,7 @@ Type         | Android | iOS | Package | OT/EB | Description
 `memory` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | EB |  Free memory.
 `timezone` | + | - | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | OT |  Timezone of the device.
 
-## External Sampling Packages
+### External Sampling Packages
 
 Type         | Android | iOS | Package | OT/EB | Description
 :------------|:-------:|:---:|:--------|:-----:|-------------
@@ -109,7 +114,7 @@ Notes:
  * : not available on iOS >= 13
 ```
 
-## Wearable Device Sampling Packages
+### Wearable Device Sampling Packages
 
 Type         | Android | iOS | Package | Description
 -------------|:-------:|:---:|:--------|:------------

@@ -2,7 +2,7 @@ CAMS collects data according to the [data](https://github.com/cph-cachet/carp.co
 
 # Measurement, Data, and DataType
 
-All data in CAMS are collected as a [`Measurement`](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement-class.html) with [data](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement/data.html) of a specific [type](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement/dataType.html) at at specific time. In JSON, a measurement of ambient light will look like:
+All data in CAMS are collected as a [`Measurement`](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement-class.html) with [data](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement/data.html) of a specific [type](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement/dataType.html) at specific time or period. In JSON, a measurement of ambient light will look like:
 
 ```json
  {
@@ -16,61 +16,24 @@ All data in CAMS are collected as a [`Measurement`](https://pub.dev/documentatio
    "maxLux": 22
  }
 ````
- 
 
-containing timing
+In this example, ambient light (type `dk.cachet.carp.ambientlight`) is collected between `1700082626178562` and `1700082636184268`.
 
-Note that all timestamps in CAMS is in UTC (zulu) time following this format: `2019-01-21T19:59:40.437443Z`
+## Timestamps
 
-## DataPoint
+In CARP in general, we recommend using **microseconds** (over milliseconds) since epoch. This provides a greater precision, especially in high-frequency sampling. 
 
-In general, a CARP [`DataPoint`](https://pub.dev/documentation/carp_core/latest/carp_core_data/DataPoint-class.html) consists of two parts; a `header` and a `body`. For example, a `dk.cachet.carp.location` json data object would look like:
+Sensor timestamps (start and end time) are provided by the sensor, if available. Depending on the unit of the sensor timestamp, this timestamp may be translated to microseconds by the phone before being stored in a measurement. If the sensor does not provide a timestamp, then the phone is used for timestamping by using the [Measurement.fromData](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement/Measurement.fromData.html) method.
 
-````json
-{
- "carp_header":{
-  "study_id":"18aa6750-f494-11eb-a614-d9cf1100a924",
-  "device_role_name":"masterphone",
-  "trigger_id":"2",
-  "user_id":"41b93331-c13c-4bae-801f-d1667fc5dcca",
-  "start_time":"2021-08-03T19:51:42.002620Z",
-  "data_format":{
-   "namespace":"dk.cachet.carp",
-   "name":"location"
-  }
- },
- "carp_body":{
-  "id":"39626920-f494-11eb-a614-d9cf1100a924",
-  "time":"2021-08-03T19:51:43.999Z",
-  "latitude":55.7943675,
-  "longitude":12.4462652,
-  "altitude":81.73887167361109,
-  "accuracy":13.515999794006348,
-  "speed":0.00003816556272795424,
-  "speed_accuracy":0.44027945399284363,
-  "heading":254.6099395751953
- }
-}
-````
+## Data Formats
 
-## DataPoint Header
+All data are of the type [`Data`](https://pub.dev/documentation/carp_core/latest/carp_core_common/Data-class.html).
 
-The [`DataPointHeader`](https://pub.dev/documentation/carp_core/latest/carp_core_data/DataPointHeader-class.html) contains meta-information for each data point. This includes:
+# Available CAMS Data Types
 
-* `study_id` - the id of the study, typically the study deployment id.
-* `device_role_name` - the role name of the master device which collected this data point.
-* `trigger_id` - the id of the trigger in the study protocol that triggered the sampling of this data point.
-* `user_id` - the user id that this data point belongs to (note that this might be different from who uploaded the data)
-* `start_time` - the (start) timestamp of this data point.
-* `end_time` - the end timestamp, if this data point covers a time period.
-* `data_format` - the format of this data point - e.g. `dk.cachet.carp.location`.
+Below is a list of avsv
 
-## DataPoint Body Formats
-
-All data point body format are of the type [`Datum`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/Datum-class.html).
-Each datum always have a unique UUID (`id`) and a timestamp (`timestamp`) in UTC time format.
-
-### `carp.accelerometer`
+## `dk.cachet.carp.acceleration`
 
 Accelerometer data are reported as a [`MultiDatum`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/MultiDatum-class.html) and hence returns a list of [`AccelerometerDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/AccelerometerDatum-class.html). 
 

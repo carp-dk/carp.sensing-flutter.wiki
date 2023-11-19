@@ -1,4 +1,24 @@
-This page describes the CARP data format for the data being sampled, i.e. the `dk.cachet.carp` namespace and how it looks in JSON.
+CAMS collects data according to the [data](https://github.com/cph-cachet/carp.core-kotlin/blob/develop/docs/carp-data.md) sub-system of the CARP Core domain model. This page describes the data being sampled by CAMS using the CARP namespace. i.e. the `dk.cachet.carp` namespace and how it looks in JSON.
+
+# Measurement, Data, and DataType
+
+All data in CAMS are collected as a [`Measurement`](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement-class.html) with [data](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement/data.html) of a specific [type](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement/dataType.html) at at specific time. In JSON, a measurement of ambient light will look like:
+
+```json
+ {
+  "sensorStartTime": 1700082626178562,
+  "sensorEndTime": 1700082636184268,
+  "data": {
+   "__type": "dk.cachet.carp.ambientlight",
+   "meanLux": 20.76923076923077,
+   "stdLux": 0.6965680875490359,
+   "minLux": 20,
+   "maxLux": 22
+ }
+````
+ 
+
+containing timing
 
 Note that all timestamps in CAMS is in UTC (zulu) time following this format: `2019-01-21T19:59:40.437443Z`
 

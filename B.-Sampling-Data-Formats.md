@@ -2,7 +2,9 @@ CAMS collects data according to the [data](https://github.com/cph-cachet/carp.co
 
 # Measurement, Data, and DataType
 
-All data in CAMS are collected as a [`Measurement`](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement-class.html) with [data](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement/data.html) of a specific [type](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement/dataType.html) at specific time or period. In JSON, a measurement of ambient light will look like:
+All data in CAMS are collected as a [`Measurement`](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement-class.html) with [data](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement/data.html) of a specific [type](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement/dataType.html) at specific time or period. 
+
+In JSON, a measurement of ambient light will look like:
 
 ```json
  {

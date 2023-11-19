@@ -69,10 +69,11 @@ CAMS comes with a large set of predefined measure types, each available in diffe
 
 Type         | Android | iOS | Package | OT/EB | Description
 :------------|:-------:|:---:|:--------|:-----:|-------------
-`acceleration` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | Collects accelerometer events.
-`rotation` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects gyroscope events.
-`magneticfield` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects magnetometer events.
-`accelerationfeatures` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects accelerometer events over a specific sampling period and calculates several higher-order features.
+`acceleration` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | Rate of change in velocity in x, y, z - including gravity.
+`nongravitationalacceleration` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | Rate of change in velocity in x, y, z, - excluding gravity,.
+`accelerationfeatures` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects acceleration events over a specific sampling period and calculates higher-order features.
+`rotation` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Rotation of the device in x, y, z (typically measured by a gyroscope).
+`magneticfield` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Magnetic field around the device in x,y,z (typically measured by a magnetometer).
 `stepcount` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects step count events since last system reboot from the device on-board sensor.
 `ambientlight` | + | - | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | Collects ambient light from the phone's front light sensor.
 `deviceinformation ` | + | + | [`device`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/device/device-library.html) | OT |  Basic device information.

@@ -69,9 +69,9 @@ All types are of the format `dk.cachet.carp.<type>`, where `type` is listed belo
 
 ### Built-in Sampling Packages
 
-Type         | Android | iOS | Package | OT/EB | Description
-:------------|:-------:|:---:|:--------|:-----:|-------------
-`acceleration` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | Rate of change in velocity in x, y, z - including gravity.
+Type         | Android | iOS | Package | OT/EB | Data | Description
+:------------|:-------:|:---:|:--------|:-----:|------|------------
+`acceleration` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | [Acceleration](https://pub.dev/documentation/carp_core/latest/carp_core_common/Acceleration-class.html) | Rate of change in velocity in x, y, z - including gravity.
 `nongravitationalacceleration` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | Rate of change in velocity in x, y, z, - excluding gravity,.
 `accelerationfeatures` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects acceleration events over a specific sampling period and calculates higher-order features.
 `rotation` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Rotation of the device in x, y, z (typically measured by a gyroscope).

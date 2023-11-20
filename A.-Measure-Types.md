@@ -1,5 +1,3 @@
-> Updated to API level 1.x
-
 This page contains an overview of the measure types available in sampling packages; both packages that are are built-in to the [carp_mobile_sensing](https://pub.dev/packages/carp_mobile_sensing) framework, as well as the external ones. 
 This list is constantly evolving as we release more and more support.
 

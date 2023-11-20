@@ -65,15 +65,22 @@ Each sampling package also comes with a [default sampling schema](https://pub.de
 
 CAMS comes with a large set of predefined measure types, each available in different sampling packages. Some measures are [part of CAMS](#built-in-sampling-packages), others are available in [separate sampling packages](#external-sampling-packages), and some are part of [device-specific sampling packages](#wearable-device-sampling-packages).
 
-All types are of the format `dk.cachet.carp.<type>`, where `type` is listed below.
+The tables below describe:
+
+* Measure type - all types are of the format `dk.cachet.carp.<type>`, where `type` is listed below
+* Whether this measure is available on Android and/or iOS
+* What sampling package this measure is located
+* Type of measure - event-based or one-time
+* What type of [`Date`](https://pub.dev/documentation/carp_core/latest/carp_core_common/Data-class.html) is collected
+* A description
 
 ### Built-in Sampling Packages
 
 Type         | Android | iOS | Package | OT/EB | Data | Description
 :------------|:-------:|:---:|:--------|:-----:|------|------------
 `acceleration` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | [Acceleration](https://pub.dev/documentation/carp_core/latest/carp_core_common/Acceleration-class.html) | Rate of change in velocity in x, y, z - including gravity.
-`nongravitational acceleration` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | Rate of change in velocity in x, y, z, - excluding gravity,.
-`acceleration features` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects acceleration events over a specific sampling period and calculates higher-order features.
+`nongravitational acceleration` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | [Acceleration](https://pub.dev/documentation/carp_core/latest/carp_core_common/Acceleration-class.html) | Rate of change in velocity in x, y, z, - excluding gravity,.
+`acceleration features` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | [AccelerationFeatures](https://pub.dev/documentation/carp_mobile_sensing/latest/sensors/AccelerationFeatures-class.html) | Collects acceleration events over a specific sampling period and calculates higher-order features.
 `rotation` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Rotation of the device in x, y, z (typically measured by a gyroscope).
 `magneticfield` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Magnetic field around the device in x,y,z (typically measured by a magnetometer).
 `stepcount` | + | + | [`sensors`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB |  Collects step count events since last system reboot from the device on-board sensor.

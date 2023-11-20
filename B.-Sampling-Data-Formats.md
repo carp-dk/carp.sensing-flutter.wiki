@@ -1,43 +1,14 @@
-CAMS collects data according to the [data](https://github.com/cph-cachet/carp.core-kotlin/blob/develop/docs/carp-data.md) sub-system of the CARP Core domain model. This page describes the data being sampled by CAMS using the CARP namespace. i.e. the `dk.cachet.carp` namespace and how it looks in JSON.
+This page contains a list of available CAMS data types and their JSON format.
 
-# Measurement, Data, and DataType
+All types are of the format `dk.cachet.carp.<type>`, where `type` is listed below.
 
-All data in CAMS are collected as a [`Measurement`](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement-class.html) with [data](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement/data.html) of a specific [type](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement/dataType.html) at specific time or period. 
 
-In JSON, a measurement of ambient light will look like:
+Type         | Class  | Description
+:------------|:-------|-------------
+`acceleration` | [Acceleration](https://pub.dev/documentation/carp_core/latest/carp_core_common/Acceleration-class.html) | 
 
-```json
- {
-  "sensorStartTime": 1700082626178562,
-  "sensorEndTime": 1700082636184268,
-  "data": {
-   "__type": "dk.cachet.carp.ambientlight",
-   "meanLux": 20.76923076923077,
-   "stdLux": 0.6965680875490359,
-   "minLux": 20,
-   "maxLux": 22
- }
-````
-
-In this example, ambient light (type `dk.cachet.carp.ambientlight`) is collected between `1700082626178562` and `1700082636184268`.
-
-## Timestamps
-
-In CARP in general, we recommend using **microseconds** (over milliseconds) since epoch. This provides a greater precision, especially in high-frequency sampling. 
-
-Sensor timestamps (start and end time) are provided by the sensor, if available. Depending on the unit of the sensor timestamp, this timestamp may be translated to microseconds by the phone before being stored in a measurement. If the sensor does not provide a timestamp, then the phone is used for timestamping by using the [Measurement.fromData](https://pub.dev/documentation/carp_core/latest/carp_core_data/Measurement/Measurement.fromData.html) method.
-
-## Data Formats
-
-All data are of the type [`Data`](https://pub.dev/documentation/carp_core/latest/carp_core_common/Data-class.html).
-
-# Available CAMS Data Types
-
-Below is a list of avsv
 
 ## `dk.cachet.carp.acceleration`
-
-Accelerometer data are reported as a [`MultiDatum`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/MultiDatum-class.html) and hence returns a list of [`AccelerometerDatum`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/AccelerometerDatum-class.html). 
 
 ````json
 "body":{  

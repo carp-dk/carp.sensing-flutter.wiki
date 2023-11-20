@@ -65,6 +65,9 @@ Each sampling package also comes with a [default sampling schema](https://pub.de
 
 CAMS comes with a large set of predefined measure types, each available in different sampling packages. Some measures are [part of CAMS](#built-in-sampling-packages), others are available in [separate sampling packages](#external-sampling-packages), and some are part of [device-specific sampling packages](#wearable-device-sampling-packages).
 
+
+All types are of the format `dk.cachet.carp.<type>`, where `type` is listed below.
+
 ### Built-in Sampling Packages
 
 Type         | Android | iOS | Package | OT/EB | Description

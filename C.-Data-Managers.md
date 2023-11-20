@@ -1,5 +1,3 @@
-> Updated to API level 1.x
-
 The CAMS Framework contains the following data managers:
 
 * [ConsoleDataManager](https://pub.dev/documentation/carp_mobile_sensing/latest/data_managers/ConsoleDataManager-class.html) - prints data to the Dart console.

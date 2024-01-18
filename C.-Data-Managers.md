@@ -58,9 +58,11 @@ It supports uploading of data both as files in [Storage](https://firebase.google
 
 # CARP
 
-The [`carp_backend`](https://pub.dev/packages/carp_backend) package is a separate Flutter package supporting the [CARP backend](https://carp.cachet.dk). It supports:
- * download of a study configuration from CARP
- * upload of data from CAMS to CARP
- * upload of custom study configurations to CARP
+The [`carp_backend`](https://pub.dev/packages/carp_backend) package is a separate Flutter package supporting the [CARP Web Service](https://carp.cachet.dk/caws/) backend. It supports:
 
-Full documentation is provided as part of the plugin.
+ * user authentication and setting up a connection to CAWS.
+ * download of a study deployment configuration from CAWS
+ * streaming of sensing data from CAMS to CAWS
+ * upload/download of data like files and JSON documents from/to CAWS
+
+Full documentation is provided as part of the plugin, and an example of how this is used is part of the [CAMS Demo App](https://github.com/cph-cachet/carp.sensing-flutter/tree/main/apps/carp_mobile_sensing_app).

@@ -4,7 +4,7 @@ The CAMS Framework contains the following data managers:
 * [FileDataManager](https://pub.dev/documentation/carp_mobile_sensing/latest/data_managers/FileDataManager-class.html) - a data manager that stores data to a local file as zipped JSON.
 * [SQLiteDataManager](https://pub.dev/documentation/carp_mobile_sensing/latest/data_managers/SQLiteDataManager-class.html) - a data manager that stores data to a local SQLite database.
 * [carp_firebase_backend](https://pub.dartlang.org/packages/carp_firebase_backend) supporting upload of data both as raw JSON to the Firebase database as well as (zipped) files to the Firebase Storage endpoint.
-* [carp_backend](https://pub.dartlang.org/packages/carp_backend) supporting data upload to the CARP backend.
+* [carp_backend](https://pub.dartlang.org/packages/carp_backend) supporting data streaming to the CARP Web Service (CAWS) backend.
 
 
 # Files
@@ -56,9 +56,9 @@ It supports uploading of data both as files in [Storage](https://firebase.google
 
 > **NOTE -** The Firebase data manager has not (yet) been updated to API level 1.x.
 
-# CARP
+# CARP Web Services
 
-The [`carp_backend`](https://pub.dev/packages/carp_backend) package is a separate Flutter package supporting the [CARP Web Service](https://carp.cachet.dk/caws/) backend. It supports:
+The [`carp_backend`](https://pub.dev/packages/carp_backend) package is a separate Flutter package supporting the [CARP Web Service (CAWS)](https://carp.cachet.dk/caws/) backend. It supports:
 
  * user authentication and setting up a connection to CAWS.
  * download of a study deployment configuration from CAWS

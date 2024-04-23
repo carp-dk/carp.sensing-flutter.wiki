@@ -63,14 +63,14 @@ Each sampling package also comes with a [default sampling schema](https://pub.de
 
 CAMS comes with a large set of predefined measure types, each available in different sampling packages. Some measures are [part of CAMS](#built-in-sampling-packages), others are available in [separate sampling packages](#external-sampling-packages), and some are part of [device-specific sampling packages](#wearable-device-sampling-packages).
 
-The tables below describe:
+The tables below describe for each measure:
 
-* Measure type - all types are of the format `dk.cachet.carp.<type>`, where `type` is listed below
-* Whether this measure is available on Android and/or iOS
-* What sampling package this measure is located
-* Type of measure - event-based or one-time
-* What type of [`Date`](https://pub.dev/documentation/carp_core/latest/carp_core_common/Data-class.html) is collected
-* A description
+* **Type Name** - all type names are of the format `dk.cachet.carp.<type>`, where `type` is listed below
+* **Availability** on Android and/or iOS
+* The **sampling package** containing the measure 
+* Type of measure - **event-based** or **one-time**
+* The [`Data`](https://pub.dev/documentation/carp_core/latest/carp_core_common/Data-class.html) type collected from this measure
+* A **description**
 
 ### Built-in Sampling Packages
 

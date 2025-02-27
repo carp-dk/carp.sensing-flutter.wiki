@@ -46,13 +46,15 @@ The third task collects location (one-time measure) periodically every 5 minutes
     phone,
   );
 
-  // Add a background task that collects location regularly
+  // Add a background task that continuously collects location and mobility
+  // patterns. Delays sampling by 5 minutes.
   protocol.addTaskControl(
-    PeriodicTrigger(period: Duration(minutes: 5)),
-    BackgroundTask(measures: [
-      (Measure(type: ContextSamplingPackage.CURRENT_LOCATION)),
-    ]),
-    locationService);
+      DelayedTrigger(delay: Duration(minutes: 5)),
+      BackgroundTask(measures: [
+        Measure(type: ContextSamplingPackage.LOCATION),
+        Measure(type: ContextSamplingPackage.MOBILITY)
+      ]),
+      locationService);
 ```
 
 Each [`SamplingPackage`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage-class.html) provides a list of what types of measures it supports using the [`dataTypes`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage/dataTypes.html) property.
@@ -93,7 +95,6 @@ Type         | Android | iOS | Package | OT/EB | Data | Description
 
 Type         | Android | iOS | Package | OT/EB | Description
 :------------|:-------:|:---:|:--------|:-----:|-------------
-`currentlocation` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | OT | Request the current location of the phone.
 `location` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | EB | Listens to the stream of location changes from the phone's OS.
 `activity ` | + | + | [`context`](https://pub.dartlang.org/packages/carp_context_package) | EB | Activity as recognized by OS.
 `weather`     |    +     | +     |    [`context`](https://pub.dartlang.org/packages/carp_context_package ) | OT | Local weather and weather forecast of the current location of the phone
@@ -129,5 +130,6 @@ Type         | Android | iOS | Package | OT/EB |Description
 `polar` | + | + | [`polar`](https://pub.dev/packages/carp_polar_package) | EB | Inertial measurement (accelerometer, gyroscope, magnetometer) and heart rate (ECG, PPI, PPG, HR) data from the [Polar](http://www.polar.com) devices.
 `movesense` | + | + | [`movesense`](https://pub.dev/packages/carp_movesense_package) | EB | State (tap), heart rate (HR), ECG, and Inertial Movement Unit (IMU - accelerometer, gyroscope, magnetometer) data from the [Movesense](http://www.movesense.com) devices.
 
-Note that each of these device measures has sub-types, such as `dk.cachet.carp.movisens.hr` for heart rate (HR) measures from the Movisens device.
+> [!NOTE]  
+> Each of these device measures has sub-types, such as `dk.cachet.carp.movisens.hr` for heart rate (HR) measures from the Movisens device.
 

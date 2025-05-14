@@ -67,7 +67,7 @@ The [`carp_backend`](https://pub.dev/packages/carp_backend) package is a separat
 
 Full documentation is provided as part of the plugin, and an example of how this is used is part of the [CAMS Demo App](https://github.com/cph-cachet/carp.sensing-flutter/tree/main/apps/carp_mobile_sensing_app).
 
-The CAWS data endpoint can be added to a CAMS study protocol and be further configured, like this:
+The CAWS data endpoint can be added to a CAMS study protocol and further configured as a [CarpDataEndpoint](https://pub.dev/documentation/carp_backend/latest/carp_backend/CarpDataEndPoint-class.html), like this:
 
 ```dart
     // Add CAWS as the data endpoint using a stream (default)

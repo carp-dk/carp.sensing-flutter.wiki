@@ -66,3 +66,19 @@ The [`carp_backend`](https://pub.dev/packages/carp_backend) package is a separat
  * upload/download of data like files and JSON documents from/to CAWS
 
 Full documentation is provided as part of the plugin, and an example of how this is used is part of the [CAMS Demo App](https://github.com/cph-cachet/carp.sensing-flutter/tree/main/apps/carp_mobile_sensing_app).
+
+The CAWS data endpoint can be added to a CAMS study protocol and be further configured, like this:
+
+```dart
+    // Add CAWS as the data endpoint using a stream (default)
+    protocol.dataEndPoint = CarpDataEndPoint(
+      uploadMethod: CarpUploadMethod.stream,
+      name: 'CARP Web Service (CAWS)',
+      // Upload data every 10 min
+      uploadInterval: 10,
+      // Keep data on the phone even though it is uploaded
+      deleteWhenUploaded: false,
+    );
+```
+
+ 

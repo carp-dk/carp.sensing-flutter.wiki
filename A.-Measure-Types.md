@@ -14,13 +14,13 @@ The `type` is specified in the tables below.
 
 ## Event-based vs. One-Time Measures
 
-Most measures are **event-based** (EB), i.e., once triggered they continuously sample data from its sensor. For example, collecting a step count event every time a step is detected on the phone. 
-However, some measures are **one-time** (OT), i.e. sampling one piece of data when triggered. For example, collecting location data.
+Most measures are **event-based** (EB), i.e., once triggered, they continuously sample data from their sensor. For example, collecting a step count event every time a step is detected on the phone. 
+However, some measures are **one-time** (OT), i.e., sampling one piece of data when triggered. For example, collecting weather data from the Open Weather API.
 
-It is important to know the type (EB vs. OT) of a measure since an event-based measure can be started and run until stopped, whereas a one-time measure needs to be triggered in order to sample data. This can, for example, be done periodically using appropriate triggers, like the [`PeriodicTrigger`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/PeriodicTrigger-class.html).  
+It is important to know the type (EB vs. OT) of a measure since an event-based measure can be started and run until stopped, whereas a one-time measure needs to be triggered to sample data. This can, for example, be done periodically using appropriate triggers, like the [`PeriodicTrigger`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/PeriodicTrigger-class.html).  
 
 The difference when specifying the study protocol is illustrated below.
-The first task added to the protocol contains a one-time measure (device info) which is triggered only once.
+The first task added to the protocol contains a one-time measure (device info), which is triggered only once.
 The second task contains a set of event-based measures that are triggered to start immediately and keep sampling data based on events.
 The third task collects location (one-time measure) periodically every 5 minutes. 
 
@@ -34,7 +34,7 @@ The third task collects location (one-time measure) periodically every 5 minutes
   );
 
   // Immediately start collecting step count, ambient light, screen activity, and
-  // battery level events. Alle event-based measures.
+  // battery level events. All event-based measures.
   protocol.addTaskControl(
     ImmediateTrigger(),
     BackgroundTask(measures: [
@@ -46,15 +46,12 @@ The third task collects location (one-time measure) periodically every 5 minutes
     phone,
   );
 
-  // Add a background task that continuously collects location and mobility
-  // patterns. Delays sampling by 5 minutes.
+  // Add a background task that collects weather every 30 minutes.
   protocol.addTaskControl(
-      DelayedTrigger(delay: Duration(minutes: 5)),
-      BackgroundTask(measures: [
-        Measure(type: ContextSamplingPackage.LOCATION),
-        Measure(type: ContextSamplingPackage.MOBILITY)
-      ]),
-      locationService);
+      PeriodicTrigger(period: Duration(seconds: 30)),
+      BackgroundTask(
+          measures: [Measure(type: ContextSamplingPackage.WEATHER)]),
+      weatherService);
 ```
 
 Each [`SamplingPackage`](https://pub.dev/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage-class.html) provides a list of what types of measures it supports using the [`dataTypes`](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/runtime/SamplingPackage/dataTypes.html) property.
@@ -65,7 +62,7 @@ Each sampling package also comes with a [default sampling schema](https://pub.de
 
 CAMS comes with a large set of predefined measure types, each available in different sampling packages. Some measures are [part of CAMS](#built-in-sampling-packages), others are available in [separate sampling packages](#external-sampling-packages), and some are part of [device-specific sampling packages](#wearable-device-sampling-packages).
 
-The tables below describe for each measure:
+The tables below describe, for each measure:
 
 * **Type Name** - all type names are of the format `dk.cachet.carp.<type>`, where `type` is listed below
 * **Availability** on Android and/or iOS
@@ -78,7 +75,7 @@ The tables below describe for each measure:
 
 Type         | Android | iOS | Package | OT/EB | Data | Description
 :------------|:-------:|:---:|:--------|:-----:|------|------------
-`acceleration` | + | + | [sensors](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | [`Acceleration`](https://pub.dev/documentation/carp_core/latest/carp_core_common/Acceleration-class.html) | Rate of change in velocity in x, y, z - including gravity.
+`acceleration` | + | + | [sensors](https://pub.dev/documentation/carp_mobile_sensing/latest/infrastructure_sampling_packages_sensors/) | EB | [`Acceleration`](https://pub.dev/documentation/carp_core/latest/carp_core_common/Acceleration-class.html) | Rate of change in velocity in x, y, z - including gravity.
 `nongravitational acceleration` | + | + | [sensors](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | [`Acceleration`](https://pub.dev/documentation/carp_core/latest/carp_core_common/Acceleration-class.html) | Rate of change in velocity in x, y, z, - excluding gravity,.
 `acceleration features` | + | + | [sensors](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | [`Acceleration Features`](https://pub.dev/documentation/carp_mobile_sensing/latest/sensors/AccelerationFeatures-class.html) | Acceleration events over a specific sampling period and calculates higher-order features.
 `rotation` | + | + | [sensors](https://pub.dartlang.org/documentation/carp_mobile_sensing/latest/sensors/sensors-library.html) | EB | [`Rotation`](https://pub.dev/documentation/carp_core/latest/carp_core_common/Rotation-class.html) | Rotation of the device in x, y, z (typically measured by a gyroscope).

@@ -68,7 +68,7 @@ The tables below describe, for each measure:
 * **Availability** on Android and/or iOS
 * The **sampling package** containing the measure 
 * Type of measure - **event-based** or **one-time**
-* The [`Data`](https://pub.dev/documentation/carp_core/latest/carp_core_common/Data-class.html) type collected from this measure
+* The [`Data`](https://pub.dev/documentation/carp_core/latest/common_carp_core_common/Data-class.html) type collected from this measure
 * A **description**
 
 ### Built-in Sampling Packages

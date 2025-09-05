@@ -7,7 +7,7 @@ The [`dataType`](https://pub.dev/documentation/carp_core/latest/carp_core_common
 This string version of this [`DataType`](https://pub.dev/documentation/carp_core/latest/carp_core_common/DataType-class.html) is typically on the "namespace" + "name" format, where the namespace typically is `dk.cachet.carp` and the name is the measure `type`:
 
 ```
-  dk.cachet.carp.<type>
+dk.cachet.carp.<type>
 ```
 
 The `type` is specified in the tables below.

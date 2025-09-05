@@ -22,7 +22,7 @@ It is important to know the type (EB vs. OT) of a measure since an event-based m
 The difference when specifying the study protocol is illustrated below.
 The first task added to the protocol contains a one-time measure (device info), which is triggered only once.
 The second task contains a set of event-based measures that are triggered to start immediately and keep sampling data based on events.
-The third task collects location (one-time measure) periodically every 5 minutes. 
+The third task collects weather (one-time measure) periodically every 5 minutes. 
 
 ```dart
   // Collect device info only once, when this study is deployed.
@@ -46,9 +46,9 @@ The third task collects location (one-time measure) periodically every 5 minutes
     phone,
   );
 
-  // Add a background task that collects weather every 30 minutes.
+  // Add a background task that collects weather every 5 minutes.
   protocol.addTaskControl(
-      PeriodicTrigger(period: Duration(seconds: 30)),
+      PeriodicTrigger(period: Duration(minutes: 5)),
       BackgroundTask(
           measures: [Measure(type: ContextSamplingPackage.WEATHER)]),
       weatherService);

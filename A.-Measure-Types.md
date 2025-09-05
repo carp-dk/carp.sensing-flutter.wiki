@@ -101,6 +101,7 @@ Type         | Android | iOS | Package | OT/EB | Description
 `bluetooth` | + | + | [`connectivity`](https://pub.dartlang.org/packages/carp_connectivity_package) | EB | Scanning nearby bluetooth devices.
 `wifi` | + | +* | [`connectivity`](https://pub.dartlang.org/packages/carp_connectivity_package) | EB | Collects SSID and BSSID from connected wifi networks.
 `connectivity` | + | + | [`connectivity`](https://pub.dartlang.org/packages/carp_connectivity_package) | EB | Connectivity status events.
+`beacon` | + | + | [`connectivity`](https://pub.dartlang.org/packages/carp_connectivity_package) | EB | Scans for nearby [iBeacons](https://en.wikipedia.org/wiki/IBeacon).
 `audio` | + | + | [`media`](https://pub.dartlang.org/documentation/carp_media_package/latest/) | OT | Records audio from the device microphone.
 `noise` | + | + | [`media`](https://pub.dartlang.org/documentation/carp_media_package/latest/) | EB | Detects ambient noise from the device microphone.
 `phonelog` | + | - | [`communication`](https://pub.dartlang.org/packages/carp_communication_package) | OT | Log of phone calls in/out.

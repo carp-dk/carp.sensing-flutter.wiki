@@ -14,7 +14,7 @@ The `type` is specified in the tables below.
 
 ## Event-based vs. One-Time Measures
 
-Most measures are **event-based** (EB), i.e., once triggered, they continuously sample data from their sensor. For example, collecting a step count event every time a step is detected on the phone. 
+Most measures are **event-based** (EB), i.e., once triggered, they continuously sample data from their sensor. For example, collecting a step event every time a step is detected on the phone. 
 However, some measures are **one-time** (OT), i.e., sampling one piece of data when triggered. For example, collecting weather data from the Open Weather API.
 
 It is important to know the type (EB vs. OT) of a measure since an event-based measure can be started and run until stopped, whereas a one-time measure needs to be triggered to sample data. This can, for example, be done periodically using appropriate triggers, like the [`PeriodicTrigger`](https://pub.dev/documentation/carp_mobile_sensing/latest/domain/PeriodicTrigger-class.html).  
@@ -38,7 +38,7 @@ The third task collects weather (one-time measure) periodically every 5 minutes.
   protocol.addTaskControl(
     ImmediateTrigger(),
     BackgroundTask(measures: [
-      Measure(type: SensorSamplingPackage.STEP_COUNT),
+      Measure(type: SensorSamplingPackage.STEP_EVENT),
       Measure(type: SensorSamplingPackage.AMBIENT_LIGHT),
       Measure(type: DeviceSamplingPackage.SCREEN_EVENT),
       Measure(type: DeviceSamplingPackage.BATTERY_STATE),
@@ -80,7 +80,7 @@ Type         | Android | iOS | Package | OT/EB | Data | Description
 `acceleration features` | + | + | [sensors](https://pub.dev/documentation/carp_mobile_sensing/latest/infrastructure_sampling_packages_sensors/) | EB | [`Acceleration Features`](https://pub.dev/documentation/carp_mobile_sensing/latest/sensors/AccelerationFeatures-class.html) | Acceleration events over a specific sampling period and calculates higher-order features.
 `rotation` | + | + | [sensors](https://pub.dev/documentation/carp_mobile_sensing/latest/infrastructure_sampling_packages_sensors/) | EB | [`Rotation`](https://pub.dev/documentation/carp_core/latest/carp_core_common/Rotation-class.html) | Rotation of the device in x, y, z (typically measured by a gyroscope).
 `magneticfield` | + | + | [sensors](https://pub.dev/documentation/carp_mobile_sensing/latest/infrastructure_sampling_packages_sensors/) | EB | [`MagneticField`](https://pub.dev/documentation/carp_core/latest/carp_core_common/MagneticField-class.html) |  Magnetic field around the device in x,y,z (typically measured by a magnetometer).
-`stepcount` | + | + | [sensors](https://pub.dev/documentation/carp_mobile_sensing/latest/infrastructure_sampling_packages_sensors/) | EB |  [`StepCount`](https://pub.dev/documentation/carp_core/latest/carp_core_common/StepCount-class.html) | Step count events since last system reboot from the device on-board sensor.
+`stepevent` | + | + | [sensors](https://pub.dev/documentation/carp_mobile_sensing/latest/infrastructure_sampling_packages_sensors/) | EB |  [`StepEvent`](https://pub.dev/documentation/carp_core/latest/carp_core_common/StepEvent-class.html) | Step events from the device on-board sensor.
 `ambientlight` | + | - | [sensors](https://pub.dev/documentation/carp_mobile_sensing/latest/infrastructure_sampling_packages_sensors/) | EB | [`AmbientLight`](https://pub.dev/documentation/carp_mobile_sensing/latest/sensors/AmbientLight-class.html) | Ambient light from the phone's front light sensor.
 `device information ` | + | + | [device](https://pub.dev/documentation/carp_mobile_sensing/latest/infrastructure_sampling_packages_device/) | OT |  [`Device Information`](https://pub.dev/documentation/carp_mobile_sensing/latest/device/DeviceInformation-class.html)  | Basic device information.
 `batterystate` | + | + | [device](https://pub.dev/documentation/carp_mobile_sensing/latest/infrastructure_sampling_packages_device/) | EB |  [`BatteryState`](https://pub.dev/documentation/carp_mobile_sensing/latest/device/BatteryState-class.html)  | Battery charging status and battery level.

@@ -24,10 +24,19 @@ CARP sensing data is stored in a subfolder called
 
 where `local_application_path` is the folder where an application can place files that are private to the application.
 
-* On iOS, this is the `NSDocumentsDirectory` and this can be accessed like accessing files on iOS via the Finder.
-
-* On Android, Flutter files are stored in the `AppData` directory, which is located in the 
+On **Android**, Flutter files are stored in the `AppData` directory, which is located in the 
 `data/data/<<package_name>>/app_flutter` folder. Files can be accessed via AndroidStudio.
+
+On **iOS**, this is the `NSDocumentsDirectory`, which is the app's document folder on the phone. This folder and its files can be accessed via the macOS Finder when the phone is plugged into a laptop.
+
+>[NOTE!]
+> You need to add the following to the `info.plist` to get access to the app's files:
+>
+>```
+> <key>UIFileSharingEnabled</key>
+> <true/>
+> ```
+
 
 Data files follow the schema of `carp-data-yyyy-mm-dd-hh-mm-ss-ms.json`. 
 `.zip` is added, if the JSON file is zipped.

@@ -29,7 +29,8 @@ On **Android**, Flutter files are stored in the `AppData` directory, which is lo
 
 On **iOS**, this is the `NSDocumentsDirectory`, which is the app's document folder on the phone. This folder and its files can be accessed via the macOS Finder when the phone is plugged into a laptop.
 
->**NOTE:** You need to set the `UIFileSharingEnabled` key to `true` in the `info.plist` to get access to the app's files.
+> [!NOTE] 
+> You need to set the `UIFileSharingEnabled` key to `true` in the `info.plist` to get access to the app's files.
 
 
 Data files follow the schema of `carp-data-yyyy-mm-dd-hh-mm-ss-ms.json`. 

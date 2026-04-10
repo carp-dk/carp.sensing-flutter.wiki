@@ -3,7 +3,7 @@
 >
 > Please go to the official [CARP Documentation site](https://docs.carp.dk/) for documentation on [CARP Mobile Sensing](https://docs.carp.dk/carp-mobile-sensing/).  
 
-
+--------------
 
 This is the wiki page for the [Copenhagen Research Platform (CARP)](https://carp.cachet.dk) Mobile Sensing framework. An overview and access to the software libraries are listed on the [main Github site](https://github.com/cph-cachet/carp.sensing-flutter).
 

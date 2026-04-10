@@ -7,6 +7,9 @@
 
 This is the wiki page for the [Copenhagen Research Platform (CARP)](https://carp.cachet.dk) Mobile Sensing framework. An overview and access to the software libraries are listed on the [main Github site](https://github.com/cph-cachet/carp.sensing-flutter).
 
+> [!NOTE]
+> This documentation is for CARP Mobile Sensing **version level 1.x.**
+
 # CARP Mobile Sensing Framework in Flutter
 
 The CARP Mobile Sensing (CAMS) Flutter package [carp_mobile_sensing](https://pub.dartlang.org/packages/carp_mobile_sensing) is a programming framework for adding digital phenotyping capabilities to your mobile (health) app. 
